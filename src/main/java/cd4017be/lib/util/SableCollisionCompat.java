@@ -3,8 +3,6 @@ package cd4017be.lib.util;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.phys.shapes.VoxelShape;
-import net.minecraft.world.phys.shapes.VoxelShapes;
-import net.minecraft.world.phys.shapes.BooleanOp;
 import net.neoforged.fml.ModList;
 
 /**
@@ -38,21 +36,9 @@ public final class SableCollisionCompat {
     public static VoxelShape addSubLevelCollisionObstacles(Level level, BlockPos pos, VoxelShape baseShape) {
         if (!isSableLoaded() || level == null) return baseShape;
 
-        // Create a bounding box around the block position (±8 blocks radius)
-        int minX = pos.getX() - 8;
-        int minY = pos.getY() - 8;
-        int minZ = pos.getZ() - 8;
-        int maxX = pos.getX() + 8;
-        int maxY = pos.getY() + 8;
-        int maxZ = pos.getZ() + 8;
-
-        // Use Sable's helper to find intersecting sub-levels
+        // Placeholder: if Sable is loaded, full integration would use:
         // Sable.HELPER.getAllIntersecting(level, new BoundingBox3d(minX, minY, minZ, maxX, maxY, maxZ))
-        // For now, return base shape; full integration would use the companion API.
-        // The companion provides: Sable.HELPER.getAllIntersecting(level, bounds)
-        // and SubLevel.boundingBox() to get the sub-level's bounding box.
-
-        // Placeholder: if Sable is loaded, we could add logic here later.
+        // and SubLevel.boundingBox() with VoxelShapes.or() to add obstacles.
         // For now, just return the base shape.
         return baseShape;
     }
