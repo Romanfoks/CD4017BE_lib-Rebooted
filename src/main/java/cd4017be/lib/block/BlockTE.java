@@ -128,6 +128,14 @@ public class BlockTE<T extends BlockEntity> extends BaseEntityBlock {
 		BlockState state, Level world, BlockPos pos,
 		BlockState newState, boolean isMoving
 	) {
+		// NeoForge's BlockBehaviour.onRemove deletes the BlockEntity whenever the
+		// block changes, even when the new block owns the very same BlockEntityType.
+		// That silently wiped all GridParts when a full grid switched between the
+		// regular and occluding variants. Let LevelChunk keep and re-bind the BE.
+		if (state.getBlock() != newState.getBlock()) {
+			BlockEntity te = world.getBlockEntity(pos);
+			if (te != null && te.getType().isValid(newState)) return;
+		}
 		handleTE(
 			state, H_BREAK, world, pos, ITEBreak.class,
 			te -> te.onBreak(newState, isMoving)

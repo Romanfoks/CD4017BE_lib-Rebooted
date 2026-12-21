@@ -133,6 +133,7 @@ implements TickableServer, IItemHandlerModifiable, IUnnamedContainerProvider, IT
 		CompoundTag teData = stack.getOrDefault(
 			net.minecraft.core.component.DataComponents.BLOCK_ENTITY_DATA,
 			net.minecraft.world.item.component.CustomData.EMPTY).copyTag();
+		if (teData == null) return false;
 		ListTag list = teData.getList("parts", Tag.TAG_COMPOUND);
 		int j0 = disassembly.size();
 		parts: for (int i = 0; i < list.size(); i++) {
@@ -334,7 +335,7 @@ implements TickableServer, IItemHandlerModifiable, IUnnamedContainerProvider, IT
 					counts[i] = tag.getShort("fill");
 					assembly[i] = loadItemHighRes(tag);
 				}
-			}
+			} else assembly = null;
 		}
 	}
 

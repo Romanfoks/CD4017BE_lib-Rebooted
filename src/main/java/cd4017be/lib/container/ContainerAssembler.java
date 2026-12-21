@@ -57,8 +57,10 @@ public class ContainerAssembler extends AdvancedContainer {
 	@Override
 	protected void detectChanges(BitSet chng) {
 		super.detectChanges(chng);
-		for (int i = 0; i < 21; i++)
-			sync.setShort(i, tile.count(i));
+		if (tile != null) {
+			for (int i = 0; i < 21; i++)
+				sync.setShort(i, tile.count(i));
+		}
 	}
 
 	private static final ResourceLocation TEX = Lib.rl("textures/gui/assembler.png");

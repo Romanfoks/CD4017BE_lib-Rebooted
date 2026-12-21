@@ -433,6 +433,9 @@ ITEBlockUpdate, ITEPickItem, IGate {
 	@Override
 	public void latchOut() {
 		level.setBlock(worldPosition, (occlude ? GRID1 : GRID).defaultBlockState(), 2);
+		// The block state change makes the client drop and recreate its BE, so the
+		// preserved server-side parts have to be sent again with the new state.
+		clientDirty(true);
 	}
 
 }

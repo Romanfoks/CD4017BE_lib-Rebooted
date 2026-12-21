@@ -92,14 +92,15 @@ public class MicroBlockItem extends GridItem implements ModelDataItem {
 	}
 
 	public ItemStack convert(ItemStack stack, Level world, BlockPos pos) {
-		BlockState state = getBlock(new BlockPlaceContext(
-			world, null, InteractionHand.MAIN_HAND, stack,
-			new BlockHitResult(
-				upFromBottomCenterOf(pos, 1),
-				Direction.UP, pos, false
-			)
-		));
+		if (!(stack.getItem() instanceof BlockItem)) return ItemStack.EMPTY;
+		Block block = ((BlockItem)stack.getItem()).getBlock();
+		BlockState state = getBlock(block);
 		return state != null ? wrap(stack, state, 64) : ItemStack.EMPTY;
+	}
+
+	public static BlockState getBlock(Block block) {
+		BlockState state = block.defaultBlockState();
+		return state.isCollisionShapeFullBlock(EmptyBlockGetter.INSTANCE, BlockPos.ZERO) ? state : null;
 	}
 
 	public static BlockState getBlock(BlockPlaceContext context) {
