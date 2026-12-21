@@ -1,0 +1,518 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Invalid Java installation found at 'C:\Users\surja\.jdks\graalvm-jdk-17.0.12' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+Invalid Java installation found at 'C:\Users\surja\.jdks\openjdk-25.0.2' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\BaseTileEntity.java:146: error: method does not override or implement a method from a supertype
+	@Override
+	^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:38: warning: [removal] bus() in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = Lib.ID, bus = EventBusSubscriber.Bus.MOD)
+                                    ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:38: warning: [removal] Bus in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = Lib.ID, bus = EventBusSubscriber.Bus.MOD)
+                                                            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:35: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+			if (!(shouldDrain(i) && resource.isFluidEqual(getFluidInTank(i)))) continue;
+			                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:64: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (stack.isFluidEqual(resource)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:129: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+				if (resource.isFluidEqual(IMultiFluidHandler.this.getFluidInTank(tank)))
+				            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:82: error: cannot find symbol
+			stack = insertItemStackedLocal(this, stack, false);
+			        ^
+  symbol:   method insertItemStackedLocal(Assembler,ItemStack,boolean)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:258: error: cannot find symbol
+		return copyStackWithSize(stack, stack.getCount() - m);
+		       ^
+  symbol:   method copyStackWithSize(ItemStack,int)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:267: error: cannot find symbol
+		if (simulate) return copyStackWithSize(stack, amount);
+		                     ^
+  symbol:   method copyStackWithSize(ItemStack,int)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:127: error: cannot find symbol
+		ModelData data = TileEntityModel.MODEL_DATA_BUILDER.build();
+		^
+  symbol:   class ModelData
+  location: class MicroBlockItem
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:127: error: cannot find symbol
+		ModelData data = TileEntityModel.MODEL_DATA_BUILDER.build();
+		                                ^
+  symbol:   variable MODEL_DATA_BUILDER
+  location: class TileEntityModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\AdvancedContainer.java:299: error: level has private access in Entity
+				if(te.isRemoved() || te.getLevel() != playerIn.level) return false;
+				                                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\AdvancedContainer.java:300: error: incompatible types: Vec3 cannot be converted to Vec3i
+				if(!te.getBlockPos().closerThan(playerIn.position(), 8)) return false;
+				                                                 ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerEnergySupply.java:97: error: incompatible types: void cannot be converted to ModularGui<ContainerEnergySupply>
+		return gui.setComps(frame, false);
+		                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\NetworkHandler.java:90: error: world has private access in DimPos
+		PacketDistributor.sendToPlayersNear((net.minecraft.server.level.ServerLevel)pos.world, null,
+		                                                                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerItemSupply.java:70: error: constructor Slider in class Slider cannot be applied to given types;
+		new Slider(
+		^
+  required: Object[]
+  found:    GuiFrame,int,int,int,int,int,int,int,boolean,DoubleSupplier,(x)->{ if [...]x); },<null>,int,int
+  reason: varargs mismatch; Object is not a functional interface
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerItemSupply.java:88: error: bad operand types for binary operator '=='
+					0, null, (a) -> gui.sendPkt(a == 0 ? k : (byte)(k | 16))
+					                              ^
+  first type:  Object
+  second type: int
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerItemSupply.java:91: error: incompatible types: void cannot be converted to ModularGui<ContainerItemSupply>
+		return gui.setComps(frame, false);
+		                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerFluidSupply.java:69: error: constructor Slider in class Slider cannot be applied to given types;
+		new Slider(
+		^
+  required: Object[]
+  found:    GuiFrame,int,int,int,int,int,int,int,boolean,DoubleSupplier,(x)->{ if [...]x); },<null>,int,int
+  reason: varargs mismatch; Object is not a functional interface
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerFluidSupply.java:87: error: bad operand types for binary operator '=='
+					0, null, (a) -> gui.sendPkt(a == 0 ? k : (byte)(k | 16))
+					                              ^
+  first type:  Object
+  second type: int
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerFluidSupply.java:90: error: incompatible types: void cannot be converted to ModularGui<ContainerFluidSupply>
+		return gui.setComps(frame, false);
+		                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:81: error: incompatible types: GuiFrame cannot be converted to GuiCompGroup
+		new ItemCounts(frame, 126, 54, 43, 15, sync.buffer());
+		               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:82: error: cannot find symbol
+		gui.slotTooltips.put(0, CFG_SERVER.canCutBlocks.get() ? "gui.cd4017be.destroy" : "gui.cd4017be.destroy_d");
+		   ^
+  symbol:   variable slotTooltips
+  location: variable gui of type ModularGui<ContainerAssembler>
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:83: error: cannot find symbol
+		gui.slotTooltips.put(1, CFG_SERVER.canReplicate.get() ? "gui.cd4017be.replicate" : "gui.cd4017be.replicate_d");
+		   ^
+  symbol:   variable slotTooltips
+  location: variable gui of type ModularGui<ContainerAssembler>
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:84: error: incompatible types: void cannot be converted to ModularGui<ContainerAssembler>
+		return gui.setComps(frame, false);
+		                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:93: error: incompatible types: GuiCompGroup cannot be converted to GuiFrame
+			super(parent, w, h, x, y);
+			      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:97: error: method does not override or implement a method from a supertype
+		@Override
+		^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:113: error: cannot find symbol
+				parent.drawRect(stack, x, y, 192 + (c - '0' << 2), 0, 4, 6);
+				^
+  symbol:   variable parent
+  location: class ItemCounts
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:144: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 202, 80, 0, null, send(gui, 0)).tooltip("gui.cd4017be.shift0");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:145: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 202, 16, 0, null, send(gui, 1)).tooltip("gui.cd4017be.shift1");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:146: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 234, 67, 0, null, send(gui, 2)).tooltip("gui.cd4017be.shift2");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:147: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 170, 29, 0, null, send(gui, 3)).tooltip("gui.cd4017be.shift3");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:148: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 234, 29, 0, null, send(gui, 4)).tooltip("gui.cd4017be.shift4");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:149: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 170, 67, 0, null, send(gui, 5)).tooltip("gui.cd4017be.shift5");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:150: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 8, 18, 235, 44, 0, null, send(gui, 6)).tooltip("gui.cd4017be.rot_right");
+		                                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:151: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 8, 18, 170, 44, 0, null, send(gui, 7)).tooltip("gui.cd4017be.rot_left");
+		                                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:152: error: cannot find symbol
+		gui.slotTooltips.put(0, "gui.cd4017be.merge");
+		   ^
+  symbol:   variable slotTooltips
+  location: variable gui of type ModularGui<ContainerGrid>
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:153: error: incompatible types: void cannot be converted to ModularGui<ContainerGrid>
+		return gui.setComps(frame, false);
+		                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:158: error: cannot find symbol
+		return b -> gui.sendPkt((byte)(b == IGuiComp.B_RIGHT ? i | Byte.MIN_VALUE : i));
+		                                            ^
+  symbol:   variable B_RIGHT
+  location: interface IGuiComp
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:128: error: cannot find symbol
+				{pkt.writeItem(val);}
+				    ^
+  symbol:   method writeItem(ItemStack)
+  location: variable pkt of type FriendlyByteBuf
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:130: error: cannot find symbol
+				{return pkt.readItem();}
+				           ^
+  symbol:   method readItem()
+  location: variable pkt of type FriendlyByteBuf
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:125: error: cannot find symbol
+			nbt -> nbt instanceof CompoundTag ? ItemStack.of((CompoundTag)nbt) : ItemStack.EMPTY,
+			                                             ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:124: error: incompatible types: CompoundTag cannot be converted to Provider
+			val -> val.isEmpty() ? null : val.save(new CompoundTag()),
+			                                       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:135: error: cannot find symbol
+			nbt -> nbt instanceof CompoundTag ? FluidStack.loadFluidStackFromNBT((CompoundTag)nbt) : null,
+			                                              ^
+  symbol:   method loadFluidStackFromNBT(CompoundTag)
+  location: class FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:134: error: cannot find symbol
+			val -> val == null ? null : val.writeToNBT(new CompoundTag()),
+			                               ^
+  symbol:   method writeToNBT(CompoundTag)
+  location: variable val of type FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\StateSyncServer.java:294: error: cannot find symbol
+				if (item.canBeDepleted())
+				        ^
+  symbol:   method canBeDepleted()
+  location: variable item of type Item
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\StateSyncServer.java:295: error: cannot find symbol
+					nbt = item.getShareTag(stack);
+					          ^
+  symbol:   method getShareTag(ItemStack)
+  location: variable item of type Item
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\DimPos.java:37: error: level has private access in Entity
+		this(source.blockPosition(), source.level);
+		                                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\DimPos.java:91: error: cannot find symbol
+			ResourceKey.create(Registry.DIMENSION_REGISTRY, ResourceLocation.parse(nbt.getString("d")))
+			                           ^
+  symbol:   variable DIMENSION_REGISTRY
+  location: interface Registry
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\Orientation.java:52: error: cannot find symbol
+		this.r = Direction.fromNormal(vec.getX(), vec.getY(), vec.getZ());
+		                  ^
+  symbol:   method fromNormal(int,int,int)
+  location: class Direction
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\Orientation.java:65: error: no suitable constructor found for Matrix4f(float[])
+		this.mat4 = new Matrix4f(m);
+		            ^
+    constructor Matrix4f.Matrix4f(Matrix3fc) is not applicable
+      (argument mismatch; float[] cannot be converted to Matrix3fc)
+    constructor Matrix4f.Matrix4f(Matrix4fc) is not applicable
+      (argument mismatch; float[] cannot be converted to Matrix4fc)
+    constructor Matrix4f.Matrix4f(Matrix4x3fc) is not applicable
+      (argument mismatch; float[] cannot be converted to Matrix4x3fc)
+    constructor Matrix4f.Matrix4f(Matrix4dc) is not applicable
+      (argument mismatch; float[] cannot be converted to Matrix4dc)
+    constructor Matrix4f.Matrix4f(FloatBuffer) is not applicable
+      (argument mismatch; float[] cannot be converted to FloatBuffer)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:59: error: cannot find symbol
+		this.fluid = fixed ? type.copyWithAmount(0) : FluidStack.EMPTY;
+		                         ^
+  symbol:   method copyWithAmount(int)
+  location: variable type of type Fluid
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:131: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		return !fixed || fluid.isFluidEqual(stack);
+		                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:136: error: cannot find symbol
+		if (fluid.getRawFluid() == Fluids.EMPTY) {
+		         ^
+  symbol:   method getRawFluid()
+  location: variable fluid of type FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:144: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (fluid.isFluidEqual(res)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:153: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		if (fluid.isEmpty() || !fluid.isFluidEqual(res))
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:156: error: no suitable constructor found for FluidStack(FluidStack,int)
+		FluidStack ret = new FluidStack(fluid, m);
+		                 ^
+    constructor FluidStack.FluidStack(Holder<Fluid>,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Holder<Fluid>)
+    constructor FluidStack.FluidStack(Fluid,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Fluid)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:165: error: no suitable constructor found for FluidStack(FluidStack,int)
+		FluidStack ret = new FluidStack(fluid, m);
+		                 ^
+    constructor FluidStack.FluidStack(Holder<Fluid>,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Holder<Fluid>)
+    constructor FluidStack.FluidStack(Fluid,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Fluid)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:212: error: cannot find symbol
+		if (fluid.getRawFluid() == Fluids.EMPTY) {
+		         ^
+  symbol:   method getRawFluid()
+  location: variable fluid of type FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:216: error: cannot find symbol
+		cont.getCapability(FLUID_HANDLER_ITEM_CAPABILITY).ifPresent(acc -> {
+		                   ^
+  symbol:   variable FLUID_HANDLER_ITEM_CAPABILITY
+  location: class AdvancedTank
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:219: error: no suitable constructor found for FluidStack(FluidStack,int)
+			int m = acc.fill(new FluidStack(fluid, cap), SIMULATE);
+			                 ^
+    constructor FluidStack.FluidStack(Holder<Fluid>,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Holder<Fluid>)
+    constructor FluidStack.FluidStack(Fluid,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Fluid)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:232: error: cannot find symbol
+		cont.getCapability(FLUID_HANDLER_ITEM_CAPABILITY).ifPresent(acc -> {
+		                   ^
+  symbol:   variable FLUID_HANDLER_ITEM_CAPABILITY
+  location: class AdvancedTank
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:233: error: cannot find symbol
+			if (fluid.getRawFluid() == Fluids.EMPTY) {
+			         ^
+  symbol:   method getRawFluid()
+  location: variable fluid of type FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:237: error: no suitable constructor found for FluidStack(FluidStack,int)
+				FluidStack res = acc.drain(new FluidStack(fluid, cap - fluid.getAmount()), EXECUTE);
+				                           ^
+    constructor FluidStack.FluidStack(Holder<Fluid>,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Holder<Fluid>)
+    constructor FluidStack.FluidStack(Fluid,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Fluid)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:240: error: no suitable constructor found for FluidStack(FluidStack,int)
+			FluidStack res = acc.drain(new FluidStack(fluid, cap), SIMULATE);
+			                           ^
+    constructor FluidStack.FluidStack(Holder<Fluid>,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Holder<Fluid>)
+    constructor FluidStack.FluidStack(Fluid,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Fluid)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:256: error: cannot find symbol
+			fluid = FluidStack.loadFluidStackFromNBT(nbt);
+			                  ^
+  symbol:   method loadFluidStackFromNBT(CompoundTag)
+  location: class FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:257: error: cannot find symbol
+			lock = nbt.getBoolean("lock") && fluid.getRawFluid() != Fluids.EMPTY;
+			                                      ^
+  symbol:   method getRawFluid()
+  location: variable fluid of type FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:259: error: cannot find symbol
+		cont = ItemStack.of(nbt);
+		                ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:264: error: cannot find symbol
+		if (fluid.getRawFluid() != Fluids.EMPTY) fluid.writeToNBT(nbt);
+		         ^
+  symbol:   method getRawFluid()
+  location: variable fluid of type FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:264: error: cannot find symbol
+		if (fluid.getRawFluid() != Fluids.EMPTY) fluid.writeToNBT(nbt);
+		                                              ^
+  symbol:   method writeToNBT(CompoundTag)
+  location: variable fluid of type FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:266: error: incompatible types: CompoundTag cannot be converted to Provider
+		if (!cont.isEmpty()) cont.save(nbt);
+		                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\BasicInventory.java:61: error: cannot find symbol
+				items[slot] = ItemStack.of(tag);
+				                       ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\BasicInventory.java:70: error: incompatible types: CompoundTag cannot be converted to Provider
+			CompoundTag tag = item.save(new CompoundTag());
+			                            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:56: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (fluid.isFluidEqual(res)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:69: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		if (fluid.isEmpty() || !fluid.isFluidEqual(res)) return FluidStack.EMPTY;
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:75: error: no suitable constructor found for FluidStack(FluidStack,int)
+		return new FluidStack(fluid, m);
+		       ^
+    constructor FluidStack.FluidStack(Holder<Fluid>,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Holder<Fluid>)
+    constructor FluidStack.FluidStack(Fluid,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Fluid)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:87: error: no suitable constructor found for FluidStack(FluidStack,int)
+		return new FluidStack(fluid, m);
+		       ^
+    constructor FluidStack.FluidStack(Holder<Fluid>,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Holder<Fluid>)
+    constructor FluidStack.FluidStack(Fluid,int) is not applicable
+      (argument mismatch; FluidStack cannot be converted to Fluid)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\SingleFluidItemHandler.java:19: error: constructor FluidHandlerItemStack in class FluidHandlerItemStack cannot be applied to given types;
+		super(item, cap);
+		^
+  required: Supplier<DataComponentType<SimpleFluidContent>>,ItemStack,int
+  found:    ItemStack,int
+  reason: actual and formal argument lists differ in length
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\SingleFluidItemHandler.java:26: error: cannot find symbol
+		return type.copyWithAmount(container.hasTag() ? container.getTag().getInt(tag) : 0);
+		           ^
+  symbol:   method copyWithAmount(container.[...]) : 0)
+  location: variable type of type Fluid
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\SingleFluidItemHandler.java:26: error: cannot find symbol
+		return type.copyWithAmount(container.hasTag() ? container.getTag().getInt(tag) : 0);
+		                                    ^
+  symbol:   method hasTag()
+  location: variable container of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\SingleFluidItemHandler.java:26: error: cannot find symbol
+		return type.copyWithAmount(container.hasTag() ? container.getTag().getInt(tag) : 0);
+		                                                         ^
+  symbol:   method getTag()
+  location: variable container of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\SingleFluidItemHandler.java:32: error: cannot find symbol
+		CompoundTag nbt = container.getTag();
+		                           ^
+  symbol:   method getTag()
+  location: variable container of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\SingleFluidItemHandler.java:33: error: cannot find symbol
+		if (nbt == null) container.setTag(nbt = new CompoundTag());
+		                          ^
+  symbol:   method setTag(CompoundTag)
+  location: variable container of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\SingleFluidItemHandler.java:44: error: cannot find symbol
+		if (container.hasTag()) container.getTag().putInt(tag, 0);
+		             ^
+  symbol:   method hasTag()
+  location: variable container of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\SingleFluidItemHandler.java:44: error: cannot find symbol
+		if (container.hasTag()) container.getTag().putInt(tag, 0);
+		                                 ^
+  symbol:   method getTag()
+  location: variable container of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\slot\SlotArmor.java:52: error: cannot find symbol
+			|| !EnchantmentHelper.hasBindingCurse(stack)
+			                     ^
+  symbol:   method hasBindingCurse(ItemStack)
+  location: class EnchantmentHelper
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\slot\SlotFluidHandler.java:94: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+					: f.isEmpty() || f.isFluidEqual(stack);
+					                  ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:33: error: constructor GuiCompGroup in class GuiCompGroup cannot be applied to given types;
+		super(parent, w, h, 2 * steps.length + 2);
+		^
+  required: GuiFrame,int,int,int,int
+  found:    GuiCompGroup,int,int,int
+  reason: actual and formal argument lists differ in length
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:34: error: cannot find symbol
+		inheritRender();
+		^
+  symbol:   method inheritRender()
+  location: class Spinner
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:35: error: cannot find symbol
+		move(x, y);
+		^
+  symbol:   method move(int,int)
+  location: class Spinner
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:44: error: incompatible types: Spinner cannot be converted to GuiFrame
+				new Button(this, 5, h, i++ * 5, 0, 0, null, (b)-> click(b, -d));
+				           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:44: error: incompatible types: Object cannot be converted to int
+				new Button(this, 5, h, i++ * 5, 0, 0, null, (b)-> click(b, -d));
+				                                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:45: error: incompatible types: Spinner cannot be converted to GuiFrame
+				new Button(this, 5, h, w - i * 5, 0, 0, null, (b)-> click(b, d));
+				           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:45: error: incompatible types: Object cannot be converted to int
+				new Button(this, 5, h, w - i * 5, 0, 0, null, (b)-> click(b, d));
+				                                                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:47: error: incompatible types: Spinner cannot be converted to GuiFrame
+			new FormatText(this, w - l * 10, h, l * 5, 0, format, this::formatInfo);
+			               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:51: error: incompatible types: Spinner cannot be converted to GuiFrame
+				new Button(this, w / l, 5, i * w / l, 0, 0, null, (b)-> click(b, d));
+				           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:51: error: incompatible types: Object cannot be converted to int
+				new Button(this, w / l, 5, i * w / l, 0, 0, null, (b)-> click(b, d));
+				                                                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:52: error: incompatible types: Spinner cannot be converted to GuiFrame
+				new Button(this, w / l, 5, i++ * w / l, h - 5, 0, null, (b)-> click(b, -d));
+				           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:52: error: incompatible types: Object cannot be converted to int
+				new Button(this, w / l, 5, i++ * w / l, h - 5, 0, null, (b)-> click(b, -d));
+				                                                                    ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:54: error: incompatible types: Spinner cannot be converted to GuiFrame
+			new FormatText(this, w, h - 10, 0, 5, format, this::formatInfo);
+			               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:64: error: incompatible types: Spinner cannot be converted to GuiFrame
+		new Tooltip(this, w, h, 0, 0, tooltip, this::formatInfo);
+		            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:83: error: cannot find symbol
+		if (b == Button.B_SCROLL_DOWN) step = -step;
+		               ^
+  symbol:   variable B_SCROLL_DOWN
+  location: class Button
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:84: error: cannot find symbol
+		else if (b != Button.B_SCROLL_UP) {
+		                    ^
+  symbol:   variable B_SCROLL_UP
+  location: class Button
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:85: error: cannot find symbol
+			if (b != B_LEFT) step *= clickScale;
+			         ^
+  symbol:   variable B_LEFT
+  location: class Spinner
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\Spinner.java:86: error: cannot find symbol
+			if (b == B_MID) step *= clickScale;
+			         ^
+  symbol:   variable B_MID
+  location: class Spinner
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\part\MicroBlock.java:78: error: cannot find symbol
+		stack.setTag(tag);
+		     ^
+  symbol:   method setTag(CompoundTag)
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\part\MicroBlock.java:101: error: cannot find symbol
+				stack.setTag(tag);
+				     ^
+  symbol:   method setTag(CompoundTag)
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\part\OrientedPart.java:71: error: cannot find symbol
+		return new ModelResourceLocation(item().getRegistryName(), "inventory");
+		                                       ^
+  symbol:   method getRegistryName()
+  location: class Item
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\part\OrientedPart.java:71: error: incompatible types: ModelResourceLocation cannot be converted to ResourceLocation
+		return new ModelResourceLocation(item().getRegistryName(), "inventory");
+		       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\part\OrientedPart.java:82: error: cannot find symbol
+		ms.last().pose().multiply(orient.mat4);
+		                ^
+  symbol:   method multiply(Matrix4f)
+  location: class Matrix4f
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\FluidRenderer.java:18: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class FluidRenderer {
+       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\GridModels.java:67: error: incompatible types: ResourceLocation cannot be converted to ModelResourceLocation
+			MODELS.getModel(PORTS[port >> 11 & 14 | (master ? 1:0)]),
+			                     ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\MovedBlock.java:17: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class MovedBlock {
+       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+100 errors
+13 warnings
+
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 7s
+2 actionable tasks: 1 executed, 1 up-to-date

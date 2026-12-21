@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT License"
+issueTrackerURL="https://github.com/CD4017BE/CD4017BE_lib/issues"
+
+[[mods]]
+modId="cd4017be_lib"
+version="${file.jarVersion}"
+displayName="CD4017BE Lib"
+logoFile="cd4017be_lib.png"
+credits=""
+authors="CD4017BE"
+description='''
+The core library mod required for all my other mods. Also includes some basic features:
+
+- Supply Blocks to cheat Items, Fluids and Energy for creative mode testing.
+'''
+
+[[dependencies.cd4017be_lib]]
+    modId="neoforge"
+    mandatory=true
+    versionRange="[21.1,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.cd4017be_lib]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.21.1,1.22)"
+    ordering="NONE"
+    side="BOTH"

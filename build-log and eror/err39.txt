@@ -1,0 +1,263 @@
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedItem.java:8: cannot find symbol
+    symbol:   class ItemTooltipContext
+    location: package net.minecraft.world.item.context
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedBlockItem.java:15: cannot find symbol
+    symbol:   class ItemTooltipContext
+    location: package net.minecraft.world.item.context
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedBlockItem.java:52: cannot find symbol
+    symbol:   class ItemTooltipContext
+    location: package net.minecraft.world.item.context
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedItem.java:61: cannot find symbol
+    symbol:   class ItemTooltipContext
+    location: package net.minecraft.world.item.context
+CD4017BE_lib/src/main/java/cd4017be/lib/util/FluidStackCompat.java:5: cannot find symbol
+    symbol:   class NbtOps
+    location: package com.mojang.serialization
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:176: cannot find symbol
+    symbol:   variable PASS
+    location: class ItemInteractionResult
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:377: cannot find symbol
+    symbol:   method getValue(ResourceLocation)
+    location: variable ITEM of type DefaultedRegistry<Item>
+CD4017BE_lib/src/main/java/cd4017be/lib/item/TEModeledItem.java:34: cannot find symbol
+    symbol:   method load(Frozen,CompoundTag)
+    location: variable te of type T
+CD4017BE_lib/src/main/java/cd4017be/lib/container/AdvancedContainer.java:244: method equals in class Object cannot be applied to given types;
+    required: Object
+    found:    ItemStack,boolean
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/container/AdvancedContainer.java:299: level has private access in Entity
+CD4017BE_lib/src/main/java/cd4017be/lib/container/AdvancedContainer.java:300: incompatible types: Vec3 cannot be converted to Vec3i
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiCompGroup.java:258: cannot find symbol
+    symbol:   method getBuilder()
+    location: variable tessellator of type Tesselator
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiCompGroup.java:260: cannot find symbol
+    symbol:   method begin(Mode,VertexFormat)
+    location: variable b of type BufferBuilder
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiCompGroup.java:276: cannot find symbol
+    symbol:   method end()
+    location: variable tessellator of type Tesselator
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiCompGroup.java:297: cannot find symbol
+    symbol:   method vertex(Matrix4f,int,int,float)
+    location: variable b of type BufferBuilder
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiCompGroup.java:298: cannot find symbol
+    symbol:   method vertex(Matrix4f,int,int,float)
+    location: variable b of type BufferBuilder
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiCompGroup.java:299: cannot find symbol
+    symbol:   method vertex(Matrix4f,int,int,float)
+    location: variable b of type BufferBuilder
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiCompGroup.java:300: cannot find symbol
+    symbol:   method vertex(Matrix4f,int,int,float)
+    location: variable b of type BufferBuilder
+CD4017BE_lib/src/main/java/cd4017be/lib/container/ItemContainer.java:46: cannot find symbol
+    symbol:   method getTag()
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/container/ItemContainer.java:47: cannot find symbol
+    symbol:   method setTag(CompoundTag)
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:105: method renderBackground in class AbstractContainerScreen<T> cannot be applied to given types;
+    required: GuiGraphics,int,int,float
+    found:    GuiGraphics
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:151: cannot find symbol
+    symbol:   class FluidAttributes
+    location: class ModularGui<T>
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:151: cannot find symbol
+    symbol:   method getAttributes()
+    location: class Fluid
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:158: cannot find symbol
+    symbol:   method getBuilder()
+    location: variable tessellator of type Tesselator
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:159: cannot find symbol
+    symbol:   method begin(Mode,VertexFormat)
+    location: variable bufferbuilder of type BufferBuilder
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:160: cannot find symbol
+    symbol:   method vertex(Matrix4f,float,float,float)
+    location: variable bufferbuilder of type BufferBuilder
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:161: cannot find symbol
+    symbol:   method vertex(Matrix4f,float,float,float)
+    location: variable bufferbuilder of type BufferBuilder
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:162: cannot find symbol
+    symbol:   method vertex(Matrix4f,float,float,float)
+    location: variable bufferbuilder of type BufferBuilder
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:163: cannot find symbol
+    symbol:   method vertex(Matrix4f,float,float,float)
+    location: variable bufferbuilder of type BufferBuilder
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:164: cannot find symbol
+    symbol:   method end()
+    location: variable tessellator of type Tesselator
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:173: cannot find symbol
+    symbol:   method draw(PoseStack,Component,int,int,int)
+    location: variable font of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:176: cannot find symbol
+    symbol:   method draw(PoseStack,Component,int,int,int)
+    location: variable font of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:223: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:226: method mouseScrolled in interface ContainerEventHandler cannot be applied to given types;
+    required: double,double,double,double
+    found:    double,double,double
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:230: cannot find symbol
+    symbol: method renderComponentToolTip(PoseStack,List<Component>,int,int,Font)
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:236: cannot find symbol
+    symbol:   method draw(PoseStack,String,int,int,int)
+    location: variable font of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:242: cannot find symbol
+    symbol:   method draw(PoseStack,String,int,int,int)
+    location: variable font of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:316: cannot find symbol
+    symbol:   variable itemRenderer
+    location: class ModularGui<T>
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:317: cannot find symbol
+    symbol:   variable itemRenderer
+    location: class ModularGui<T>
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:318: cannot find symbol
+    symbol:   variable itemRenderer
+    location: class ModularGui<T>
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:319: cannot find symbol
+    symbol:   variable itemRenderer
+    location: class ModularGui<T>
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ModularGui.java:327: cannot find symbol
+    symbol:   method sendMessage(MutableComponent,<null>)
+    location: variable player of type LocalPlayer
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiFrame.java:99: cannot find symbol
+    symbol:   variable GuiUtils
+    location: class GuiFrame
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiFrame.java:102: cannot find symbol
+    symbol:   method draw(PoseStack,String,int,int,int)
+    location: variable fontRenderer of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/network/StateSyncServer.java:295: cannot find symbol
+    symbol:   method getShareTag(ItemStack)
+    location: variable item of type Item
+CD4017BE_lib/src/main/java/cd4017be/lib/util/DimPos.java:37: level has private access in Entity
+CD4017BE_lib/src/main/java/cd4017be/lib/util/DimPos.java:91: cannot find symbol
+    symbol:   variable DIMENSION_REGISTRY
+    location: interface Registry
+CD4017BE_lib/src/main/java/cd4017be/lib/util/DimPos.java:152: cannot find symbol
+    symbol:   method builtInRegistryHolder()
+    location: variable dim of type ResourceKey<Level>
+CD4017BE_lib/src/main/java/cd4017be/lib/util/DimPos.java:152: cannot find symbol
+    symbol:   method builtInRegistryHolder()
+    location: variable dim of type ResourceKey<Level>
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:54: package MinecraftForge does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:55: incompatible types: String cannot be converted to LanguageInfo
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:98: incompatible types: String cannot be converted to LanguageInfo
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:294: cannot find symbol
+    symbol:   method getCode()
+    location: variable lastLanguage of type LanguageInfo
+CD4017BE_lib/src/main/java/cd4017be/lib/config/ModConfig.java:34: cannot find symbol
+    symbol:   method registerConfig(Type,ModConfigSpec,String)
+    location: class ModLoadingContext
+CD4017BE_lib/src/main/java/cd4017be/lib/util/Orientation.java:52: cannot find symbol
+    symbol:   method fromNormal(int,int,int)
+    location: class Direction
+CD4017BE_lib/src/main/java/cd4017be/lib/util/Orientation.java:65: no suitable constructor found for Matrix4f(float[])
+CD4017BE_lib/src/main/java/cd4017be/lib/capability/AbstractInventory.java:22: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: class AbstractInventory
+CD4017BE_lib/src/main/java/cd4017be/lib/capability/AbstractInventory.java:29: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: class AbstractInventory
+CD4017BE_lib/src/main/java/cd4017be/lib/capability/AbstractInventory.java:44: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: class AbstractInventory
+CD4017BE_lib/src/main/java/cd4017be/lib/capability/LinkedTank.java:54: no suitable constructor found for FluidStack(FluidStack,int)
+CD4017BE_lib/src/main/java/cd4017be/lib/capability/LinkedTank.java:75: no suitable constructor found for FluidStack(FluidStack,int)
+CD4017BE_lib/src/main/java/cd4017be/lib/capability/LinkedTank.java:87: no suitable constructor found for FluidStack(FluidStack,int)
+CD4017BE_lib/src/main/java/cd4017be/lib/container/slot/GlitchSaveSlot.java:83: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: class GlitchSaveSlot
+CD4017BE_lib/src/main/java/cd4017be/lib/container/slot/GlitchSaveSlot.java:94: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: class GlitchSaveSlot
+CD4017BE_lib/src/main/java/cd4017be/lib/container/slot/GlitchSaveSlot.java:95: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: class GlitchSaveSlot
+CD4017BE_lib/src/main/java/cd4017be/lib/container/slot/GlitchSaveSlot.java:98: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: class GlitchSaveSlot
+CD4017BE_lib/src/main/java/cd4017be/lib/container/slot/ISpecialSlot.java:54: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: interface ISpecialSlot
+CD4017BE_lib/src/main/java/cd4017be/lib/container/slot/ISpecialSlot.java:57: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: interface ISpecialSlot
+CD4017BE_lib/src/main/java/cd4017be/lib/container/slot/ISpecialSlot.java:92: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: interface ISpecialSlot
+CD4017BE_lib/src/main/java/cd4017be/lib/container/slot/SlotArmor.java:52: cannot find symbol
+    symbol:   method hasBindingCurse(ItemStack)
+    location: class EnchantmentHelper
+CD4017BE_lib/src/main/java/cd4017be/lib/container/slot/SlotHolo.java:69: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: class SlotHolo
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/FileBrowser.java:24: method parse in class ResourceLocation cannot be applied to given types;
+    required: String
+    found:    String,String
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/FileBrowser.java:56: cannot find symbol
+    symbol:   method draw(PoseStack,String,int,int,int)
+    location: variable fontRenderer of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiList.java:93: cannot find symbol
+    symbol:   method draw(PoseStack,String,int,int,int)
+    location: variable fr of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiList.java:98: cannot find symbol
+    symbol:   variable GuiUtils
+    location: class GuiList
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/FormatText.java:70: cannot find symbol
+    symbol:   method draw(PoseStack,String,int,int,int)
+    location: variable fr of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/TextField.java:106: cannot find symbol
+    symbol:   variable GuiUtils
+    location: class TextField
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/TextField.java:116: cannot find symbol
+    symbol:   method draw(PoseStack,String,int,int,int)
+    location: variable fr of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/TextField.java:119: cannot find symbol
+    symbol:   method draw(PoseStack,String,int,int,int)
+    location: variable fr of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ConfigGui.java:57: method renderBackground in class Screen cannot be applied to given types;
+    required: GuiGraphics,int,int,float
+    found:    GuiGraphics
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ConfigGui.java:75: cannot find symbol
+    symbol:   method get(List<String>)
+    location: variable spec of type ModConfigSpec
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ConfigGui.java:77: cannot find symbol
+    symbol:   method needsWorldRestart()
+    location: variable vspec of type ValueSpec
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/EditValueScreen.java:64: no suitable constructor found for Button(int,int,int,int,Component,(b)->onClose())
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/EditValueScreen.java:67: no suitable constructor found for Button(int,int,int,int,Component,(b)->setValue())
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/EditValueScreen.java:72: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/EditValueScreen.java:74: method renderBackground in class Screen cannot be applied to given types;
+    required: GuiGraphics,int,int,float
+    found:    PoseStack
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/EditValueScreen.java:75: cannot find symbol
+    symbol:   method draw(PoseStack,Component,int,int,int)
+    location: variable font of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/EditValueScreen.java:78: cannot find symbol
+    symbol:   method draw(PoseStack,FormattedCharSequence,int,int,int)
+    location: variable font of type Font
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/EditValueScreen.java:79: incompatible types: PoseStack cannot be converted to GuiGraphics
+CD4017BE_lib/src/main/java/cd4017be/lib/network/SyncNetworkHandler.java:89: level has private access in Entity
+CD4017BE_lib/src/main/java/cd4017be/lib/part/MicroBlock.java:78: cannot find symbol
+    symbol:   method setTag(CompoundTag)
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/part/MicroBlock.java:101: cannot find symbol
+    symbol:   method setTag(CompoundTag)
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/part/OrientedPart.java:71: incompatible types: ModelResourceLocation cannot be converted to ResourceLocation
+CD4017BE_lib/src/main/java/cd4017be/lib/part/OrientedPart.java:82: cannot find symbol
+    symbol:   method multiply(Matrix4f)
+    location: class Matrix4f
+CD4017BE_lib/src/main/java/cd4017be/lib/render/GridModels.java:67: incompatible types: ResourceLocation cannot be converted to ModelResourceLocation
+CD4017BE_lib/src/main/java/cd4017be/lib/render/GridModels.java:73: incompatible types: ResourceLocation cannot be converted to ModelResourceLocation
+CD4017BE_lib/src/main/java/cd4017be/lib/render/GridModels.java:94: cannot find symbol
+    symbol:   variable INSTANCE
+    location: class ModelData
+CD4017BE_lib/src/main/java/cd4017be/lib/render/GridModels.java:109: cannot find symbol
+    symbol:   variable INSTANCE
+    location: class ModelData
+CD4017BE_lib/src/main/java/cd4017be/lib/render/GridModels.java:109: incompatible types: ResourceLocation cannot be converted to ModelResourceLocation
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/WrappedBlockModel.java:23: WrappedBlockModel is not abstract and does not override abstract method getQuads(BlockState,Direction,RandomSource) in BakedModel

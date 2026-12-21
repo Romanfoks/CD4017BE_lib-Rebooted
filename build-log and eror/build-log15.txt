@@ -1,0 +1,498 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Invalid Java installation found at 'C:\Users\surja\.jdks\openjdk-25.0.2' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+Invalid Java installation found at 'C:\Users\surja\.jdks\graalvm-jdk-17.0.12' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\FileBrowser.java:11: error: package com.mojang.blaze3d.matrix does not exist
+import com.mojang.blaze3d.matrix.MatrixStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\FileBrowser.java:13: error: cannot find symbol
+import net.minecraft.util.ResourceLocation;
+                         ^
+  symbol:   class ResourceLocation
+  location: package net.minecraft.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\GuiList.java:3: error: cannot find symbol
+import net.minecraft.client.gui.FontRenderer;
+                               ^
+  symbol:   class FontRenderer
+  location: package net.minecraft.client.gui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\GuiList.java:4: error: package net.minecraftforge.fml.client.gui does not exist
+import net.minecraftforge.fml.client.gui.GuiUtils;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\GuiList.java:12: error: package com.mojang.blaze3d.matrix does not exist
+import com.mojang.blaze3d.matrix.MatrixStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\FileBrowser.java:23: error: cannot find symbol
+	static final ResourceLocation TEX
+	             ^
+  symbol:   class ResourceLocation
+  location: class FileBrowser
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\FileBrowser.java:48: error: cannot find symbol
+	public void drawBackground(MatrixStack stack, int mx, int my, float t) {
+	                           ^
+  symbol:   class MatrixStack
+  location: class FileBrowser
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\GuiList.java:86: error: cannot find symbol
+	public void drawBackground(MatrixStack stack, int mx, int my, float t) {
+	                           ^
+  symbol:   class MatrixStack
+  location: class GuiList
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\FrameGrip.java:3: error: package com.mojang.blaze3d.matrix does not exist
+import com.mojang.blaze3d.matrix.MatrixStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\FrameGrip.java:25: error: cannot find symbol
+	public void drawOverlay(MatrixStack stack, int mx, int my) {
+	                        ^
+  symbol:   class MatrixStack
+  location: class FrameGrip
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\IGuiComp.java:3: error: package com.mojang.blaze3d.matrix does not exist
+import com.mojang.blaze3d.matrix.MatrixStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\IGuiComp.java:48: error: cannot find symbol
+	default void drawOverlay(MatrixStack stack, int mx, int my) {}
+	                         ^
+  symbol:   class MatrixStack
+  location: interface IGuiComp
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\IGuiComp.java:56: error: cannot find symbol
+	default void drawBackground(MatrixStack stack, int mx, int my, float t) {}
+	                            ^
+  symbol:   class MatrixStack
+  location: interface IGuiComp
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\SideSelector.java:13: error: package com.mojang.blaze3d.matrix does not exist
+import com.mojang.blaze3d.matrix.MatrixStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\SideSelector.java:15: error: cannot find symbol
+import net.minecraft.util.Direction;
+                         ^
+  symbol:   class Direction
+  location: package net.minecraft.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\SideSelector.java:24: error: cannot find symbol
+	private final Supplier<Direction> get;
+	                       ^
+  symbol:   class Direction
+  location: class SideSelector
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\SideSelector.java:25: error: cannot find symbol
+	private final Predicate<Direction> filter;
+	                        ^
+  symbol:   class Direction
+  location: class SideSelector
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\SideSelector.java:26: error: cannot find symbol
+	private final Consumer<Direction> set;
+	                       ^
+  symbol:   class Direction
+  location: class SideSelector
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\SideSelector.java:42: error: cannot find symbol
+	public SideSelector(GuiCompGroup parent, ModularGui gui, int w, int h, int x, int y, @Nonnull Supplier<Direction> get, @Nullable Predicate<Direction> filter, @Nullable Consumer<Direction> set) {
+	                                                                                                       ^
+  symbol:   class Direction
+  location: class SideSelector
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\SideSelector.java:42: error: cannot find symbol
+	public SideSelector(GuiCompGroup parent, ModularGui gui, int w, int h, int x, int y, @Nonnull Supplier<Direction> get, @Nullable Predicate<Direction> filter, @Nullable Consumer<Direction> set) {
+	                                                                                                                                           ^
+  symbol:   class Direction
+  location: class SideSelector
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\SideSelector.java:42: error: cannot find symbol
+	public SideSelector(GuiCompGroup parent, ModularGui gui, int w, int h, int x, int y, @Nonnull Supplier<Direction> get, @Nullable Predicate<Direction> filter, @Nullable Consumer<Direction> set) {
+	                                                                                                                                                                                 ^
+  symbol:   class Direction
+  location: class SideSelector
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\SideSelector.java:83: error: cannot find symbol
+	public void drawOverlay(MatrixStack stack, int mx, int my) {
+	                        ^
+  symbol:   class MatrixStack
+  location: class SideSelector
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\SideSelector.java:98: error: cannot find symbol
+	public void drawBackground(MatrixStack stack, int mx, int my, float t) {
+	                           ^
+  symbol:   class MatrixStack
+  location: class SideSelector
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:4: error: package com.mojang.blaze3d.matrix does not exist
+import com.mojang.blaze3d.matrix.MatrixStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:7: error: cannot find symbol
+import net.minecraft.client.gui.DialogTexts;
+                               ^
+  symbol:   class DialogTexts
+  location: package net.minecraft.client.gui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:8: error: package net.minecraft.client.gui.screen does not exist
+import net.minecraft.client.gui.screen.Screen;
+                                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:9: error: package net.minecraft.client.gui.widget.button does not exist
+import net.minecraft.client.gui.widget.button.Button;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:10: error: package net.minecraft.client.gui.widget.button.Button does not exist
+import net.minecraft.client.gui.widget.button.Button.ITooltip;
+                                                    ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:12: error: package net.minecraftforge.common does not exist
+import net.minecraftforge.common.ForgeConfigSpec;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:15: error: cannot find symbol
+public class ConfigGui extends Screen {
+                               ^
+  symbol: class Screen
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:17: error: cannot find symbol
+	final Screen parent;
+	      ^
+  symbol:   class Screen
+  location: class ConfigGui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:18: error: cannot find symbol
+	final ForgeConfigSpec spec;
+	      ^
+  symbol:   class ForgeConfigSpec
+  location: class ConfigGui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:21: error: cannot find symbol
+	public ConfigGui(Screen parent, ITextComponent title, ForgeConfigSpec spec) {
+	                 ^
+  symbol:   class Screen
+  location: class ConfigGui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:21: error: cannot find symbol
+	public ConfigGui(Screen parent, ITextComponent title, ForgeConfigSpec spec) {
+	                                ^
+  symbol:   class ITextComponent
+  location: class ConfigGui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:21: error: cannot find symbol
+	public ConfigGui(Screen parent, ITextComponent title, ForgeConfigSpec spec) {
+	                                                      ^
+  symbol:   class ForgeConfigSpec
+  location: class ConfigGui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:26: error: cannot find symbol
+		Screen parent, ITextComponent title,
+		^
+  symbol:   class Screen
+  location: class ConfigGui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:26: error: cannot find symbol
+		Screen parent, ITextComponent title,
+		               ^
+  symbol:   class ITextComponent
+  location: class ConfigGui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:27: error: cannot find symbol
+		ForgeConfigSpec spec, UnmodifiableConfig config
+		^
+  symbol:   class ForgeConfigSpec
+  location: class ConfigGui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:56: error: cannot find symbol
+	render(MatrixStack ms, int mx, int my, float t) {
+	       ^
+  symbol:   class MatrixStack
+  location: class ConfigGui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:11: error: package net.minecraft.util.text does not exist
+import net.minecraft.util.text.*;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:13: error: package net.minecraftforge.common.ForgeConfigSpec does not exist
+import net.minecraftforge.common.ForgeConfigSpec.*;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:3: error: package com.mojang.blaze3d.matrix does not exist
+import com.mojang.blaze3d.matrix.MatrixStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:5: error: cannot find symbol
+import net.minecraft.client.gui.DialogTexts;
+                               ^
+  symbol:   class DialogTexts
+  location: package net.minecraft.client.gui
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:6: error: package net.minecraft.client.gui.screen does not exist
+import net.minecraft.client.gui.screen.Screen;
+                                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:7: error: package net.minecraft.client.gui.widget does not exist
+import net.minecraft.client.gui.widget.TextFieldWidget;
+                                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:8: error: package net.minecraft.client.gui.widget.button does not exist
+import net.minecraft.client.gui.widget.button.Button;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:9: error: cannot find symbol
+import net.minecraft.util.IReorderingProcessor;
+                         ^
+  symbol:   class IReorderingProcessor
+  location: package net.minecraft.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:10: error: package net.minecraft.util.text does not exist
+import net.minecraft.util.text.ITextComponent;
+                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:11: error: package net.minecraft.util.text does not exist
+import net.minecraft.util.text.StringTextComponent;
+                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:12: error: package net.minecraftforge.common.ForgeConfigSpec does not exist
+import net.minecraftforge.common.ForgeConfigSpec.ConfigValue;
+                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:13: error: package net.minecraftforge.common.ForgeConfigSpec does not exist
+import net.minecraftforge.common.ForgeConfigSpec.ValueSpec;
+                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:16: error: cannot find symbol
+public class EditValueScreen<T> extends Screen {
+                                        ^
+  symbol: class Screen
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:18: error: cannot find symbol
+	final Screen parent;
+	      ^
+  symbol:   class Screen
+  location: class EditValueScreen<T>
+  where T is a type-variable:
+    T extends Object declared in class EditValueScreen
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:19: error: cannot find symbol
+	final ConfigValue<T> value;
+	      ^
+  symbol:   class ConfigValue
+  location: class EditValueScreen<T>
+  where T is a type-variable:
+    T extends Object declared in class EditValueScreen
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:21: error: cannot find symbol
+	final ITextComponent info;
+	      ^
+  symbol:   class ITextComponent
+  location: class EditValueScreen<T>
+  where T is a type-variable:
+    T extends Object declared in class EditValueScreen
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:22: error: cannot find symbol
+	TextFieldWidget edit;
+	^
+  symbol:   class TextFieldWidget
+  location: class EditValueScreen<T>
+  where T is a type-variable:
+    T extends Object declared in class EditValueScreen
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:25: error: cannot find symbol
+	protected EditValueScreen(Screen parent, ValueSpec vspec, ConfigValue<T> value, String name) {
+	                          ^
+  symbol:   class Screen
+  location: class EditValueScreen<T>
+  where T is a type-variable:
+    T extends Object declared in class EditValueScreen
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:25: error: cannot find symbol
+	protected EditValueScreen(Screen parent, ValueSpec vspec, ConfigValue<T> value, String name) {
+	                                         ^
+  symbol:   class ValueSpec
+  location: class EditValueScreen<T>
+  where T is a type-variable:
+    T extends Object declared in class EditValueScreen
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:25: error: cannot find symbol
+	protected EditValueScreen(Screen parent, ValueSpec vspec, ConfigValue<T> value, String name) {
+	                                                          ^
+  symbol:   class ConfigValue
+  location: class EditValueScreen<T>
+  where T is a type-variable:
+    T extends Object declared in class EditValueScreen
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\EditValueScreen.java:73: error: cannot find symbol
+	public void render(MatrixStack ms, int mx, int my, float t) {
+	                   ^
+  symbol:   class MatrixStack
+  location: class EditValueScreen<T>
+  where T is a type-variable:
+    T extends Object declared in class EditValueScreen
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\BaseTileEntity.java:146: error: method does not override or implement a method from a supertype
+	@Override
+	^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:38: warning: [removal] bus() in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = Lib.ID, bus = EventBusSubscriber.Bus.MOD)
+                                    ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:38: warning: [removal] Bus in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = Lib.ID, bus = EventBusSubscriber.Bus.MOD)
+                                                            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:35: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+			if (!(shouldDrain(i) && resource.isFluidEqual(getFluidInTank(i)))) continue;
+			                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:64: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (stack.isFluidEqual(resource)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:129: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+				if (resource.isFluidEqual(IMultiFluidHandler.this.getFluidInTank(tank)))
+				            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:82: error: cannot find symbol
+			stack = insertItemStackedLocal(this, stack, false);
+			        ^
+  symbol:   method insertItemStackedLocal(Assembler,ItemStack,boolean)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:258: error: cannot find symbol
+		return copyStackWithSize(stack, stack.getCount() - m);
+		       ^
+  symbol:   method copyStackWithSize(ItemStack,int)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:267: error: cannot find symbol
+		if (simulate) return copyStackWithSize(stack, amount);
+		                     ^
+  symbol:   method copyStackWithSize(ItemStack,int)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:127: error: cannot find symbol
+		ModelData data = TileEntityModel.MODEL_DATA_BUILDER.build();
+		^
+  symbol:   class ModelData
+  location: class MicroBlockItem
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:127: error: cannot find symbol
+		ModelData data = TileEntityModel.MODEL_DATA_BUILDER.build();
+		                                ^
+  symbol:   variable MODEL_DATA_BUILDER
+  location: class TileEntityModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\AdvancedContainer.java:299: error: level has private access in Entity
+				if(te.isRemoved() || te.getLevel() != playerIn.level) return false;
+				                                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\AdvancedContainer.java:300: error: incompatible types: Vec3 cannot be converted to Vec3i
+				if(!te.getBlockPos().closerThan(playerIn.position(), 8)) return false;
+				                                                 ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerEnergySupply.java:97: error: incompatible types: void cannot be converted to ModularGui<ContainerEnergySupply>
+		return gui.setComps(frame, false);
+		                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\NetworkHandler.java:90: error: world has private access in DimPos
+		PacketDistributor.sendToPlayersNear((net.minecraft.server.level.ServerLevel)pos.world, null,
+		                                                                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerItemSupply.java:70: error: constructor Slider in class Slider cannot be applied to given types;
+		new Slider(
+		^
+  required: Object[]
+  found:    GuiFrame,int,int,int,int,int,int,int,boolean,DoubleSupplier,(x)->{ if [...]x); },<null>,int,int
+  reason: varargs mismatch; Object is not a functional interface
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerItemSupply.java:88: error: bad operand types for binary operator '=='
+					0, null, (a) -> gui.sendPkt(a == 0 ? k : (byte)(k | 16))
+					                              ^
+  first type:  Object
+  second type: int
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerItemSupply.java:91: error: incompatible types: void cannot be converted to ModularGui<ContainerItemSupply>
+		return gui.setComps(frame, false);
+		                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerFluidSupply.java:69: error: constructor Slider in class Slider cannot be applied to given types;
+		new Slider(
+		^
+  required: Object[]
+  found:    GuiFrame,int,int,int,int,int,int,int,boolean,DoubleSupplier,(x)->{ if [...]x); },<null>,int,int
+  reason: varargs mismatch; Object is not a functional interface
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerFluidSupply.java:87: error: bad operand types for binary operator '=='
+					0, null, (a) -> gui.sendPkt(a == 0 ? k : (byte)(k | 16))
+					                              ^
+  first type:  Object
+  second type: int
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerFluidSupply.java:90: error: incompatible types: void cannot be converted to ModularGui<ContainerFluidSupply>
+		return gui.setComps(frame, false);
+		                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:81: error: incompatible types: GuiFrame cannot be converted to GuiCompGroup
+		new ItemCounts(frame, 126, 54, 43, 15, sync.buffer());
+		               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:82: error: cannot find symbol
+		gui.slotTooltips.put(0, CFG_SERVER.canCutBlocks.get() ? "gui.cd4017be.destroy" : "gui.cd4017be.destroy_d");
+		   ^
+  symbol:   variable slotTooltips
+  location: variable gui of type ModularGui<ContainerAssembler>
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:83: error: cannot find symbol
+		gui.slotTooltips.put(1, CFG_SERVER.canReplicate.get() ? "gui.cd4017be.replicate" : "gui.cd4017be.replicate_d");
+		   ^
+  symbol:   variable slotTooltips
+  location: variable gui of type ModularGui<ContainerAssembler>
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:84: error: incompatible types: void cannot be converted to ModularGui<ContainerAssembler>
+		return gui.setComps(frame, false);
+		                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:93: error: incompatible types: GuiCompGroup cannot be converted to GuiFrame
+			super(parent, w, h, x, y);
+			      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:97: error: method does not override or implement a method from a supertype
+		@Override
+		^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:113: error: cannot find symbol
+				parent.drawRect(stack, x, y, 192 + (c - '0' << 2), 0, 4, 6);
+				^
+  symbol:   variable parent
+  location: class ItemCounts
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:144: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 202, 80, 0, null, send(gui, 0)).tooltip("gui.cd4017be.shift0");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:145: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 202, 16, 0, null, send(gui, 1)).tooltip("gui.cd4017be.shift1");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:146: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 234, 67, 0, null, send(gui, 2)).tooltip("gui.cd4017be.shift2");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:147: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 170, 29, 0, null, send(gui, 3)).tooltip("gui.cd4017be.shift3");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:148: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 234, 29, 0, null, send(gui, 4)).tooltip("gui.cd4017be.shift4");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:149: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 10, 10, 170, 67, 0, null, send(gui, 5)).tooltip("gui.cd4017be.shift5");
+		                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:150: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 8, 18, 235, 44, 0, null, send(gui, 6)).tooltip("gui.cd4017be.rot_right");
+		                                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:151: error: incompatible types: IntConsumer cannot be converted to Consumer<Object>
+		new Button(frame, 8, 18, 170, 44, 0, null, send(gui, 7)).tooltip("gui.cd4017be.rot_left");
+		                                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:152: error: cannot find symbol
+		gui.slotTooltips.put(0, "gui.cd4017be.merge");
+		   ^
+  symbol:   variable slotTooltips
+  location: variable gui of type ModularGui<ContainerGrid>
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerGrid.java:153: error: incompatible types: void cannot be converted to ModularGui<ContainerGrid>
+		return gui.setComps(frame, false);
+		                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:128: error: cannot find symbol
+				{pkt.writeItem(val);}
+				    ^
+  symbol:   method writeItem(ItemStack)
+  location: variable pkt of type FriendlyByteBuf
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:130: error: cannot find symbol
+				{return pkt.readItem();}
+				           ^
+  symbol:   method readItem()
+  location: variable pkt of type FriendlyByteBuf
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:125: error: cannot find symbol
+			nbt -> nbt instanceof CompoundTag ? ItemStack.of((CompoundTag)nbt) : ItemStack.EMPTY,
+			                                             ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:124: error: incompatible types: CompoundTag cannot be converted to Provider
+			val -> val.isEmpty() ? null : val.save(new CompoundTag()),
+			                                       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:135: error: cannot find symbol
+			nbt -> nbt instanceof CompoundTag ? FluidStack.loadFluidStackFromNBT((CompoundTag)nbt) : null,
+			                                              ^
+  symbol:   method loadFluidStackFromNBT(CompoundTag)
+  location: class FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Encoders.java:134: error: cannot find symbol
+			val -> val == null ? null : val.writeToNBT(new CompoundTag()),
+			                               ^
+  symbol:   method writeToNBT(CompoundTag)
+  location: variable val of type FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\StateSyncServer.java:294: error: cannot find symbol
+				if (item.canBeDepleted())
+				        ^
+  symbol:   method canBeDepleted()
+  location: variable item of type Item
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:131: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		return !fixed || fluid.isFluidEqual(stack);
+		                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:144: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (fluid.isFluidEqual(res)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:153: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		if (fluid.isEmpty() || !fluid.isFluidEqual(res))
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:56: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (fluid.isFluidEqual(res)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:69: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		if (fluid.isEmpty() || !fluid.isFluidEqual(res)) return FluidStack.EMPTY;
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\slot\SlotFluidHandler.java:94: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+					: f.isEmpty() || f.isFluidEqual(stack);
+					                  ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\FluidRenderer.java:18: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class FluidRenderer {
+       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\MovedBlock.java:17: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class MovedBlock {
+       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+100 errors
+13 warnings
+
+
+> Task :compileJava FAILED
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 7s
+2 actionable tasks: 1 executed, 1 up-to-date

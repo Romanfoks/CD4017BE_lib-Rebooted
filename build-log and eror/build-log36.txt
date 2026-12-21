@@ -1,0 +1,502 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Invalid Java installation found at 'C:\Users\surja\.jdks\openjdk-25.0.2' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+Invalid Java installation found at 'C:\Users\surja\.jdks\graalvm-jdk-17.0.12' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\math\MCConv.java:5: error: cannot find symbol
+import net.minecraft.world.phys.Vec3i;
+                               ^
+  symbol:   class Vec3i
+  location: package net.minecraft.world.phys
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\math\MCConv.java:9: error: cannot find symbol
+	public static float[] blockRelVecF(Vec3i vec, BlockPos pos) {
+	                                   ^
+  symbol:   class Vec3i
+  location: class MCConv
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:40: error: cannot find symbol
+import net.minecraft.world.phys.Vec3i;
+                               ^
+  symbol:   class Vec3i
+  location: package net.minecraft.world.phys
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:4: error: cannot find symbol
+import static net.minecraft.world.phys.Vec3i.upFromBottomCenterOf;
+                                      ^
+  symbol:   class Vec3i
+  location: package net.minecraft.world.phys
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:4: error: static import only from classes and interfaces
+import static net.minecraft.world.phys.Vec3i.upFromBottomCenterOf;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\DimPos.java:16: error: cannot find symbol
+import net.minecraft.core.Vec3ii;
+                         ^
+  symbol:   class Vec3ii
+  location: package net.minecraft.core
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\DimPos.java:52: error: cannot find symbol
+	public DimPos(Vec3ii source, Level world) {
+	              ^
+  symbol:   class Vec3ii
+  location: class DimPos
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\DimPos.java:61: error: cannot find symbol
+	public DimPos(Vec3ii source, ResourceKey<Level> dim) {
+	              ^
+  symbol:   class Vec3ii
+  location: class DimPos
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\DimPos.java:148: error: cannot find symbol
+	public int compareTo(Vec3ii o) {
+	                     ^
+  symbol:   class Vec3ii
+  location: class DimPos
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\DimPos.java:158: error: cannot find symbol
+	public double distSqr(Vec3ii to) {
+	                      ^
+  symbol:   class Vec3ii
+  location: class DimPos
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:23: error: cannot find symbol
+import net.neoforged.neoforge.client.event.GuiScreenEvent;
+                                          ^
+  symbol:   class GuiScreenEvent
+  location: package net.neoforged.neoforge.client.event
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:91: error: package KeyboardKeyPressedEvent does not exist
+	public void keyPressed(KeyboardKeyPressedEvent.Pre event) {
+	                                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:110: error: package KeyboardKeyReleasedEvent does not exist
+	public void keyReleased(KeyboardKeyReleasedEvent.Pre event) {
+	                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:131: error: package KeyboardCharTypedEvent does not exist
+	public void keyTyped(KeyboardCharTypedEvent.Pre event) {
+	                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:143: error: package GuiScreenEvent does not exist
+	public void render(GuiScreenEvent.BackgroundDrawnEvent e) {
+	                                 ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\Orientation.java:8: error: cannot find symbol
+import net.minecraft.core.Vec3ii;
+                         ^
+  symbol:   class Vec3ii
+  location: package net.minecraft.core
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\GuiCompGroup.java:4: error: cannot find symbol
+import static net.minecraft.client.gui.GuiGraphics.drawHoveringText;
+^
+  symbol:   static drawHoveringText
+  location: class GuiGraphics
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\GridHostItem.java:4: error: cannot find symbol
+import static net.neoforged.neoforge.network.PacketDistributor.openGui;
+^
+  symbol:   static openGui
+  location: class PacketDistributor
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:24: error: package net.neoforged.neoforge.client.event.GuiScreenEvent does not exist
+import net.neoforged.neoforge.client.event.GuiScreenEvent.*;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:10: error: cannot find symbol
+import net.minecraft.client.gui.components.Button.OnTooltip;
+                                                 ^
+  symbol:   class OnTooltip
+  location: class Button
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\TileEntityModel.java:100: error: cannot find symbol
+	public static class Baked implements IDynamicBakedModel {
+	                                     ^
+  symbol:   class IDynamicBakedModel
+  location: class TileEntityModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\Util.java:19: error: cannot find symbol
+import net.minecraft.world.phys.Vec3i;
+                               ^
+  symbol:   class Vec3i
+  location: package net.minecraft.world.phys
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\Util.java:20: error: cannot find symbol
+import net.minecraft.core.Vec3ii;
+                         ^
+  symbol:   class Vec3ii
+  location: package net.minecraft.core
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\Util.java:207: error: package TickEvent does not exist
+	public void renderTick(TickEvent.RenderTickEvent event) {
+	                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\Util.java:220: error: cannot find symbol
+	public static int[] texturedRect(Vec3i p, Vec3i w, Vec3i h, Vec2 t0, Vec2 t1, int color, int light) {
+	                                 ^
+  symbol:   class Vec3i
+  location: class Util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\Util.java:220: error: cannot find symbol
+	public static int[] texturedRect(Vec3i p, Vec3i w, Vec3i h, Vec2 t0, Vec2 t1, int color, int light) {
+	                                          ^
+  symbol:   class Vec3i
+  location: class Util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\Util.java:220: error: cannot find symbol
+	public static int[] texturedRect(Vec3i p, Vec3i w, Vec3i h, Vec2 t0, Vec2 t1, int color, int light) {
+	                                                   ^
+  symbol:   class Vec3i
+  location: class Util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\GridPart.java:90: error: cannot find symbol
+		if (!player.level().isClientSide && player.getMainInteractionHandItem().getItem() instanceof IGridItem) {
+		                                          ^
+  symbol:   method getMainInteractionHandItem()
+  location: variable player of type Player
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\GridPart.java:287: error: cannot find symbol
+		Item item = ITEMS.getValue(ResourceLocation.parse(nbt.getString("id")));
+		            ^
+  symbol:   variable ITEMS
+  location: class GridPart
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:23: error: JitBakedModel is not abstract and does not override abstract method getQuads(BlockState,Direction,RandomSource) in BakedModel
+public class JitBakedModel implements BakedModel {
+       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:30: error: cannot find symbol
+		data.setData(JIT_BAKED_MODEL, jm);
+		    ^
+  symbol:   method setData(ModelProperty<BakedModel>,JitBakedModel)
+  location: variable data of type ModelData
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:57: error: method does not override or implement a method from a supertype
+	@Override
+	^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:95: error: incompatible types: boolean cannot be converted to int
+				vb.putBulkData(mat, quad, 1, 1, 1, light, overlayColor, true);
+				                                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\IGridItem.java:35: error: incompatible types: Vec3 cannot be converted to Vec3i
+		BlockPos pos = new BlockPos(context.getClickLocation().add(
+		                                                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\block\BlockTE.java:96: error: incompatible types: TEFactory<T> cannot be converted to String
+		return makeTEType(factory, this);
+		                  ^
+  where T is a type-variable:
+    T extends BlockEntity declared in class BlockTE
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\block\BlockTE.java:148: error: method does not override or implement a method from a supertype
+	@Override
+	^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\block\BlockTE.java:164: error: incompatible types: ISpecialContainerProvider cannot be converted to Consumer<RegistryFriendlyByteBuf>
+			splayer.openMenu(ncp, (Consumer<net.minecraft.network.RegistryFriendlyByteBuf>)(ISpecialContainerProvider)ncp);
+			                                                                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\block\BlockTE.java:202: error: method does not override or implement a method from a supertype
+	@Override
+	^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:45: warning: [removal] bus() in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = Lib.ID, bus = Bus.MOD)
+                                    ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:45: warning: [removal] Bus in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = Lib.ID, bus = Bus.MOD)
+                                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\SyncTileEntity.java:55: error: cannot find symbol
+			if (net.minecraft.world.phys.Vec3.atLowerCornerOf(worldPosition).distSqr(
+			                                                                ^
+  symbol:   method distSqr(double,double,double)
+  location: class Vec3
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\SyncTileEntity.java:85: error: cannot find symbol
+			if (player.isAlive() && net.minecraft.world.phys.Vec3.atLowerCornerOf(worldPosition).distSqr(
+			                                                                                    ^
+  symbol:   method distSqr(double,double,double)
+  location: class Vec3
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:78: error: cannot find symbol
+		Vec3i from = player.getEyePosition(0);
+		^
+  symbol:   class Vec3i
+  location: class Grid
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:79: error: cannot find symbol
+		Vec3i to = from.add(player.getViewVector(0).scale(5));
+		^
+  symbol:   class Vec3i
+  location: class Grid
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:187: error: method serializeNBT in class ExtGridPorts cannot be applied to given types;
+			nbt.put("extIO", extPorts.serializeNBT());
+			                         ^
+  required: Provider
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:208: error: method deserializeNBT in class ExtGridPorts cannot be applied to given types;
+				extPorts.deserializeNBT((LongArrayTag)nbt.get("extIO"));
+				        ^
+  required: Provider,LongArrayTag
+  found:    LongArrayTag
+  reason: actual and formal argument lists differ in length
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:67: error: cannot find symbol
+			Slot s = new Slot(ItemStackCopyHelper.copyStackWithSize(stack, 1));
+			                  ^
+  symbol:   variable ItemStackCopyHelper
+  location: class ItemSupply
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:79: error: cannot find symbol
+		return ItemStackCopyHelper.copyStackWithSize(s.stack, amount);
+		       ^
+  symbol:   variable ItemStackCopyHelper
+  location: class ItemSupply
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:92: error: incompatible types: CompoundTag cannot be converted to Provider
+			CompoundTag tag = s.stack.save(new CompoundTag(), level.registryAccess());
+			                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:106: error: cannot find symbol
+			Slot s = new Slot(ItemStack.of(level.registryAccess(), tag));
+			                           ^
+  symbol:   method of(RegistryAccess,CompoundTag)
+  location: class ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:55: error: cannot find symbol
+			if (s < inv.length) inv[s] = ItemStack.of(tag);
+			                                      ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:64: error: incompatible types: CompoundTag cannot be converted to Provider
+				inv[i].save(tag);
+				            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:74: error: cannot find symbol
+			items[i] = ItemStack.of(list.getCompound(i));
+			                    ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:81: error: cannot find symbol
+			items[i] = ItemStack.of(list.getCompound(i));
+			                    ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:90: error: incompatible types: CompoundTag cannot be converted to Provider
+				item.save(tag);
+				          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:103: error: incompatible types: CompoundTag cannot be converted to Provider
+		item.save(nbt);
+		          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:115: error: cannot find symbol
+		ItemStack item = ItemStack.of(nbt);
+		                          ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:132: error: cannot find symbol
+				item.isDamageable(stack) || item.shouldOverrideMultiplayerNbt()
+				                                ^
+  symbol:   method shouldOverrideMultiplayerNbt()
+  location: variable item of type Item
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:133: error: cannot find symbol
+					? stack.getShareTag() : null
+					       ^
+  symbol:   method getShareTag()
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:148: error: cannot find symbol
+		itemstack.readShareTag(buf.readNbt());
+		         ^
+  symbol:   method readShareTag(CompoundTag)
+  location: variable itemstack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:157: error: cannot find symbol
+				fluid.writeToNBT(tag);
+				     ^
+  symbol:   method writeToNBT(CompoundTag)
+  location: variable fluid of type FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:166: error: cannot find symbol
+			fluids[i] = FluidStack.loadFluidStackFromNBT(list.getCompound(i));
+			                      ^
+  symbol:   method loadFluidStackFromNBT(CompoundTag)
+  location: class FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:240: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+			if (fluid.isFluidEqual(stack)) {
+			         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:328: error: level has private access in Entity
+		ItemEntity ei = new ItemEntity(entity.level, entity.getX(), entity.getY(), entity.getZ(), stack);
+		                                     ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:329: error: level has private access in Entity
+		entity.level.addFreshEntity(ei);
+		      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:346: error: cannot find symbol
+		buf.writeFluidStack(stack);
+		   ^
+  symbol:   method writeFluidStack(FluidStack)
+  location: variable buf of type FriendlyByteBuf
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:350: error: cannot find symbol
+		return buf.readFluidStack();
+		          ^
+  symbol:   method readFluidStack()
+  location: variable buf of type FriendlyByteBuf
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:354: error: cannot find symbol
+		CompoundTag nbt = stack.getTag();
+		                       ^
+  symbol:   method getTag()
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:355: error: cannot find symbol
+		if (nbt == null) stack.setTag(nbt = new CompoundTag());
+		                      ^
+  symbol:   method setTag(CompoundTag)
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:367: error: cannot find symbol
+		return BuiltInRegistries.ITEM.getValue(ResourceLocation.parse(id));
+		                             ^
+  symbol:   method getValue(ResourceLocation)
+  location: variable ITEM of type DefaultedRegistry<Item>
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:377: error: method pickupBlock in interface BucketPickup cannot be applied to given types;
+		ItemStack stack = ((BucketPickup)block).pickupBlock(world, pos, state);
+		                                       ^
+  required: Player,LevelAccessor,BlockPos,BlockState
+  found:    Level,BlockPos,BlockState
+  reason: actual and formal argument lists differ in length
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:380: error: cannot find symbol
+			new FluidStack(((BucketItem)item).getFluid(), BUCKET_VOLUME)
+			                                 ^
+  symbol:   method getFluid()
+  location: class BucketItem
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:132: error: cannot find symbol
+		ListTag list = stack.getOrCreateTagElement(BlockTE.TE_TAG)
+		                    ^
+  symbol:   method getOrCreateTagElement(String)
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:146: error: cannot find symbol
+				if (canItemStacksStack(stack, stack1)) {
+				    ^
+  symbol:   method canItemStacksStack(ItemStack,ItemStack)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:190: error: cannot find symbol
+				if (!canItemStacksStack(stack, assembly[i])) continue;
+				     ^
+  symbol:   method canItemStacksStack(ItemStack,ItemStack)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:214: error: cannot find symbol
+		if (!canItemStacksStack(stack, stack1)) return stack;
+		     ^
+  symbol:   method canItemStacksStack(ItemStack,ItemStack)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:246: error: cannot find symbol
+		if (m <= 0 || n > 0 && !canItemStacksStack(stack0, stack)) return stack;
+		                        ^
+  symbol:   method canItemStacksStack(ItemStack,ItemStack)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:255: error: cannot find symbol
+		return copyStackWithSize(stack, stack.getCount() - m);
+		       ^
+  symbol:   method copyStackWithSize(ItemStack,int)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:264: error: cannot find symbol
+		if (simulate) return copyStackWithSize(stack, amount);
+		                     ^
+  symbol:   method copyStackWithSize(ItemStack,int)
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\DocumentedBlockItem.java:28: error: cannot find symbol
+		this.setRegistryName(id.builtInRegistryHolder().key().location());
+		    ^
+  symbol: method setRegistryName(ResourceLocation)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\DocumentedBlockItem.java:51: error: method does not override or implement a method from a supertype
+	@Override
+	^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\DocumentedBlockItem.java:55: error: incompatible types: Level cannot be converted to TooltipContext
+		super.appendHoverText(stack, world, tooltip, flag);
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\TEModeledItem.java:33: error: cannot find symbol
+		te.load(stack.getOrCreateTagElement(BlockTE.TE_TAG));
+		             ^
+  symbol:   method getOrCreateTagElement(String)
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\TEModeledItem.java:42: error: cannot find symbol
+		CompoundTag nbt = stack.getTagElement(BlockTE.TE_TAG);
+		                       ^
+  symbol:   method getTagElement(String)
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\TEModeledItem.java:43: error: cannot find symbol
+		if (nbt == null) return ModelData.INSTANCE;
+		                                 ^
+  symbol:   variable INSTANCE
+  location: class ModelData
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\GridHostItem.java:31: error: cannot find symbol
+			openGui((ServerPlayer)player, this, pkt -> pkt.writeByte(slot));
+			^
+  symbol:   method openGui(ServerPlayer,GridHostItem,(pkt)->pkt[...]slot))
+  location: class GridHostItem
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\GridHostItem.java:33: error: cannot find symbol
+		return sidedSuccess(player.getItemInInteractionHand(hand), world.isClientSide);
+		                          ^
+  symbol:   method getItemInInteractionHand(InteractionHand)
+  location: variable player of type Player
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\DocumentedItem.java:59: error: method does not override or implement a method from a supertype
+	@Override
+	^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\DocumentedItem.java:63: error: incompatible types: Level cannot be converted to TooltipContext
+		super.appendHoverText(stack, world, tooltip, flag);
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\DocumentedItem.java:88: error: method does not override or implement a method from a supertype
+	@Override
+	^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\DocumentedItem.java:90: error: cannot find symbol
+		if (extraTab == null) return super.getCreativeTabs();
+		                                  ^
+  symbol: method getCreativeTabs()
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\DocumentedItem.java:91: error: cannot find symbol
+		return ImmutableList.of(category, extraTab);
+		                        ^
+  symbol:   variable category
+  location: class DocumentedItem
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:55: error: method does not override or implement a method from a supertype
+	@Override
+	^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:57: error: cannot find symbol
+		if (this.allowdedIn(group)) {
+		        ^
+  symbol: method allowdedIn(CreativeModeTab)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:66: error: cannot find symbol
+		ItemStack cont = ItemStack.of(stack.getOrCreateTag());
+		                                   ^
+  symbol:   method getOrCreateTag()
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:82: error: cannot find symbol
+		CompoundTag tag = stack.getOrCreateTag();
+		                       ^
+  symbol:   method getOrCreateTag()
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:84: error: cannot find symbol
+			player, hand, ItemStack.of(tag), hit
+			                       ^
+  symbol:   method of(CompoundTag)
+  location: class ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:102: error: cannot find symbol
+				upFromBottomCenterOf(pos, 1),
+				^
+  symbol:   method upFromBottomCenterOf(BlockPos,int)
+  location: class MicroBlockItem
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:120: error: cannot find symbol
+		CompoundTag nbt = stack.save(ret.getOrCreateTag());
+		                                ^
+  symbol:   method getOrCreateTag()
+  location: variable ret of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:129: error: cannot find symbol
+		BlockState state = Block.stateById(stack.getOrCreateTag().getInt("state"));
+		                                        ^
+  symbol:   method getOrCreateTag()
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\AdvancedContainer.java:239: warning: [removal] isFluidStackIdentical(FluidStack) in FluidStack has been deprecated and marked for removal
+				if (!fluidO.isFluidStackIdentical(fluidN))
+				           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\AdvancedContainer.java:244: error: method equals in class Object cannot be applied to given types;
+				if (!itemO.equals(itemN, true))
+				          ^
+  required: Object
+  found:    ItemStack,boolean
+  reason: actual and formal argument lists differ in length
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\AdvancedContainer.java:299: error: level has private access in Entity
+				if(te.isRemoved() || te.getLevel() != playerIn.level) return false;
+				                                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\AdvancedContainer.java:300: error: incompatible types: Vec3 cannot be converted to Vec3i
+				if(!te.getBlockPos().closerThan(playerIn.position(), 8)) return false;
+				                                                 ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ModularGui.java:117: warning: [removal] getDisplayName() in FluidStack has been deprecated and marked for removal
+			info.add(stack != null ? stack.getDisplayName().getString() : translate("cd4017be.tankEmpty"));
+			                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:56: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (fluid.isFluidEqual(res)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:69: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		if (fluid.isEmpty() || !fluid.isFluidEqual(res)) return FluidStack.EMPTY;
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\slot\SlotFluidHandler.java:94: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+					: f.isEmpty() || f.isFluidEqual(stack);
+					                  ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\FluidRenderer.java:18: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class FluidRenderer {
+       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\MovedBlock.java:17: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class MovedBlock {
+       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+100 errors
+10 warnings
+
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 10s
+2 actionable tasks: 1 executed, 1 up-to-date

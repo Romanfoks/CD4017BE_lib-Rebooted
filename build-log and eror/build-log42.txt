@@ -1,0 +1,179 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Invalid Java installation found at 'C:\Users\surja\.jdks\openjdk-25.0.2' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+Invalid Java installation found at 'C:\Users\surja\.jdks\graalvm-jdk-17.0.12' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\DocumentedBlockItem.java:51: error: package Item does not exist
+	public void appendHoverText(ItemStack stack, @Nullable Item.TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+	                                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:45: warning: [removal] bus() in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = Lib.ID, bus = Bus.MOD)
+                                    ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:45: warning: [removal] Bus in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = Lib.ID, bus = Bus.MOD)
+                                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:244: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+			if (fluid.isFluidEqual(stack)) {
+			         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\AdvancedContainer.java:239: warning: [removal] isFluidStackIdentical(FluidStack) in FluidStack has been deprecated and marked for removal
+				if (!fluidO.isFluidStackIdentical(fluidN))
+				           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ModularGui.java:118: warning: [removal] getDisplayName() in FluidStack has been deprecated and marked for removal
+			info.add(stack != null ? stack.getDisplayName().getString() : translate("cd4017be.tankEmpty"));
+			                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:143: warning: [removal] BackgroundRendered in ScreenEvent has been deprecated and marked for removal
+	public void render(ScreenEvent.BackgroundRendered e) {
+	                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\slot\SlotFluidHandler.java:94: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+					: f.isEmpty() || f.isFluidEqual(stack);
+					                  ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ConfigGui.java:75: error: no suitable method found for get(Object[])
+		ValueSpec vspec = (ValueSpec)spec.getSpec().get(cv.getPath().toArray(new Object[0]));
+		                                           ^
+    method UnmodifiableConfig.<T#1>get(String) is not applicable
+      (cannot infer type-variable(s) T#1
+        (argument mismatch; no instance(s) of type variable(s) T#2 exist so that T#2[] conforms to String))
+    method UnmodifiableConfig.<T#3>get(List<String>) is not applicable
+      (cannot infer type-variable(s) T#3
+        (argument mismatch; no instance(s) of type variable(s) T#2 exist so that T#2[] conforms to List<String>))
+  where T#1,T#2,T#3 are type-variables:
+    T#1 extends Object declared in method <T#1>get(String)
+    T#2 extends Object declared in method <T#2>toArray(T#2[])
+    T#3 extends Object declared in method <T#3>get(List<String>)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\FluidRenderer.java:18: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class FluidRenderer {
+       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\GridModels.java:30: error: incompatible types: RandomSource cannot be converted to Random
+	private static final Random RAND = net.minecraft.util.RandomSource.create();
+	                                                                         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\GridModels.java:95: error: incompatible types: Random cannot be converted to RandomSource
+		for (BakedQuad quad : model.getQuads(null, face, RAND, ModelData.EMPTY, null))
+		                                                 ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\GridModels.java:110: error: incompatible types: Random cannot be converted to RandomSource
+		for (BakedQuad quad : MODELS.getModel(ModelResourceLocation.inventory(key)).getQuads(null, null, RAND, ModelData.EMPTY, null))
+		                                                                                                 ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:129: error: cannot find symbol
+		RandomSource rand = RandomSource.create();
+		^
+  symbol:   class RandomSource
+  location: class MicroBlockFace
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:129: error: cannot find symbol
+		RandomSource rand = RandomSource.create();
+		                    ^
+  symbol:   variable RandomSource
+  location: class MicroBlockFace
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ScriptModel.java:98: error: method does not override or implement a method from a supertype
+		@Override
+		^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ScriptModel.java:128: error: incompatible types: try-with-resources not applicable to variable type
+			try(Resource r = resource.get()) {
+			             ^
+    (Resource cannot be converted to AutoCloseable)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\TileEntityModel.java:208: error: method does not override or implement a method from a supertype
+		@Override
+		^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\TileEntityModel.java:243: error: cannot find symbol
+	.withProperty(PartModel.PART_MODELS)
+	^
+  symbol:   method withProperty(ModelProperty<List<PartModel>>)
+  location: class Builder
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\Util.java:247: error: cannot find symbol
+		int l = com.mojang.blaze3d.vertex.DefaultVertexFormat.BLOCK.getIntegerSize();
+		                                                           ^
+  symbol:   method getIntegerSize()
+  location: variable BLOCK of type VertexFormat
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\Util.java:250: error: cannot find symbol
+		ByteBuffer bb = b.buildOrThrow().buffer();
+		                                ^
+  symbol:   method buffer()
+  location: class MeshData
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\BaseSound.java:14: error: SoundEvent(ResourceLocation,float,boolean) has private access in SoundEvent
+		super(id, 1F, true);
+		^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\NBTRecipe.java:35: error: no suitable constructor found for ShapedRecipe(ResourceLocation,String,int,int,NonNullList<Ingredient>,ItemStack)
+		super(name, group, w, h, in, out);
+		^
+    constructor ShapedRecipe.ShapedRecipe(String,CraftingBookCategory,ShapedRecipePattern,ItemStack,boolean) is not applicable
+      (actual and formal argument lists differ in length)
+    constructor ShapedRecipe.ShapedRecipe(String,CraftingBookCategory,ShapedRecipePattern,ItemStack) is not applicable
+      (actual and formal argument lists differ in length)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\NBTRecipe.java:54: error: method does not override or implement a method from a supertype
+	@Override
+	^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\NBTRecipe.java:56: error: method getResultItem in class ShapedRecipe cannot be applied to given types;
+		ItemStack out = this.getResultItem().copy();
+		                    ^
+  required: Provider
+  found:    no arguments
+  reason: actual and formal argument lists differ in length
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\NBTRecipe.java:57: error: cannot find symbol
+		if (!out.hasTag()) out.setTag(new CompoundTag());
+		        ^
+  symbol:   method hasTag()
+  location: variable out of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\NBTRecipe.java:57: error: cannot find symbol
+		if (!out.hasTag()) out.setTag(new CompoundTag());
+		                      ^
+  symbol:   method setTag(CompoundTag)
+  location: variable out of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\NBTRecipe.java:60: error: cannot find symbol
+			if (stack.hasTag())
+			         ^
+  symbol:   method hasTag()
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\NBTRecipe.java:62: error: cannot find symbol
+					if (stack.getTag().contains(nbtVars[j]) && !applyTag(out.getTag(), stack.getTag().get(nbtVars[j]), j, out.getCount())) {
+					         ^
+  symbol:   method getTag()
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\NBTRecipe.java:62: error: cannot find symbol
+					if (stack.getTag().contains(nbtVars[j]) && !applyTag(out.getTag(), stack.getTag().get(nbtVars[j]), j, out.getCount())) {
+					                                                        ^
+  symbol:   method getTag()
+  location: variable out of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\NBTRecipe.java:62: error: cannot find symbol
+					if (stack.getTag().contains(nbtVars[j]) && !applyTag(out.getTag(), stack.getTag().get(nbtVars[j]), j, out.getCount())) {
+					                                                                        ^
+  symbol:   method getTag()
+  location: variable stack of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\templates\NBTRecipe.java:63: error: cannot find symbol
+						out.setTag(null);
+						   ^
+  symbol:   method setTag(<null>)
+  location: variable out of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemKey.java:37: error: cannot find symbol
+				if (!(item.isEmpty() ? other.items[i].isEmpty() : item.sameItem(other.items[i])))
+				                                                      ^
+  symbol:   method sameItem(ItemStack)
+  location: variable item of type ItemStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemStackCompat.java:15: error: incompatible types: Optional<ItemStack> cannot be converted to ItemStack
+		return ItemStack.parse(provider, tag);
+		                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\MovedBlock.java:17: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class MovedBlock {
+       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\SaferFakePlayer.java:26: error: inventory is not public in Player; cannot be accessed from outside package
+		this.inventory = new FullHotbarInventory(this);
+		    ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+27 errors
+9 warnings
+
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 9s
+2 actionable tasks: 1 executed, 1 up-to-date

@@ -1,0 +1,254 @@
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/IModelDataItem.java:12: interface ModelDataItem is public, should be declared in a file named ModelDataItem.java
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:6: cannot find symbol
+    symbol:   class TickableClient
+    location: class BaseTileEntity
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:7: cannot find symbol
+    symbol:   class TickableServer
+    location: class BaseTileEntity
+CD4017BE_lib/src/main/java/cd4017be/lib/tick/GateUpdater.java:16: cannot find symbol
+    symbol:   class Phase
+    location: class ServerTickEvent
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/EnergySupply.java:9: cannot find symbol
+    symbol:   class TickableServer
+    location: class BaseTileEntity
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/EnergySupply.java:26: cannot find symbol
+    symbol: class TickableServer
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:22: cannot find symbol
+    symbol:   class Capability
+    location: package net.neoforged.neoforge.capabilities
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:23: cannot find symbol
+    symbol:   class LazyOptional
+    location: package net.neoforged.neoforge.common.util
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:29: cannot find symbol
+    symbol:   class CapabilityItemHandler
+    location: package net.neoforged.neoforge.items
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:29: static import only from classes and interfaces
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:10: cannot find symbol
+    symbol:   class CapabilityItemHandler
+    location: package net.neoforged.neoforge.items
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:10: static import only from classes and interfaces
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:25: cannot find symbol
+    symbol:   class TickableServer
+    location: class BaseTileEntity
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:38: cannot find symbol
+    symbol:   class Capability
+    location: package net.neoforged.neoforge.capabilities
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:40: cannot find symbol
+    symbol:   class LazyOptional
+    location: package net.neoforged.neoforge.common.util
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:47: cannot find symbol
+    symbol: class TickableServer
+CD4017BE_lib/src/main/java/cd4017be/lib/network/GuiNetworkHandler.java:13: package net.neoforged.neoforge.client.event.GuiScreenEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/network/NetworkHandler.java:18: cannot find symbol
+    symbol:   class thread
+    location: package net.neoforged.fml.util
+CD4017BE_lib/src/main/java/cd4017be/lib/network/NetworkHandler.java:19: cannot find symbol
+    symbol:   class payload
+    location: package net.neoforged.neoforge.network
+CD4017BE_lib/src/main/java/cd4017be/lib/network/NetworkHandler.java:20: cannot find symbol
+    symbol:   class event
+    location: package net.neoforged.neoforge.network
+CD4017BE_lib/src/main/java/cd4017be/lib/network/NetworkHandler.java:21: cannot find symbol
+    symbol:   class Direction
+    location: package net.neoforged.neoforge.network
+CD4017BE_lib/src/main/java/cd4017be/lib/network/NetworkHandler.java:22: cannot find symbol
+    symbol:   class Context
+    location: package net.neoforged.neoforge.network.event
+CD4017BE_lib/src/main/java/cd4017be/lib/network/NetworkHandler.java:23: cannot find symbol
+    symbol:   class EventNetworkChannel
+    location: package net.neoforged.neoforge.network.event
+CD4017BE_lib/src/main/java/cd4017be/lib/network/NetworkHandler.java:31: cannot find symbol
+    symbol: class NetworkEvent
+CD4017BE_lib/src/main/java/cd4017be/lib/network/GuiNetworkHandler.java:82: package InitGuiEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/network/NetworkHandler.java:36: cannot find symbol
+    symbol:   class EventNetworkChannel
+    location: class NetworkHandler
+CD4017BE_lib/src/main/java/cd4017be/lib/network/NetworkHandler.java:62: cannot find symbol
+    symbol:   class NetworkEvent
+    location: class NetworkHandler
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipUtil.java:27: cannot find symbol
+    symbol:   class TranslatableComponent
+    location: class TooltipUtil
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipUtil.java:28: cannot find symbol
+    symbol:   class TranslatableComponent
+    location: class TooltipUtil
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipUtil.java:29: cannot find symbol
+    symbol:   class TextComponent
+    location: class TooltipUtil
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:23: cannot find symbol
+    symbol:   class GuiScreenEvent
+    location: package net.neoforged.neoforge.client.event
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:91: package KeyboardKeyPressedEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:110: package KeyboardKeyReleasedEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:131: package KeyboardCharTypedEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:143: package GuiScreenEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedItem.java:30: cannot find symbol
+    symbol:   class TranslatableComponent
+    location: class DocumentedItem
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:63: cannot find symbol
+    symbol:   class LazyOptional
+    location: class Assembler
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:379: cannot find symbol
+    symbol:   class Capability
+    location: class Assembler
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:379: cannot find symbol
+    symbol:   class LazyOptional
+    location: class Assembler
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:37: cannot find symbol
+    symbol:   class LazyOptional
+    location: class ItemSupply
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:46: cannot find symbol
+    symbol:   class Capability
+    location: class ItemSupply
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:46: cannot find symbol
+    symbol:   class LazyOptional
+    location: class ItemSupply
+CD4017BE_lib/src/main/java/cd4017be/lib/util/Utils.java:33: cannot find symbol
+    symbol:   class Capability
+    location: package net.neoforged.neoforge.capabilities
+CD4017BE_lib/src/main/java/cd4017be/lib/util/Utils.java:114: cannot find symbol
+    symbol:   class Capability
+    location: class Utils
+CD4017BE_lib/src/main/java/cd4017be/lib/util/Utils.java:131: cannot find symbol
+    symbol:   class Capability
+    location: class Utils
+CD4017BE_lib/src/main/java/cd4017be/lib/config/ModConfig.java:23: cannot find symbol
+    symbol:   class ForgeConfigSpec
+    location: class ModConfig
+CD4017BE_lib/src/main/java/cd4017be/lib/config/ModConfig.java:29: package ForgeConfigSpec does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:73: cannot find symbol
+    symbol:   class ServerLevel
+    location: class BlockTE<T>
+CD4017BE_lib/src/main/java/cd4017be/lib/util/Orientation.java:6: cannot find symbol
+    symbol:   class Matrix3f
+    location: package com.mojang.math
+CD4017BE_lib/src/main/java/cd4017be/lib/util/Orientation.java:46: cannot find symbol
+    symbol:   class Matrix3f
+    location: class Orientation
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiCompGroup.java:4: cannot find symbol
+    symbol:   static drawHoveringText
+    location: class GuiGraphics
+CD4017BE_lib/src/main/java/cd4017be/lib/item/GridHostItem.java:4: cannot find symbol
+    symbol:   static openGui
+    location: class PacketDistributor
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:24: package net.neoforged.neoforge.client.event.GuiScreenEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ConfigGui.java:10: cannot find symbol
+    symbol:   class OnTooltip
+    location: class Button
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ConfigGui.java:21: cannot find symbol
+    symbol:   class ForgeConfigSpec
+    location: class ConfigGui
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ConfigGui.java:24: cannot find symbol
+    symbol:   class ForgeConfigSpec
+    location: class ConfigGui
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ConfigGui.java:30: cannot find symbol
+    symbol:   class ForgeConfigSpec
+    location: class ConfigGui
+CD4017BE_lib/src/main/java/cd4017be/lib/network/SyncNetworkHandler.java:28: cannot find symbol
+    symbol:   class Phase
+    location: class ServerTickEvent
+CD4017BE_lib/src/main/java/cd4017be/lib/network/SyncNetworkHandler.java:29: cannot find symbol
+    symbol:   class ServerTickEvent
+    location: class ServerTickEvent
+CD4017BE_lib/src/main/java/cd4017be/lib/network/SyncNetworkHandler.java:114: cannot find symbol
+    symbol:   class ServerTickEvent
+    location: class SyncNetworkHandler
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ModelRef.java:17: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: package net.neoforged.neoforge.client.model
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ModelRef.java:18: cannot find symbol
+    symbol:   class IModelGeometry
+    location: package net.neoforged.neoforge.client.model.geometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ModelRef.java:21: cannot find symbol
+    symbol: class IModelGeometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ModelRef.java:31: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class ModelRef
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ModelRef.java:41: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class ModelRef
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModelBuilder.java:21: cannot find symbol
+    symbol:   class Vector4f
+    location: package com.mojang.math
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModelBuilder.java:23: cannot find symbol
+    symbol:   class Quaternion
+    location: package com.mojang.math
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:32: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: package net.neoforged.neoforge.client.model
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:33: cannot find symbol
+    symbol:   class IModelLoader
+    location: package net.neoforged.neoforge.client.model
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:34: cannot find symbol
+    symbol:   class IModelGeometry
+    location: package net.neoforged.neoforge.client.model.geometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:55: cannot find symbol
+    symbol: class IModelGeometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:65: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class ScriptModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:81: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class ScriptModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:93: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class ScriptModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:102: cannot find symbol
+    symbol:   class IModelLoader
+    location: class ScriptModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:33: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: package net.neoforged.neoforge.client.model
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:34: cannot find symbol
+    symbol:   class IModelLoader
+    location: package net.neoforged.neoforge.client.model
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:36: cannot find symbol
+    symbol:   class IModelGeometry
+    location: package net.neoforged.neoforge.client.model.geometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:59: cannot find symbol
+    symbol: class IModelGeometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:61: cannot find symbol
+    symbol:   class IModelGeometry
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:63: cannot find symbol
+    symbol:   class IModelGeometry
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:69: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:88: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:100: cannot find symbol
+    symbol:   class IDynamicBakedModel
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:203: cannot find symbol
+    symbol:   class IModelLoader
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:207: package TickEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/api/grid/ExtGridPorts.java:18: ExtGridPorts is not abstract and does not override abstract method deserializeNBT(Provider,LongArrayTag) in INBTSerializable
+CD4017BE_lib/src/main/java/cd4017be/api/grid/ExtGridPorts.java:77: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/api/grid/ExtGridPorts.java:82: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/api/grid/GridPart.java:90: level has private access in Entity
+CD4017BE_lib/src/main/java/cd4017be/api/grid/GridPart.java:90: cannot find symbol
+    symbol:   method getMainInteractionHandItem()
+    location: variable player of type Player
+CD4017BE_lib/src/main/java/cd4017be/api/grid/GridPart.java:287: cannot find symbol
+    symbol:   variable ITEMS
+    location: class GridPart
+CD4017BE_lib/src/main/java/cd4017be/api/grid/IGridHost.java:64: cannot find symbol
+    symbol:   method getItemInInteractionHand(hand == nu[...] hand)
+    location: variable player of type Player
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:23: JitBakedModel is not abstract and does not override abstract method getQuads(BlockState,Direction,RandomSource) in BakedModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:30: cannot find symbol
+    symbol:   method setData(ModelProperty<BakedModel>,JitBakedModel)
+    location: variable data of type ModelData
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:57: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:95: incompatible types: boolean cannot be converted to int
+CD4017BE_lib/src/main/java/cd4017be/api/grid/IGridItem.java:35: incompatible types: Vec3 cannot be converted to Vec3i
+CD4017BE_lib/src/main/java/cd4017be/api/grid/IGridItem.java:50: cannot find symbol
+    symbol:   method getItemInInteractionHand()
+    location: variable context of type BlockPlaceContext
+CD4017BE_lib/src/main/java/cd4017be/api/grid/IGridItem.java:50: cannot find symbol
+    symbol:   method getInteractionHand()
+    location: variable context of type BlockPlaceContext

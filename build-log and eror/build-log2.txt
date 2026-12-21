@@ -1,0 +1,523 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Invalid Java installation found at 'C:\Users\surja\.jdks\graalvm-jdk-17.0.12' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+Invalid Java installation found at 'C:\Users\surja\.jdks\openjdk-25.0.2' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:16: error: cannot find symbol
+import net.neoforged.neoforge.client.model.data.IModelData;
+                                               ^
+  symbol:   class IModelData
+  location: package net.neoforged.neoforge.client.model.data
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:28: error: cannot find symbol
+	public static JitBakedModel make(IModelData data) {
+	                                 ^
+  symbol:   class IModelData
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\GridPart.java:3: error: cannot find symbol
+import static net.minecraft.core.registries.BuiltInRegistries.ITEMS;
+^
+  symbol:   static ITEMS
+  location: class BuiltInRegistries
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\Link.java:7: error: cannot find symbol
+import net.neoforged.neoforge.network.WorldPersistenceHooks;
+                                     ^
+  symbol:   class WorldPersistenceHooks
+  location: package net.neoforged.neoforge.network
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\Link.java:8: error: package net.neoforged.neoforge.network.WorldPersistenceHooks does not exist
+import net.neoforged.neoforge.network.WorldPersistenceHooks.WorldPersistenceHook;
+                                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\BaseTileEntity.java:30: error: cannot find symbol
+import net.neoforged.neoforge.capabilities.Capability;
+                                          ^
+  symbol:   class Capability
+  location: package net.neoforged.neoforge.capabilities
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\BaseTileEntity.java:31: error: cannot find symbol
+import net.neoforged.neoforge.common.util.LazyOptional;
+                                         ^
+  symbol:   class LazyOptional
+  location: package net.neoforged.neoforge.common.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\block\BlockTE.java:36: error: cannot find symbol
+import net.neoforged.neoforge.network.NetworkHooks;
+                                     ^
+  symbol:   class NetworkHooks
+  location: package net.neoforged.neoforge.network
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:23: error: cannot find symbol
+import net.neoforged.neoforge.event.server.FMLServerStoppedEvent;
+                                          ^
+  symbol:   class FMLServerStoppedEvent
+  location: package net.neoforged.neoforge.event.server
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:24: error: cannot find symbol
+import net.neoforged.fml.javafmlmod.FMLJavaModLoadingContext;
+                                   ^
+  symbol:   class FMLJavaModLoadingContext
+  location: package net.neoforged.fml.javafmlmod
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:20: error: cannot find symbol
+import net.minecraft.world.level.material.Material;
+                                         ^
+  symbol:   class Material
+  location: package net.minecraft.world.level.material
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:30: error: cannot find symbol
+import net.neoforged.neoforge.client.event.ModelRegistryEvent;
+                                          ^
+  symbol:   class ModelRegistryEvent
+  location: package net.neoforged.neoforge.client.event
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:31: error: cannot find symbol
+import net.neoforged.neoforge.client.model.ModelLoader;
+                                          ^
+  symbol:   class ModelLoader
+  location: package net.neoforged.neoforge.client.model
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:32: error: cannot find symbol
+import net.neoforged.neoforge.client.model.ModelLoaderRegistry;
+                                          ^
+  symbol:   class ModelLoaderRegistry
+  location: package net.neoforged.neoforge.client.model
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:34: error: package net.neoforged.neoforge.event.RegistryEvent does not exist
+import net.neoforged.neoforge.event.RegistryEvent.Register;
+                                                 ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:36: error: cannot find symbol
+import net.neoforged.fml.common.Mod.EventBusSubscriber;
+                                   ^
+  symbol:   class EventBusSubscriber
+  location: @interface Mod
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:37: error: cannot find symbol
+import net.neoforged.fml.common.Mod.EventBusSubscriber.Bus;
+                                   ^
+  symbol:   class EventBusSubscriber
+  location: @interface Mod
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:39: error: cannot find symbol
+import net.neoforged.neoforge.registries.ObjectHolder;
+                                        ^
+  symbol:   class ObjectHolder
+  location: package net.neoforged.neoforge.registries
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:14: error: package net.neoforged.neoforge.event.tick.TickEvent does not exist
+import net.neoforged.neoforge.event.tick.TickEvent.Phase;
+                                                  ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:15: error: package net.neoforged.neoforge.event.tick.TickEvent does not exist
+import net.neoforged.neoforge.event.tick.TickEvent.ServerTickEvent;
+                                                  ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:17: error: cannot find symbol
+import net.neoforged.neoforge.event.server.FMLServerAboutToStartEvent;
+                                          ^
+  symbol:   class FMLServerAboutToStartEvent
+  location: package net.neoforged.neoforge.event.server
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:18: error: cannot find symbol
+import net.neoforged.neoforge.event.server.FMLServerStoppingEvent;
+                                          ^
+  symbol:   class FMLServerStoppingEvent
+  location: package net.neoforged.neoforge.event.server
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:44: error: cannot find symbol
+import net.neoforged.neoforge.client.model.data.IModelData;
+                                               ^
+  symbol:   class IModelData
+  location: package net.neoforged.neoforge.client.model.data
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:45: error: cannot find symbol
+import net.neoforged.neoforge.client.model.data.ModelDataMap;
+                                               ^
+  symbol:   class ModelDataMap
+  location: package net.neoforged.neoforge.client.model.data
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:49: error: cannot find symbol
+@EventBusSubscriber(modid = Lib.ID, bus = Bus.MOD)
+ ^
+  symbol: class EventBusSubscriber
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:50: error: cannot find symbol
+@ObjectHolder(value = Lib.ID)
+ ^
+  symbol: class ObjectHolder
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:27: error: cannot find symbol
+public final class GateUpdater implements Consumer<ServerTickEvent> {
+                                                   ^
+  symbol: class ServerTickEvent
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:245: error: cannot find symbol
+	public IModelData getModelData() {
+	       ^
+  symbol:   class IModelData
+  location: class Grid
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:19: error: cannot find symbol
+import net.neoforged.neoforge.capabilities.Capability;
+                                          ^
+  symbol:   class Capability
+  location: package net.neoforged.neoforge.capabilities
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:20: error: cannot find symbol
+import net.neoforged.neoforge.common.util.LazyOptional;
+                                         ^
+  symbol:   class LazyOptional
+  location: package net.neoforged.neoforge.common.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:22: error: cannot find symbol
+import static net.neoforged.neoforge.energy.CapabilityEnergy.ENERGY;
+                                           ^
+  symbol:   class CapabilityEnergy
+  location: package net.neoforged.neoforge.energy
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:22: error: static import only from classes and interfaces
+import static net.neoforged.neoforge.energy.CapabilityEnergy.ENERGY;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:6: error: cannot find symbol
+import static net.neoforged.neoforge.fluids.capability.CapabilityFluidHandler.FLUID_HANDLER_CAPABILITY;
+                                                      ^
+  symbol:   class CapabilityFluidHandler
+  location: package net.neoforged.neoforge.fluids.capability
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:6: error: static import only from classes and interfaces
+import static net.neoforged.neoforge.fluids.capability.CapabilityFluidHandler.FLUID_HANDLER_CAPABILITY;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:23: error: cannot find symbol
+import net.neoforged.neoforge.capabilities.Capability;
+                                          ^
+  symbol:   class Capability
+  location: package net.neoforged.neoforge.capabilities
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:25: error: cannot find symbol
+import net.neoforged.neoforge.common.util.LazyOptional;
+                                         ^
+  symbol:   class LazyOptional
+  location: package net.neoforged.neoforge.common.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:22: error: cannot find symbol
+import net.neoforged.neoforge.capabilities.Capability;
+                                          ^
+  symbol:   class Capability
+  location: package net.neoforged.neoforge.capabilities
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:23: error: cannot find symbol
+import net.neoforged.neoforge.common.util.LazyOptional;
+                                         ^
+  symbol:   class LazyOptional
+  location: package net.neoforged.neoforge.common.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:29: error: cannot find symbol
+import static net.neoforged.neoforge.items.CapabilityItemHandler.ITEM_HANDLER_CAPABILITY;
+                                          ^
+  symbol:   class CapabilityItemHandler
+  location: package net.neoforged.neoforge.items
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:29: error: static import only from classes and interfaces
+import static net.neoforged.neoforge.items.CapabilityItemHandler.ITEM_HANDLER_CAPABILITY;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:14: error: cannot find symbol
+import net.minecraft.world.level.material.Material;
+                                         ^
+  symbol:   class Material
+  location: package net.minecraft.world.level.material
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:10: error: cannot find symbol
+import static net.neoforged.neoforge.items.CapabilityItemHandler.ITEM_HANDLER_CAPABILITY;
+                                          ^
+  symbol:   class CapabilityItemHandler
+  location: package net.neoforged.neoforge.items
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:10: error: static import only from classes and interfaces
+import static net.neoforged.neoforge.items.CapabilityItemHandler.ITEM_HANDLER_CAPABILITY;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:38: error: cannot find symbol
+import net.neoforged.neoforge.capabilities.Capability;
+                                          ^
+  symbol:   class Capability
+  location: package net.neoforged.neoforge.capabilities
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:40: error: cannot find symbol
+import net.neoforged.neoforge.common.util.LazyOptional;
+                                         ^
+  symbol:   class LazyOptional
+  location: package net.neoforged.neoforge.common.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\GridHostItem.java:4: error: cannot find symbol
+import static net.neoforged.neoforge.network.NetworkHooks.openGui;
+                                            ^
+  symbol:   class NetworkHooks
+  location: package net.neoforged.neoforge.network
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\GridHostItem.java:4: error: static import only from classes and interfaces
+import static net.neoforged.neoforge.network.NetworkHooks.openGui;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\TEModeledItem.java:15: error: cannot find symbol
+import net.neoforged.neoforge.client.model.data.EmptyModelData;
+                                               ^
+  symbol:   class EmptyModelData
+  location: package net.neoforged.neoforge.client.model.data
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\TEModeledItem.java:16: error: cannot find symbol
+import net.neoforged.neoforge.client.model.data.IModelData;
+                                               ^
+  symbol:   class IModelData
+  location: package net.neoforged.neoforge.client.model.data
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\IModelDataItem.java:10: error: cannot find symbol
+import net.neoforged.neoforge.client.model.data.IModelData;
+                                               ^
+  symbol:   class IModelData
+  location: package net.neoforged.neoforge.client.model.data
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:37: error: cannot find symbol
+import net.neoforged.neoforge.client.model.data.ModelDataMap;
+                                               ^
+  symbol:   class ModelDataMap
+  location: package net.neoforged.neoforge.client.model.data
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\GuiNetworkHandler.java:13: error: package net.neoforged.neoforge.client.event.GuiScreenEvent does not exist
+import net.neoforged.neoforge.client.event.GuiScreenEvent.InitGuiEvent;
+                                                         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\NetworkHandler.java:19: error: package net.neoforged.neoforge.network.network does not exist
+import net.neoforged.neoforge.network.network.NetworkRegistry;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\NetworkHandler.java:21: error: package net.neoforged.neoforge.network.network does not exist
+import net.neoforged.neoforge.network.network.NetworkDirection;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\NetworkHandler.java:22: error: cannot find symbol
+import net.neoforged.neoforge.network.handling.IPayloadContext.Context;
+                                                              ^
+  symbol:   class Context
+  location: interface IPayloadContext
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\NetworkHandler.java:23: error: package net.neoforged.neoforge.network.network.event does not exist
+import net.neoforged.neoforge.network.network.event.EventNetworkChannel;
+                                                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\NetworkHandler.java:31: error: cannot find symbol
+public abstract class NetworkHandler implements Consumer<NetworkEvent>, IServerPacketReceiver, IPlayerPacketReceiver {
+                                                         ^
+  symbol: class NetworkEvent
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\GuiCompGroup.java:4: error: package net.neoforged.neoforge.fmlclient.gui does not exist
+import static net.neoforged.neoforge.fmlclient.gui.GuiUtils.drawHoveringText;
+                                                  ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\GuiCompGroup.java:4: error: static import only from classes and interfaces
+import static net.neoforged.neoforge.fmlclient.gui.GuiUtils.drawHoveringText;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\GuiCompGroup.java:22: error: cannot find symbol
+import com.mojang.math.Matrix4f;
+                      ^
+  symbol:   class Matrix4f
+  location: package com.mojang.math
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\GuiCompGroup.java:23: error: package net.neoforged.neoforge.fmlclient.gui does not exist
+import net.neoforged.neoforge.fmlclient.gui.GuiUtils;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:73: error: cannot find symbol
+	public static void registerBlocks(Register<Block> ev) {
+	                                  ^
+  symbol:   class Register
+  location: class Content
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:93: error: cannot find symbol
+	public static void registerItems(Register<Item> ev) {
+	                                 ^
+  symbol:   class Register
+  location: class Content
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:107: error: cannot find symbol
+	public static void registerTileEntities(Register<BlockEntityType<?>> ev) {
+	                                        ^
+  symbol:   class Register
+  location: class Content
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:121: error: cannot find symbol
+	public static void registerContainers(Register<MenuType<?>> ev) {
+	                                      ^
+  symbol:   class Register
+  location: class Content
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:146: error: cannot find symbol
+	public static void registerModels(ModelRegistryEvent ev) {
+	                                  ^
+  symbol:   class ModelRegistryEvent
+  location: class Content
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ModularGui.java:23: error: cannot find symbol
+import com.mojang.math.Matrix4f;
+                      ^
+  symbol:   class Matrix4f
+  location: package com.mojang.math
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ModularGui.java:31: error: package net.neoforged.neoforge.fmlclient.gui does not exist
+import net.neoforged.neoforge.fmlclient.gui.GuiUtils;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\comp\GuiFrame.java:13: error: package net.neoforged.neoforge.fmlclient.gui does not exist
+import net.neoforged.neoforge.fmlclient.gui.GuiUtils;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\GuiNetworkHandler.java:82: error: package InitGuiEvent does not exist
+	public void onGuiOpened(InitGuiEvent.Post event) {
+	                                    ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\NetworkHandler.java:36: error: cannot find symbol
+	public final EventNetworkChannel eventChannel;
+	             ^
+  symbol:   class EventNetworkChannel
+  location: class NetworkHandler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\NetworkHandler.java:62: error: cannot find symbol
+	public void accept(NetworkEvent e) {
+	                   ^
+  symbol:   class NetworkEvent
+  location: class NetworkHandler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\MicroBlockItem.java:128: error: cannot find symbol
+	public ModelDataMap getModelData(ItemStack stack, ClientLevel world, LivingEntity entity) {
+	       ^
+  symbol:   class ModelDataMap
+  location: class MicroBlockItem
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\TEModeledItem.java:39: error: cannot find symbol
+	public IModelData getModelData(
+	       ^
+  symbol:   class IModelData
+  location: class TEModeledItem
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipUtil.java:27: error: cannot find symbol
+	public static final TranslatableComponent EXT_TOOLTIP_HINT = new TranslatableComponent("cd4017be_lib.ext");
+	                    ^
+  symbol:   class TranslatableComponent
+  location: class TooltipUtil
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipUtil.java:28: error: cannot find symbol
+	public static final TranslatableComponent TOOLTIP_HINT = new TranslatableComponent("cd4017be_lib.info");
+	                    ^
+  symbol:   class TranslatableComponent
+  location: class TooltipUtil
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipUtil.java:29: error: cannot find symbol
+	public static final TextComponent EMPTY = new TextComponent("");
+	                    ^
+  symbol:   class TextComponent
+  location: class TooltipUtil
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:23: error: cannot find symbol
+import net.neoforged.neoforge.client.event.GuiScreenEvent;
+                                          ^
+  symbol:   class GuiScreenEvent
+  location: package net.neoforged.neoforge.client.event
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:91: error: package KeyboardKeyPressedEvent does not exist
+	public void keyPressed(KeyboardKeyPressedEvent.Pre event) {
+	                                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:110: error: package KeyboardKeyReleasedEvent does not exist
+	public void keyReleased(KeyboardKeyReleasedEvent.Pre event) {
+	                                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:131: error: package KeyboardCharTypedEvent does not exist
+	public void keyTyped(KeyboardCharTypedEvent.Pre event) {
+	                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\text\TooltipEditor.java:143: error: package GuiScreenEvent does not exist
+	public void render(GuiScreenEvent.BackgroundDrawnEvent e) {
+	                                 ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\item\DocumentedItem.java:30: error: cannot find symbol
+	public static final TranslatableComponent EXT_TOOLTIP_HINT = new TranslatableComponent("cd4017be_lib.ext");
+	                    ^
+  symbol:   class TranslatableComponent
+  location: class DocumentedItem
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\IModelDataItem.java:14: error: cannot find symbol
+	IModelData getModelData(ItemStack stack, @Nullable ClientLevel world, @Nullable LivingEntity livingEntity);
+	^
+  symbol:   class IModelData
+  location: interface IModelDataItem
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:63: error: cannot find symbol
+	LazyOptional<IItemHandler> inv_main, inv_out, inv_top;
+	^
+  symbol:   class LazyOptional
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:379: error: cannot find symbol
+	public <T> LazyOptional<T> getCapability(Capability<T> cap, Direction side) {
+	                                         ^
+  symbol:   class Capability
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Assembler.java:379: error: cannot find symbol
+	public <T> LazyOptional<T> getCapability(Capability<T> cap, Direction side) {
+	           ^
+  symbol:   class LazyOptional
+  location: class Assembler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:37: error: cannot find symbol
+	final LazyOptional<IItemHandler> handler = LazyOptional.of(()->this);
+	      ^
+  symbol:   class LazyOptional
+  location: class ItemSupply
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:46: error: cannot find symbol
+	public <T> LazyOptional<T> getCapability(Capability<T> cap, Direction side) {
+	                                         ^
+  symbol:   class Capability
+  location: class ItemSupply
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:46: error: cannot find symbol
+	public <T> LazyOptional<T> getCapability(Capability<T> cap, Direction side) {
+	           ^
+  symbol:   class LazyOptional
+  location: class ItemSupply
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:35: error: cannot find symbol
+	final LazyOptional<IFluidHandler> handler = LazyOptional.of(()->this);
+	      ^
+  symbol:   class LazyOptional
+  location: class FluidSupply
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:44: error: cannot find symbol
+	public <T> LazyOptional<T> getCapability(Capability<T> cap, Direction side) {
+	                                         ^
+  symbol:   class Capability
+  location: class FluidSupply
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:44: error: cannot find symbol
+	public <T> LazyOptional<T> getCapability(Capability<T> cap, Direction side) {
+	           ^
+  symbol:   class LazyOptional
+  location: class FluidSupply
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:30: error: cannot find symbol
+	final LazyOptional<IEnergyStorage> handler = LazyOptional.of(()->this);
+	      ^
+  symbol:   class LazyOptional
+  location: class EnergySupply
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\Utils.java:33: error: cannot find symbol
+import net.neoforged.neoforge.capabilities.Capability;
+                                          ^
+  symbol:   class Capability
+  location: package net.neoforged.neoforge.capabilities
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\CachedCap.java:11: error: cannot find symbol
+import net.neoforged.neoforge.capabilities.Capability;
+                                          ^
+  symbol:   class Capability
+  location: package net.neoforged.neoforge.capabilities
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\CachedCap.java:12: error: cannot find symbol
+import net.neoforged.neoforge.common.util.LazyOptional;
+                                         ^
+  symbol:   class LazyOptional
+  location: package net.neoforged.neoforge.common.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\CachedCap.java:13: error: cannot find symbol
+import net.neoforged.neoforge.common.util.NonNullConsumer;
+                                         ^
+  symbol:   class NonNullConsumer
+  location: package net.neoforged.neoforge.common.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\CachedCap.java:15: error: cannot find symbol
+public class CachedCap<T> implements NonNullConsumer<LazyOptional<T>>, Supplier<T> {
+                                     ^
+  symbol: class NonNullConsumer
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\CachedCap.java:15: error: cannot find symbol
+public class CachedCap<T> implements NonNullConsumer<LazyOptional<T>>, Supplier<T> {
+                                                     ^
+  symbol: class LazyOptional
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:91: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+			if (!resource.isFluidEqual(s.stack)) continue;
+			             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:108: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+			if (!resource.isFluidEqual(s.stack)) continue;
+			             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:35: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+			if (!(shouldDrain(i) && resource.isFluidEqual(getFluidInTank(i)))) continue;
+			                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:64: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (stack.isFluidEqual(resource)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:129: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+				if (resource.isFluidEqual(IMultiFluidHandler.this.getFluidInTank(tank)))
+				            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\ItemFluidUtil.java:243: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+			if (fluid.isFluidEqual(stack)) {
+			         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\AdvancedContainer.java:239: warning: [removal] isFluidStackIdentical(FluidStack) in FluidStack has been deprecated and marked for removal
+				if (!fluidO.isFluidStackIdentical(fluidN))
+				           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\gui\ModularGui.java:117: warning: [removal] getDisplayName() in FluidStack has been deprecated and marked for removal
+			info.add(stack != null ? stack.getDisplayName().getString() : translate("cd4017be.tankEmpty"));
+			                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:131: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		return !fixed || fluid.isFluidEqual(stack);
+		                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:144: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (fluid.isFluidEqual(res)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:153: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		if (fluid.isEmpty() || !fluid.isFluidEqual(res))
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:56: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (fluid.isFluidEqual(res)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:69: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		if (fluid.isEmpty() || !fluid.isFluidEqual(res)) return FluidStack.EMPTY;
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\slot\SlotFluidHandler.java:94: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+					: f.isEmpty() || f.isFluidEqual(stack);
+					                  ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\FluidRenderer.java:18: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class FluidRenderer {
+       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\MovedBlock.java:17: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class MovedBlock {
+       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+100 errors
+16 warnings
+
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+2 actionable tasks: 1 executed, 1 up-to-date
+BUILD FAILED in 9s

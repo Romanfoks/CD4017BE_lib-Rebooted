@@ -1,0 +1,243 @@
+CD4017BE_lib/src/main/java/cd4017be/math/MCConv.java:5: cannot find symbol
+    symbol:   class Vec3i
+    location: package net.minecraft.world.phys
+CD4017BE_lib/src/main/java/cd4017be/math/MCConv.java:9: cannot find symbol
+    symbol:   class Vec3i
+    location: class MCConv
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Grid.java:40: cannot find symbol
+    symbol:   class Vec3i
+    location: package net.minecraft.world.phys
+CD4017BE_lib/src/main/java/cd4017be/lib/item/MicroBlockItem.java:4: cannot find symbol
+    symbol:   class Vec3i
+    location: package net.minecraft.world.phys
+CD4017BE_lib/src/main/java/cd4017be/lib/item/MicroBlockItem.java:4: static import only from classes and interfaces
+CD4017BE_lib/src/main/java/cd4017be/lib/util/DimPos.java:16: cannot find symbol
+    symbol:   class Vec3ii
+    location: package net.minecraft.core
+CD4017BE_lib/src/main/java/cd4017be/lib/util/DimPos.java:52: cannot find symbol
+    symbol:   class Vec3ii
+    location: class DimPos
+CD4017BE_lib/src/main/java/cd4017be/lib/util/DimPos.java:61: cannot find symbol
+    symbol:   class Vec3ii
+    location: class DimPos
+CD4017BE_lib/src/main/java/cd4017be/lib/util/DimPos.java:148: cannot find symbol
+    symbol:   class Vec3ii
+    location: class DimPos
+CD4017BE_lib/src/main/java/cd4017be/lib/util/DimPos.java:158: cannot find symbol
+    symbol:   class Vec3ii
+    location: class DimPos
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:23: cannot find symbol
+    symbol:   class GuiScreenEvent
+    location: package net.neoforged.neoforge.client.event
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:91: package KeyboardKeyPressedEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:110: package KeyboardKeyReleasedEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:131: package KeyboardCharTypedEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:143: package GuiScreenEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/util/Orientation.java:8: cannot find symbol
+    symbol:   class Vec3ii
+    location: package net.minecraft.core
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiCompGroup.java:4: cannot find symbol
+    symbol:   static drawHoveringText
+    location: class GuiGraphics
+CD4017BE_lib/src/main/java/cd4017be/lib/item/GridHostItem.java:4: cannot find symbol
+    symbol:   static openGui
+    location: class PacketDistributor
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:24: package net.neoforged.neoforge.client.event.GuiScreenEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ConfigGui.java:10: cannot find symbol
+    symbol:   class OnTooltip
+    location: class Button
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:100: cannot find symbol
+    symbol:   class IDynamicBakedModel
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:19: cannot find symbol
+    symbol:   class Vec3i
+    location: package net.minecraft.world.phys
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:20: cannot find symbol
+    symbol:   class Vec3ii
+    location: package net.minecraft.core
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:207: package TickEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:220: cannot find symbol
+    symbol:   class Vec3i
+    location: class Util
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:220: cannot find symbol
+    symbol:   class Vec3i
+    location: class Util
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:220: cannot find symbol
+    symbol:   class Vec3i
+    location: class Util
+CD4017BE_lib/src/main/java/cd4017be/api/grid/GridPart.java:90: cannot find symbol
+    symbol:   method getMainInteractionHandItem()
+    location: variable player of type Player
+CD4017BE_lib/src/main/java/cd4017be/api/grid/GridPart.java:287: cannot find symbol
+    symbol:   variable ITEMS
+    location: class GridPart
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:23: JitBakedModel is not abstract and does not override abstract method getQuads(BlockState,Direction,RandomSource) in BakedModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:30: cannot find symbol
+    symbol:   method setData(ModelProperty<BakedModel>,JitBakedModel)
+    location: variable data of type ModelData
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:57: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:95: incompatible types: boolean cannot be converted to int
+CD4017BE_lib/src/main/java/cd4017be/api/grid/IGridItem.java:35: incompatible types: Vec3 cannot be converted to Vec3i
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:96: incompatible types: TEFactory<T> cannot be converted to String
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:148: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:164: incompatible types: ISpecialContainerProvider cannot be converted to Consumer<RegistryFriendlyByteBuf>
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:202: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/SyncTileEntity.java:55: cannot find symbol
+    symbol:   method distSqr(double,double,double)
+    location: class Vec3
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/SyncTileEntity.java:85: cannot find symbol
+    symbol:   method distSqr(double,double,double)
+    location: class Vec3
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Grid.java:78: cannot find symbol
+    symbol:   class Vec3i
+    location: class Grid
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Grid.java:79: cannot find symbol
+    symbol:   class Vec3i
+    location: class Grid
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Grid.java:187: method serializeNBT in class ExtGridPorts cannot be applied to given types;
+    required: Provider
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Grid.java:208: method deserializeNBT in class ExtGridPorts cannot be applied to given types;
+    required: Provider,LongArrayTag
+    found:    LongArrayTag
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:67: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: class ItemSupply
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:79: cannot find symbol
+    symbol:   variable ItemStackCopyHelper
+    location: class ItemSupply
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:92: incompatible types: CompoundTag cannot be converted to Provider
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:106: cannot find symbol
+    symbol:   method of(RegistryAccess,CompoundTag)
+    location: class ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:55: cannot find symbol
+    symbol:   method of(CompoundTag)
+    location: class ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:64: incompatible types: CompoundTag cannot be converted to Provider
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:74: cannot find symbol
+    symbol:   method of(CompoundTag)
+    location: class ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:81: cannot find symbol
+    symbol:   method of(CompoundTag)
+    location: class ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:90: incompatible types: CompoundTag cannot be converted to Provider
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:103: incompatible types: CompoundTag cannot be converted to Provider
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:115: cannot find symbol
+    symbol:   method of(CompoundTag)
+    location: class ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:132: cannot find symbol
+    symbol:   method shouldOverrideMultiplayerNbt()
+    location: variable item of type Item
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:133: cannot find symbol
+    symbol:   method getShareTag()
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:148: cannot find symbol
+    symbol:   method readShareTag(CompoundTag)
+    location: variable itemstack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:157: cannot find symbol
+    symbol:   method writeToNBT(CompoundTag)
+    location: variable fluid of type FluidStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:166: cannot find symbol
+    symbol:   method loadFluidStackFromNBT(CompoundTag)
+    location: class FluidStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:328: level has private access in Entity
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:329: level has private access in Entity
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:346: cannot find symbol
+    symbol:   method writeFluidStack(FluidStack)
+    location: variable buf of type FriendlyByteBuf
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:350: cannot find symbol
+    symbol:   method readFluidStack()
+    location: variable buf of type FriendlyByteBuf
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:354: cannot find symbol
+    symbol:   method getTag()
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:355: cannot find symbol
+    symbol:   method setTag(CompoundTag)
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:367: cannot find symbol
+    symbol:   method getValue(ResourceLocation)
+    location: variable ITEM of type DefaultedRegistry<Item>
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:377: method pickupBlock in interface BucketPickup cannot be applied to given types;
+    required: Player,LevelAccessor,BlockPos,BlockState
+    found:    Level,BlockPos,BlockState
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemFluidUtil.java:380: cannot find symbol
+    symbol:   method getFluid()
+    location: class BucketItem
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:132: cannot find symbol
+    symbol:   method getOrCreateTagElement(String)
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:146: cannot find symbol
+    symbol:   method canItemStacksStack(ItemStack,ItemStack)
+    location: class Assembler
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:190: cannot find symbol
+    symbol:   method canItemStacksStack(ItemStack,ItemStack)
+    location: class Assembler
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:214: cannot find symbol
+    symbol:   method canItemStacksStack(ItemStack,ItemStack)
+    location: class Assembler
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:246: cannot find symbol
+    symbol:   method canItemStacksStack(ItemStack,ItemStack)
+    location: class Assembler
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:255: cannot find symbol
+    symbol:   method copyStackWithSize(ItemStack,int)
+    location: class Assembler
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Assembler.java:264: cannot find symbol
+    symbol:   method copyStackWithSize(ItemStack,int)
+    location: class Assembler
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedBlockItem.java:28: cannot find symbol
+    symbol: method setRegistryName(ResourceLocation)
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedBlockItem.java:51: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedBlockItem.java:55: incompatible types: Level cannot be converted to TooltipContext
+CD4017BE_lib/src/main/java/cd4017be/lib/item/TEModeledItem.java:33: cannot find symbol
+    symbol:   method getOrCreateTagElement(String)
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/item/TEModeledItem.java:42: cannot find symbol
+    symbol:   method getTagElement(String)
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/item/TEModeledItem.java:43: cannot find symbol
+    symbol:   variable INSTANCE
+    location: class ModelData
+CD4017BE_lib/src/main/java/cd4017be/lib/item/GridHostItem.java:31: cannot find symbol
+    symbol:   method openGui(ServerPlayer,GridHostItem,(pkt)->pkt[...]slot))
+    location: class GridHostItem
+CD4017BE_lib/src/main/java/cd4017be/lib/item/GridHostItem.java:33: cannot find symbol
+    symbol:   method getItemInInteractionHand(InteractionHand)
+    location: variable player of type Player
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedItem.java:59: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedItem.java:63: incompatible types: Level cannot be converted to TooltipContext
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedItem.java:88: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedItem.java:90: cannot find symbol
+    symbol: method getCreativeTabs()
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedItem.java:91: cannot find symbol
+    symbol:   variable category
+    location: class DocumentedItem
+CD4017BE_lib/src/main/java/cd4017be/lib/item/MicroBlockItem.java:55: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/item/MicroBlockItem.java:57: cannot find symbol
+    symbol: method allowdedIn(CreativeModeTab)
+CD4017BE_lib/src/main/java/cd4017be/lib/item/MicroBlockItem.java:66: cannot find symbol
+    symbol:   method getOrCreateTag()
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/item/MicroBlockItem.java:82: cannot find symbol
+    symbol:   method getOrCreateTag()
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/item/MicroBlockItem.java:84: cannot find symbol
+    symbol:   method of(CompoundTag)
+    location: class ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/item/MicroBlockItem.java:102: cannot find symbol
+    symbol:   method upFromBottomCenterOf(BlockPos,int)
+    location: class MicroBlockItem
+CD4017BE_lib/src/main/java/cd4017be/lib/item/MicroBlockItem.java:120: cannot find symbol
+    symbol:   method getOrCreateTag()
+    location: variable ret of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/item/MicroBlockItem.java:129: cannot find symbol
+    symbol:   method getOrCreateTag()
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/container/AdvancedContainer.java:244: method equals in class Object cannot be applied to given types;
+    required: Object
+    found:    ItemStack,boolean
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/container/AdvancedContainer.java:299: level has private access in Entity
+CD4017BE_lib/src/main/java/cd4017be/lib/container/AdvancedContainer.java:300: incompatible types: Vec3 cannot be converted to Vec3i

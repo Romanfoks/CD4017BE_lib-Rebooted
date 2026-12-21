@@ -1,0 +1,56 @@
+CD4017BE_lib/src/main/java/cd4017be/lib/item/DocumentedBlockItem.java:51: package Item does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ConfigGui.java:75: no suitable method found for get(Object[])
+CD4017BE_lib/src/main/java/cd4017be/lib/render/GridModels.java:30: incompatible types: RandomSource cannot be converted to Random
+CD4017BE_lib/src/main/java/cd4017be/lib/render/GridModels.java:95: incompatible types: Random cannot be converted to RandomSource
+CD4017BE_lib/src/main/java/cd4017be/lib/render/GridModels.java:110: incompatible types: Random cannot be converted to RandomSource
+CD4017BE_lib/src/main/java/cd4017be/lib/render/MicroBlockFace.java:129: cannot find symbol
+    symbol:   class RandomSource
+    location: class MicroBlockFace
+CD4017BE_lib/src/main/java/cd4017be/lib/render/MicroBlockFace.java:129: cannot find symbol
+    symbol:   variable RandomSource
+    location: class MicroBlockFace
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:98: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:128: incompatible types: try-with-resources not applicable to variable type
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:208: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:243: cannot find symbol
+    symbol:   method withProperty(ModelProperty<List<PartModel>>)
+    location: class Builder
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:247: cannot find symbol
+    symbol:   method getIntegerSize()
+    location: variable BLOCK of type VertexFormat
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:250: cannot find symbol
+    symbol:   method buffer()
+    location: class MeshData
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/BaseSound.java:14: SoundEvent(ResourceLocation,float,boolean) has private access in SoundEvent
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/NBTRecipe.java:35: no suitable constructor found for ShapedRecipe(ResourceLocation,String,int,int,NonNullList<Ingredient>,ItemStack)
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/NBTRecipe.java:54: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/NBTRecipe.java:56: method getResultItem in class ShapedRecipe cannot be applied to given types;
+    required: Provider
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/NBTRecipe.java:57: cannot find symbol
+    symbol:   method hasTag()
+    location: variable out of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/NBTRecipe.java:57: cannot find symbol
+    symbol:   method setTag(CompoundTag)
+    location: variable out of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/NBTRecipe.java:60: cannot find symbol
+    symbol:   method hasTag()
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/NBTRecipe.java:62: cannot find symbol
+    symbol:   method getTag()
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/NBTRecipe.java:62: cannot find symbol
+    symbol:   method getTag()
+    location: variable out of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/NBTRecipe.java:62: cannot find symbol
+    symbol:   method getTag()
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/templates/NBTRecipe.java:63: cannot find symbol
+    symbol:   method setTag(<null>)
+    location: variable out of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemKey.java:37: cannot find symbol
+    symbol:   method sameItem(ItemStack)
+    location: variable item of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/ItemStackCompat.java:15: incompatible types: Optional<ItemStack> cannot be converted to ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/util/SaferFakePlayer.java:26: inventory is not public in Player; cannot be accessed from outside package

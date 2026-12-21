@@ -1,0 +1,368 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Invalid Java installation found at 'C:\Users\surja\.jdks\graalvm-jdk-17.0.12' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+Invalid Java installation found at 'C:\Users\surja\.jdks\openjdk-25.0.2' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\ExtGridPorts.java:14: error: package net.minecraftforge.common.util does not exist
+import net.minecraftforge.common.util.INBTSerializable;
+                                     ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\ExtGridPorts.java:18: error: cannot find symbol
+public class ExtGridPorts implements INBTSerializable<LongArrayTag> {
+                                     ^
+  symbol: class INBTSerializable
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\GridPart.java:3: error: package net.minecraftforge.registries does not exist
+import static net.minecraftforge.registries.ForgeRegistries.ITEMS;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\GridPart.java:3: error: static import only from classes and interfaces
+import static net.minecraftforge.registries.ForgeRegistries.ITEMS;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\GridPart.java:22: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\GridPart.java:23: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:16: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.IModelData;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:17: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.ModelProperty;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:25: error: cannot find symbol
+	public static final ModelProperty<BakedModel> JIT_BAKED_MODEL = new ModelProperty<>();
+	                    ^
+  symbol:   class ModelProperty
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:28: error: cannot find symbol
+	public static JitBakedModel make(IModelData data) {
+	                                 ^
+  symbol:   class IModelData
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\IDynamicPart.java:7: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\IDynamicPart.java:8: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\Link.java:7: error: package net.minecraftforge.fmllegacy does not exist
+import net.minecraftforge.fmllegacy.WorldPersistenceHooks;
+                                   ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\Link.java:8: error: package net.minecraftforge.fmllegacy.WorldPersistenceHooks does not exist
+import net.minecraftforge.fmllegacy.WorldPersistenceHooks.WorldPersistenceHook;
+                                                         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IEnergyAccess.java:4: error: package net.minecraftforge.energy does not exist
+import net.minecraftforge.energy.IEnergyStorage;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:6: error: package net.minecraftforge.fluids does not exist
+import net.minecraftforge.fluids.FluidStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:7: error: package net.minecraftforge.fluids.capability does not exist
+import net.minecraftforge.fluids.capability.IFluidHandler;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:13: error: cannot find symbol
+public interface IFluidAccess extends ToIntFunction<FluidStack> {
+                                                    ^
+  symbol: class FluidStack
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:17: error: cannot find symbol
+	default void getContent(ObjIntConsumer<FluidStack> inspector) {
+	                                       ^
+  symbol:   class FluidStack
+  location: interface IFluidAccess
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:24: error: cannot find symbol
+	void getContent(ObjIntConsumer<FluidStack> inspector, int rec);
+	                               ^
+  symbol:   class FluidStack
+  location: interface IFluidAccess
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:31: error: cannot find symbol
+	default int transfer(int amount, Predicate<FluidStack> filter, ToIntFunction<FluidStack> target) {
+	                                           ^
+  symbol:   class FluidStack
+  location: interface IFluidAccess
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:31: error: cannot find symbol
+	default int transfer(int amount, Predicate<FluidStack> filter, ToIntFunction<FluidStack> target) {
+	                                                                             ^
+  symbol:   class FluidStack
+  location: interface IFluidAccess
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:41: error: cannot find symbol
+	int transfer(int amount, Predicate<FluidStack> filter, ToIntFunction<FluidStack> target, int rec);
+	                                   ^
+  symbol:   class FluidStack
+  location: interface IFluidAccess
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:41: error: cannot find symbol
+	int transfer(int amount, Predicate<FluidStack> filter, ToIntFunction<FluidStack> target, int rec);
+	                                                                     ^
+  symbol:   class FluidStack
+  location: interface IFluidAccess
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:47: error: cannot find symbol
+	default int applyAsInt(FluidStack stack) {
+	                       ^
+  symbol:   class FluidStack
+  location: interface IFluidAccess
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IFluidAccess.java:55: error: cannot find symbol
+	int insert(FluidStack stack, int rec);
+	           ^
+  symbol:   class FluidStack
+  location: interface IFluidAccess
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IInventoryAccess.java:7: error: package net.minecraftforge.items does not exist
+import net.minecraftforge.items.IItemHandler;
+                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\api\grid\port\IInventoryAccess.java:8: error: package net.minecraftforge.items does not exist
+import net.minecraftforge.items.ItemHandlerHelper;
+                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\BaseTileEntity.java:27: error: cannot find symbol
+import net.minecraft.world.level.chunk.ChunkStatus;
+                                      ^
+  symbol:   class ChunkStatus
+  location: package net.minecraft.world.level.chunk
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\BaseTileEntity.java:28: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\BaseTileEntity.java:29: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\BaseTileEntity.java:30: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\BaseTileEntity.java:31: error: package net.minecraftforge.common.util does not exist
+import net.minecraftforge.common.util.LazyOptional;
+                                     ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\block\BlockTE.java:36: error: package net.minecraftforge.fmllegacy.network does not exist
+import net.minecraftforge.fmllegacy.network.NetworkHooks;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:3: error: package net.minecraftforge.common does not exist
+import static net.minecraftforge.common.MinecraftForge.EVENT_BUS;
+                                       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:3: error: static import only from classes and interfaces
+import static net.minecraftforge.common.MinecraftForge.EVENT_BUS;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:20: error: package net.minecraftforge.fml.common does not exist
+import net.minecraftforge.fml.common.Mod;
+                                    ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:21: error: package net.minecraftforge.fml.event.config does not exist
+import net.minecraftforge.fml.event.config.ModConfigEvent;
+                                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:22: error: package net.minecraftforge.fml.event.lifecycle does not exist
+import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:23: error: package net.minecraftforge.fmlserverevents does not exist
+import net.minecraftforge.fmlserverevents.FMLServerStoppedEvent;
+                                         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:24: error: package net.minecraftforge.fml.javafmlmod does not exist
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:25: error: package net.minecraftforge.fml.loading does not exist
+import net.minecraftforge.fml.loading.FMLLoader;
+                                     ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:26: error: package net.minecraftforge.eventbus.api does not exist
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+                                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:20: error: cannot find symbol
+import net.minecraft.world.level.material.Material;
+                                         ^
+  symbol:   class Material
+  location: package net.minecraft.world.level.material
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:28: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:29: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:30: error: package net.minecraftforge.client.event does not exist
+import net.minecraftforge.client.event.ModelRegistryEvent;
+                                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:31: error: package net.minecraftforge.client.model does not exist
+import net.minecraftforge.client.model.ModelLoader;
+                                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:32: error: package net.minecraftforge.client.model does not exist
+import net.minecraftforge.client.model.ModelLoaderRegistry;
+                                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:33: error: package net.minecraftforge.common.extensions does not exist
+import net.minecraftforge.common.extensions.IForgeContainerType;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:34: error: package net.minecraftforge.event.RegistryEvent does not exist
+import net.minecraftforge.event.RegistryEvent.Register;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:35: error: package net.minecraftforge.eventbus.api does not exist
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+                                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:36: error: package net.minecraftforge.fml.common.Mod does not exist
+import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:37: error: package net.minecraftforge.fml.common.Mod.EventBusSubscriber does not exist
+import net.minecraftforge.fml.common.Mod.EventBusSubscriber.Bus;
+                                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:38: error: package net.minecraftforge.fml.event.lifecycle does not exist
+import net.minecraftforge.fml.event.lifecycle.FMLClientSetupEvent;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:39: error: package net.minecraftforge.registries does not exist
+import net.minecraftforge.registries.ObjectHolder;
+                                    ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:3: error: package net.minecraftforge.common does not exist
+import static net.minecraftforge.common.MinecraftForge.EVENT_BUS;
+                                       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:3: error: static import only from classes and interfaces
+import static net.minecraftforge.common.MinecraftForge.EVENT_BUS;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:13: error: package net.minecraftforge.common does not exist
+import net.minecraftforge.common.MinecraftForge;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:14: error: package net.minecraftforge.event.TickEvent does not exist
+import net.minecraftforge.event.TickEvent.Phase;
+                                         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:15: error: package net.minecraftforge.event.TickEvent does not exist
+import net.minecraftforge.event.TickEvent.ServerTickEvent;
+                                         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:16: error: package net.minecraftforge.eventbus.api does not exist
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+                                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:17: error: package net.minecraftforge.fmlserverevents does not exist
+import net.minecraftforge.fmlserverevents.FMLServerAboutToStartEvent;
+                                         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:18: error: package net.minecraftforge.fmlserverevents does not exist
+import net.minecraftforge.fmlserverevents.FMLServerStoppingEvent;
+                                         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:42: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:43: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:44: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.IModelData;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:45: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.ModelDataMap;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:46: error: package net.minecraftforge.common.util.Constants does not exist
+import net.minecraftforge.common.util.Constants.NBT;
+                                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\SyncTileEntity.java:18: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\SyncTileEntity.java:19: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\IServerPacketReceiver.java:6: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\IServerPacketReceiver.java:7: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:49: error: cannot find symbol
+@EventBusSubscriber(modid = Lib.ID, bus = Bus.MOD)
+ ^
+  symbol: class EventBusSubscriber
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:50: error: cannot find symbol
+@ObjectHolder(value = Lib.ID)
+ ^
+  symbol: class ObjectHolder
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Lib.java:30: error: cannot find symbol
+@Mod(Lib.ID)
+ ^
+  symbol: class Mod
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tick\GateUpdater.java:27: error: cannot find symbol
+public final class GateUpdater implements Consumer<ServerTickEvent> {
+                                                   ^
+  symbol: class ServerTickEvent
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\Grid.java:245: error: cannot find symbol
+	public IModelData getModelData() {
+	       ^
+  symbol:   class IModelData
+  location: class Grid
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:19: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:20: error: package net.minecraftforge.common.util does not exist
+import net.minecraftforge.common.util.LazyOptional;
+                                     ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:21: error: package net.minecraftforge.energy does not exist
+import net.minecraftforge.energy.IEnergyStorage;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:22: error: package net.minecraftforge.energy does not exist
+import static net.minecraftforge.energy.CapabilityEnergy.ENERGY;
+                                       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:22: error: static import only from classes and interfaces
+import static net.minecraftforge.energy.CapabilityEnergy.ENERGY;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\NullEnergyStorage.java:3: error: package net.minecraftforge.energy does not exist
+import net.minecraftforge.energy.IEnergyStorage;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\EnergySupply.java:28: error: cannot find symbol
+implements IEnergyStorage, TickableServer, ITEBlockUpdate, IUnnamedContainerProvider, IPlayerPacketReceiver {
+           ^
+  symbol: class IEnergyStorage
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\NullEnergyStorage.java:8: error: cannot find symbol
+public class NullEnergyStorage implements IEnergyStorage {
+                                          ^
+  symbol: class IEnergyStorage
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:6: error: package net.minecraftforge.fluids.capability does not exist
+import static net.minecraftforge.fluids.capability.CapabilityFluidHandler.FLUID_HANDLER_CAPABILITY;
+                                                  ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:6: error: static import only from classes and interfaces
+import static net.minecraftforge.fluids.capability.CapabilityFluidHandler.FLUID_HANDLER_CAPABILITY;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:23: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:24: error: package net.minecraftforge.common.util.Constants does not exist
+import net.minecraftforge.common.util.Constants.NBT;
+                                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:25: error: package net.minecraftforge.common.util does not exist
+import net.minecraftforge.common.util.LazyOptional;
+                                     ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:26: error: package net.minecraftforge.fluids does not exist
+import net.minecraftforge.fluids.FluidStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\FluidSupply.java:27: error: package net.minecraftforge.fluids.capability does not exist
+import net.minecraftforge.fluids.capability.IFluidHandler;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:3: error: package net.minecraftforge.fluids does not exist
+import net.minecraftforge.fluids.FluidStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:4: error: package net.minecraftforge.fluids.capability does not exist
+import net.minecraftforge.fluids.capability.IFluidHandler;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IFluidHandlerModifiable.java:4: error: package net.minecraftforge.fluids does not exist
+import net.minecraftforge.fluids.FluidStack;
+                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IFluidHandlerModifiable.java:5: error: package net.minecraftforge.fluids.capability does not exist
+import net.minecraftforge.fluids.capability.IFluidHandler;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IFluidHandlerModifiable.java:6: error: package net.minecraftforge.items does not exist
+import net.minecraftforge.items.IItemHandlerModifiable;
+                               ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IFluidHandlerModifiable.java:10: error: cannot find symbol
+public interface IFluidHandlerModifiable extends IFluidHandler {
+                                                 ^
+  symbol: class IFluidHandler
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\tileentity\ItemSupply.java:22: error: package net.minecraftforge.common.capabilities does not exist
+import net.minecraftforge.common.capabilities.Capability;
+                                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\FluidRenderer.java:18: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class FluidRenderer {
+       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\MovedBlock.java:17: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class MovedBlock {
+       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+100 errors
+2 warnings
+
+> Task :compileJava FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 12s
+2 actionable tasks: 1 executed, 1 up-to-date

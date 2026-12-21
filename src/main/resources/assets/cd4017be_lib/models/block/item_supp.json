@@ -1,0 +1,4 @@
+{
+	"parent": "block/cube_all",
+	"textures": { "all": "cd4017be_lib:block/item_supp" }
+}

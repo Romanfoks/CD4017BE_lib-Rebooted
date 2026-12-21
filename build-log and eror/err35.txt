@@ -1,0 +1,209 @@
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:23: cannot find symbol
+    symbol:   class GuiScreenEvent
+    location: package net.neoforged.neoforge.client.event
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:91: package KeyboardKeyPressedEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:110: package KeyboardKeyReleasedEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:131: package KeyboardCharTypedEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:143: package GuiScreenEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/comp/GuiCompGroup.java:4: cannot find symbol
+    symbol:   static drawHoveringText
+    location: class GuiGraphics
+CD4017BE_lib/src/main/java/cd4017be/lib/item/GridHostItem.java:4: cannot find symbol
+    symbol:   static openGui
+    location: class PacketDistributor
+CD4017BE_lib/src/main/java/cd4017be/lib/text/TooltipEditor.java:24: package net.neoforged.neoforge.client.event.GuiScreenEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/lib/gui/ConfigGui.java:10: cannot find symbol
+    symbol:   class OnTooltip
+    location: class Button
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ModelRef.java:17: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: package net.neoforged.neoforge.client.model
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ModelRef.java:18: cannot find symbol
+    symbol:   class IModelGeometry
+    location: package net.neoforged.neoforge.client.model.geometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ModelRef.java:21: cannot find symbol
+    symbol: class IModelGeometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ModelRef.java:31: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class ModelRef
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ModelRef.java:41: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class ModelRef
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModelBuilder.java:21: cannot find symbol
+    symbol:   class Vector4f
+    location: package com.mojang.math
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModelBuilder.java:23: cannot find symbol
+    symbol:   class Quaternion
+    location: package com.mojang.math
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:32: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: package net.neoforged.neoforge.client.model
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:33: cannot find symbol
+    symbol:   class IModelLoader
+    location: package net.neoforged.neoforge.client.model
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:34: cannot find symbol
+    symbol:   class IModelGeometry
+    location: package net.neoforged.neoforge.client.model.geometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:55: cannot find symbol
+    symbol: class IModelGeometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:65: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class ScriptModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:81: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class ScriptModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:93: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class ScriptModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:102: cannot find symbol
+    symbol:   class IModelLoader
+    location: class ScriptModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:33: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: package net.neoforged.neoforge.client.model
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:34: cannot find symbol
+    symbol:   class IModelLoader
+    location: package net.neoforged.neoforge.client.model
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:36: cannot find symbol
+    symbol:   class IModelGeometry
+    location: package net.neoforged.neoforge.client.model.geometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:59: cannot find symbol
+    symbol: class IModelGeometry
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:61: cannot find symbol
+    symbol:   class IModelGeometry
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:63: cannot find symbol
+    symbol:   class IModelGeometry
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:69: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:88: cannot find symbol
+    symbol:   class IModelConfiguration
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:100: cannot find symbol
+    symbol:   class IDynamicBakedModel
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/TileEntityModel.java:203: cannot find symbol
+    symbol:   class IModelLoader
+    location: class TileEntityModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:207: package TickEvent does not exist
+CD4017BE_lib/src/main/java/cd4017be/api/grid/ExtGridPorts.java:18: ExtGridPorts is not abstract and does not override abstract method deserializeNBT(Provider,LongArrayTag) in INBTSerializable
+CD4017BE_lib/src/main/java/cd4017be/api/grid/ExtGridPorts.java:77: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/api/grid/ExtGridPorts.java:82: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/api/grid/GridPart.java:90: level has private access in Entity
+CD4017BE_lib/src/main/java/cd4017be/api/grid/GridPart.java:90: cannot find symbol
+    symbol:   method getMainInteractionHandItem()
+    location: variable player of type Player
+CD4017BE_lib/src/main/java/cd4017be/api/grid/GridPart.java:287: cannot find symbol
+    symbol:   variable ITEMS
+    location: class GridPart
+CD4017BE_lib/src/main/java/cd4017be/api/grid/IGridHost.java:64: cannot find symbol
+    symbol:   method getItemInInteractionHand(hand == nu[...] hand)
+    location: variable player of type Player
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:23: JitBakedModel is not abstract and does not override abstract method getQuads(BlockState,Direction,RandomSource) in BakedModel
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:30: cannot find symbol
+    symbol:   method setData(ModelProperty<BakedModel>,JitBakedModel)
+    location: variable data of type ModelData
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:57: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/JitBakedModel.java:95: incompatible types: boolean cannot be converted to int
+CD4017BE_lib/src/main/java/cd4017be/api/grid/IGridItem.java:35: incompatible types: Vec3 cannot be converted to Vec3i
+CD4017BE_lib/src/main/java/cd4017be/api/grid/IGridItem.java:50: cannot find symbol
+    symbol:   method getItemInInteractionHand()
+    location: variable context of type BlockPlaceContext
+CD4017BE_lib/src/main/java/cd4017be/api/grid/IGridItem.java:50: cannot find symbol
+    symbol:   method getInteractionHand()
+    location: variable context of type BlockPlaceContext
+CD4017BE_lib/src/main/java/cd4017be/api/grid/port/IInventoryAccess.java:76: cannot find symbol
+    symbol:   method canItemStacksStack(ItemStack,ItemStack)
+    location: class ItemHandlerHelper
+CD4017BE_lib/src/main/java/cd4017be/api/protect/CachedChunkWrapper.java:36: cannot find symbol
+    symbol:   method builtInRegistryHolder()
+    location: class ResourceKey<Level>
+CD4017BE_lib/src/main/java/cd4017be/api/protect/CachedChunkWrapper.java:41: cannot find symbol
+    symbol:   method builtInRegistryHolder()
+    location: class ResourceKey<Level>
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:42: BlockTE is not abstract and does not override abstract method codec() in BaseEntityBlock
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:98: method build in class Builder<T> cannot be applied to given types;
+    required: Type<?>
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:137: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:153: cannot find symbol
+    symbol:   variable NetworkHooks
+    location: class BlockTE<T>
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:154: cannot find symbol
+    symbol:   variable NetworkHooks
+    location: class BlockTE<T>
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:191: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:245: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:253: cannot find symbol
+    symbol:   method getOrCreateTagElement(String)
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:259: playerWillDestroy(Level,BlockPos,BlockState,Player) in BlockTE cannot override playerWillDestroy(Level,BlockPos,BlockState,Player) in Block
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:258: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:270: cannot find symbol
+    symbol:   method hasTag()
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/block/BlockTE.java:273: cannot find symbol
+    symbol:   method getOrCreateTagElement(String)
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/BaseTileEntity.java:154: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:74: incompatible types: void cannot be converted to BlockTE<EnergySupply>
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:75: incompatible types: void cannot be converted to BlockTE<FluidSupply>
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:76: incompatible types: void cannot be converted to BlockTE<ItemSupply>
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:77: incompatible types: void cannot be converted to BlockTE<Assembler>
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:78: incompatible types: void cannot be converted to BlockGrid
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:80: incompatible types: void cannot be converted to BlockGrid
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:88: incompatible types: void cannot be converted to Item
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:89: incompatible types: void cannot be converted to Item
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:90: incompatible types: void cannot be converted to Item
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:91: incompatible types: void cannot be converted to Item
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:92: incompatible types: void cannot be converted to GridHostItem
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:93: incompatible types: void cannot be converted to MicroBlockItem
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:106: method build in class Builder<T> cannot be applied to given types;
+    required: Type<?>
+    found:    no arguments
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:114: incompatible types: void cannot be converted to MenuType<ContainerEnergySupply>
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:115: incompatible types: void cannot be converted to MenuType<ContainerItemSupply>
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:116: incompatible types: void cannot be converted to MenuType<ContainerFluidSupply>
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:117: incompatible types: void cannot be converted to MenuType<ContainerAssembler>
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:118: incompatible types: void cannot be converted to MenuType<ContainerGrid>
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:134: <M,U>register(MenuType<? extends M>,ScreenConstructor<M,U>) has private access in MenuScreens
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:135: <M,U>register(MenuType<? extends M>,ScreenConstructor<M,U>) has private access in MenuScreens
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:136: <M,U>register(MenuType<? extends M>,ScreenConstructor<M,U>) has private access in MenuScreens
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:137: <M,U>register(MenuType<? extends M>,ScreenConstructor<M,U>) has private access in MenuScreens
+CD4017BE_lib/src/main/java/cd4017be/lib/Content.java:138: <M,U>register(MenuType<? extends M>,ScreenConstructor<M,U>) has private access in MenuScreens
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/SyncTileEntity.java:55: method distSqr in class Vec3i cannot be applied to given types;
+    required: Vec3i
+    found:    double,double,double,boolean
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/SyncTileEntity.java:85: method distSqr in class Vec3i cannot be applied to given types;
+    required: Vec3i
+    found:    double,double,double,boolean
+    reason: actual and formal argument lists differ in length
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Grid.java:194: cannot find symbol
+    symbol:   variable NBT
+    location: class Grid
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Grid.java:207: cannot find symbol
+    symbol:   variable NBT
+    location: class Grid
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Grid.java:285: cannot find symbol
+    symbol:   method neighborChanged(Level,BlockPos,Block,BlockPos,boolean)
+    location: class BlockState
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/Grid.java:330: cannot find symbol
+    symbol:   method getOrCreateTagElement(String)
+    location: variable stack of type ItemStack
+CD4017BE_lib/src/main/java/cd4017be/lib/capability/IMultiFluidHandler.java:62: no suitable constructor found for FluidStack(FluidStack,int)
+CD4017BE_lib/src/main/java/cd4017be/lib/capability/IMultiFluidHandler.java:85: no suitable constructor found for FluidStack(FluidStack,int)
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:63: cannot find symbol
+    symbol:   method canItemStacksStack(ItemStack,ItemStack)
+    location: class ItemHandlerHelper
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:67: cannot find symbol
+    symbol:   method copyStackWithSize(ItemStack,int)
+    location: class ItemHandlerHelper
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:79: cannot find symbol
+    symbol:   method copyStackWithSize(ItemStack,int)
+    location: class ItemHandlerHelper
+CD4017BE_lib/src/main/java/cd4017be/lib/tileentity/ItemSupply.java:92: incompatible types: CompoundTag cannot be converted to Provider

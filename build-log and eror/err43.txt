@@ -1,0 +1,4 @@
+CD4017BE_lib/src/main/java/cd4017be/lib/render/model/ScriptModel.java:99: method does not override or implement a method from a supertype
+CD4017BE_lib/src/main/java/cd4017be/lib/render/Util.java:247: cannot find symbol
+    symbol:   method getVertexFormat()
+    location: variable b of type BufferBuilder

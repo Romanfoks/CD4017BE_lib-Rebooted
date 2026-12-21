@@ -1,0 +1,496 @@
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/8.10.2/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+Invalid Java installation found at 'C:\Users\surja\.jdks\openjdk-25.0.2' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+Invalid Java installation found at 'C:\Users\surja\.jdks\graalvm-jdk-17.0.12' (IntelliJ) auto-detected. It will be re-checked in the next build. This might have performance impact if it keeps failing. Run the 'javaToolchains' task for more details.
+> Task :createMinecraftArtifacts UP-TO-DATE
+
+> Task :compileJava
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:5: error: package com.mojang.blaze3d.matrix.MatrixStack does not exist
+import com.mojang.blaze3d.matrix.MatrixStack.Entry;
+                                            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:6: error: cannot find symbol
+import com.mojang.blaze3d.vertex.IVertexBuilder;
+                                ^
+  symbol:   class IVertexBuilder
+  location: package com.mojang.blaze3d.vertex
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:8: error: package net.minecraft.block does not exist
+import net.minecraft.block.BlockState;
+                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:9: error: cannot find symbol
+import net.minecraft.client.renderer.IRenderTypeBuffer;
+                                    ^
+  symbol:   class IRenderTypeBuffer
+  location: package net.minecraft.client.renderer
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:13: error: cannot find symbol
+import net.minecraft.util.Direction;
+                         ^
+  symbol:   class Direction
+  location: package net.minecraft.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:14: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:15: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:17: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.IModelData;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:18: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.ModelProperty;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:25: error: cannot find symbol
+public class JitBakedModel implements IBakedModel {
+                                      ^
+  symbol: class IBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:24: error: cannot find symbol
+@OnlyIn(Dist.CLIENT)
+ ^
+  symbol: class OnlyIn
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:27: error: cannot find symbol
+	public static final ModelProperty<IBakedModel> JIT_BAKED_MODEL = new ModelProperty<>();
+	                    ^
+  symbol:   class ModelProperty
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:27: error: cannot find symbol
+	public static final ModelProperty<IBakedModel> JIT_BAKED_MODEL = new ModelProperty<>();
+	                                  ^
+  symbol:   class IBakedModel
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:35: error: cannot find symbol
+	public static JitBakedModel make(IModelData data, int mode) {
+	                                 ^
+  symbol:   class IModelData
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:41: error: cannot find symbol
+	public static JitBakedModel make(IModelData data) {
+	                                 ^
+  symbol:   class IModelData
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:55: error: cannot find symbol
+	private final ArrayList<BakedQuad>[] quads = new ArrayList[32];
+	                        ^
+  symbol:   class BakedQuad
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:69: error: cannot find symbol
+	public ArrayList<BakedQuad> inner() {
+	                 ^
+  symbol:   class BakedQuad
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:73: error: cannot find symbol
+	public ArrayList<BakedQuad> inner(int layer) {
+	                 ^
+  symbol:   class BakedQuad
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:77: error: cannot find symbol
+	public ArrayList<BakedQuad> face(Direction side, int layer) {
+	                                 ^
+  symbol:   class Direction
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:77: error: cannot find symbol
+	public ArrayList<BakedQuad> face(Direction side, int layer) {
+	                 ^
+  symbol:   class BakedQuad
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:81: error: cannot find symbol
+	public ArrayList<BakedQuad> quads(int i) {
+	                 ^
+  symbol:   class BakedQuad
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:86: error: cannot find symbol
+	private List<BakedQuad> getQuads(int i) {
+	             ^
+  symbol:   class BakedQuad
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:91: error: cannot find symbol
+	public List<BakedQuad> getQuads(BlockState state, Direction side, Random rand) {
+	                                ^
+  symbol:   class BlockState
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:91: error: cannot find symbol
+	public List<BakedQuad> getQuads(BlockState state, Direction side, Random rand) {
+	                                                  ^
+  symbol:   class Direction
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:91: error: cannot find symbol
+	public List<BakedQuad> getQuads(BlockState state, Direction side, Random rand) {
+	            ^
+  symbol:   class BakedQuad
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:132: error: cannot find symbol
+	public ItemOverrideList getOverrides() {
+	       ^
+  symbol:   class ItemOverrideList
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:136: error: cannot find symbol
+	public void render(IRenderTypeBuffer rtb, Entry mat, int light, int overlayColor) {
+	                   ^
+  symbol:   class IRenderTypeBuffer
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:136: error: cannot find symbol
+	public void render(IRenderTypeBuffer rtb, Entry mat, int light, int overlayColor) {
+	                                          ^
+  symbol:   class Entry
+  location: class JitBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:11: error: package net.minecraft.client.renderer.model does not exist
+import net.minecraft.client.renderer.model.*;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\JitBakedModel.java:16: error: package net.minecraftforge.client does not exist
+import net.minecraftforge.client.*;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\DimPos.java:112: error: method world() is already defined in class DimPos
+	public Level world() {
+	             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\ContainerAssembler.java:6: error: cannot find symbol
+import static cd4017be.lib.network.StateSyncAdv.array;
+^
+  symbol:   static array
+  location: class StateSyncAdv
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\StateSyncServer.java:12: error: cannot find symbol
+ public <T extends IServerPacketReceiver & IUnnamedContainerProvider> AbstractContainerMenu createMenu(int id, net.minecraft.world.entity.player.Inventory inv, Player p, T te){ return null; }
+                                           ^
+  symbol:   class IUnnamedContainerProvider
+  location: class StateSyncServer
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\StateSyncServer.java:12: error: name clash: <T#1>createMenu(int,Inventory,Player,T#1) and <T#2>createMenu(int,Inventory,Player,T#2) have the same erasure
+ public <T extends IServerPacketReceiver & IUnnamedContainerProvider> AbstractContainerMenu createMenu(int id, net.minecraft.world.entity.player.Inventory inv, Player p, T te){ return null; }
+                                                                                            ^
+  where T#1,T#2 are type-variables:
+    T#1 extends IServerPacketReceiver,IUnnamedContainerProvider declared in method <T#1>createMenu(int,Inventory,Player,T#1)
+    T#2 extends IServerPacketReceiver,MenuConstructor declared in method <T#2>createMenu(int,Inventory,Player,T#2)
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Synchronizer.java:17: error: cannot find symbol
+import cd4017be.lib.network.Encoders.BinObjEnc;
+                                    ^
+  symbol:   class BinObjEnc
+  location: class Encoders
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Synchronizer.java:46: error: cannot find symbol
+	final BinObjEnc[] encoders;
+	      ^
+  symbol:   class BinObjEnc
+  location: class Synchronizer<T>
+  where T is a type-variable:
+    T extends Object declared in class Synchronizer
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Synchronizer.java:112: error: cannot find symbol
+	static <T, U> ObjReader<T> reader(Function<T, U> get, BinObjEnc<U> enc, BiConsumer<T, U> set) {
+	                                                      ^
+  symbol:   class BinObjEnc
+  location: class Synchronizer<T>
+  where T is a type-variable:
+    T extends Object declared in class Synchronizer
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\network\Synchronizer.java:379: error: cannot find symbol
+			List<Triple<Function<T, ?>, BiConsumer<T, ?>, BinObjEnc<?>>>
+			                                              ^
+  symbol:   class BinObjEnc
+  location: class StateVariable<T>
+  where T is a type-variable:
+    T extends Object declared in class StateVariable
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:5: error: package net.minecraft.block does not exist
+import net.minecraft.block.BlockState;
+                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:7: error: cannot find symbol
+import net.minecraft.client.renderer.BlockModelShapes;
+                                    ^
+  symbol:   class BlockModelShapes
+  location: package net.minecraft.client.renderer
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:10: error: cannot find symbol
+import net.minecraft.util.Direction;
+                         ^
+  symbol:   class Direction
+  location: package net.minecraft.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:11: error: package net.minecraft.util.math does not exist
+import net.minecraft.util.math.BlockPos;
+                              ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:12: error: cannot find symbol
+import net.minecraft.world.IBlockDisplayReader;
+                          ^
+  symbol:   class IBlockDisplayReader
+  location: package net.minecraft.world
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:13: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:14: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:15: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.EmptyModelData;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:16: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.IModelData;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:14: error: cannot find symbol
+import static net.minecraft.client.renderer.RenderTypeLookup.canRenderInLayer;
+                                           ^
+  symbol:   class RenderTypeLookup
+  location: package net.minecraft.client.renderer
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:14: error: static import only from classes and interfaces
+import static net.minecraft.client.renderer.RenderTypeLookup.canRenderInLayer;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:15: error: package net.minecraftforge.client does not exist
+import static net.minecraftforge.client.ForgeHooksClient.setRenderLayer;
+                                       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:15: error: static import only from classes and interfaces
+import static net.minecraftforge.client.ForgeHooksClient.setRenderLayer;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:16: error: package net.minecraftforge.client does not exist
+import static net.minecraftforge.client.MinecraftForgeClient.getRenderLayer;
+                                       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:16: error: static import only from classes and interfaces
+import static net.minecraftforge.client.MinecraftForgeClient.getRenderLayer;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:22: error: package net.minecraft.block does not exist
+import net.minecraft.block.BlockState;
+                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:25: error: package net.minecraft.client.renderer.color does not exist
+import net.minecraft.client.renderer.color.BlockColors;
+                                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:26: error: package net.minecraft.client.renderer.model does not exist
+import net.minecraft.client.renderer.model.BakedQuad;
+                                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:27: error: package net.minecraft.client.renderer.model does not exist
+import net.minecraft.client.renderer.model.IBakedModel;
+                                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:28: error: cannot find symbol
+import net.minecraft.util.Direction;
+                         ^
+  symbol:   class Direction
+  location: package net.minecraft.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:29: error: cannot find symbol
+import net.minecraft.util.ResourceLocation;
+                         ^
+  symbol:   class ResourceLocation
+  location: package net.minecraft.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:30: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:31: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:32: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.EmptyModelData;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:35: error: cannot find symbol
+@OnlyIn(Dist.CLIENT)
+ ^
+  symbol: class OnlyIn
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:21: error: cannot find symbol
+public class WrappedBlockModel implements IBakedModel {
+                                          ^
+  symbol: class IBakedModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:20: error: cannot find symbol
+@OnlyIn(Dist.CLIENT)
+ ^
+  symbol: class OnlyIn
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:38: error: cannot find symbol
+	private final BakedQuad quad;
+	              ^
+  symbol:   class BakedQuad
+  location: class MicroBlockFace
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:42: error: cannot find symbol
+	public MicroBlockFace(BakedQuad quad, int rt, int color) {
+	                      ^
+  symbol:   class BakedQuad
+  location: class MicroBlockFace
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:109: error: cannot find symbol
+	public BakedQuad makeRect(float[] p0, float[] size) {
+	       ^
+  symbol:   class BakedQuad
+  location: class MicroBlockFace
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:23: error: cannot find symbol
+	public static final BlockModelShapes MODELS
+	                    ^
+  symbol:   class BlockModelShapes
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:26: error: cannot find symbol
+	public final IBakedModel model;
+	             ^
+  symbol:   class IBakedModel
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:27: error: cannot find symbol
+	public final BlockState state;
+	             ^
+  symbol:   class BlockState
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:28: error: cannot find symbol
+	public IModelData data = EmptyModelData.INSTANCE;
+	       ^
+  symbol:   class IModelData
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:30: error: cannot find symbol
+	public WrappedBlockModel(IBakedModel model, BlockState state) {
+	                         ^
+  symbol:   class IBakedModel
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:30: error: cannot find symbol
+	public WrappedBlockModel(IBakedModel model, BlockState state) {
+	                                            ^
+  symbol:   class BlockState
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:35: error: cannot find symbol
+	public WrappedBlockModel(BlockState state) {
+	                         ^
+  symbol:   class BlockState
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:39: error: cannot find symbol
+	public List<BakedQuad> getQuads(Direction side, Random rand) {
+	                                ^
+  symbol:   class Direction
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:39: error: cannot find symbol
+	public List<BakedQuad> getQuads(Direction side, Random rand) {
+	            ^
+  symbol:   class BakedQuad
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:43: error: cannot find symbol
+	public void updateData(IBlockDisplayReader world, BlockPos pos) {
+	                       ^
+  symbol:   class IBlockDisplayReader
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:43: error: cannot find symbol
+	public void updateData(IBlockDisplayReader world, BlockPos pos) {
+	                                                  ^
+  symbol:   class BlockPos
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:48: error: cannot find symbol
+	public List<BakedQuad> getQuads(BlockState state, Direction side, Random rand) {
+	                                ^
+  symbol:   class BlockState
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:48: error: cannot find symbol
+	public List<BakedQuad> getQuads(BlockState state, Direction side, Random rand) {
+	                                                  ^
+  symbol:   class Direction
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:48: error: cannot find symbol
+	public List<BakedQuad> getQuads(BlockState state, Direction side, Random rand) {
+	            ^
+  symbol:   class BakedQuad
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:78: error: cannot find symbol
+	public ItemOverrideList getOverrides() {
+	       ^
+  symbol:   class ItemOverrideList
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:84: error: cannot find symbol
+		IBlockDisplayReader world, BlockPos pos, BlockState state, IModelData tileData
+		^
+  symbol:   class IBlockDisplayReader
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:84: error: cannot find symbol
+		IBlockDisplayReader world, BlockPos pos, BlockState state, IModelData tileData
+		                           ^
+  symbol:   class BlockPos
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:84: error: cannot find symbol
+		IBlockDisplayReader world, BlockPos pos, BlockState state, IModelData tileData
+		                                         ^
+  symbol:   class BlockState
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:84: error: cannot find symbol
+		IBlockDisplayReader world, BlockPos pos, BlockState state, IModelData tileData
+		                                                           ^
+  symbol:   class IModelData
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:83: error: cannot find symbol
+	public IModelData getModelData(
+	       ^
+  symbol:   class IModelData
+  location: class WrappedBlockModel
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\MicroBlockFace.java:6: error: cannot find symbol
+import static cd4017be.lib.render.Util.RGBtoBGR;
+^
+  symbol:   static RGBtoBGR
+  location: class Util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\WrappedBlockModel.java:8: error: package net.minecraft.client.renderer.model does not exist
+import net.minecraft.client.renderer.model.*;
+^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ModelDataItemOverride.java:10: error: package net.minecraft.block does not exist
+import net.minecraft.block.BlockState;
+                          ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ModelDataItemOverride.java:13: error: package net.minecraft.client.world does not exist
+import net.minecraft.client.world.ClientWorld;
+                                 ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ModelDataItemOverride.java:14: error: package net.minecraft.entity does not exist
+import net.minecraft.entity.LivingEntity;
+                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ModelDataItemOverride.java:15: error: package net.minecraft.item does not exist
+import net.minecraft.item.Item;
+                         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ModelDataItemOverride.java:16: error: package net.minecraft.item does not exist
+import net.minecraft.item.ItemStack;
+                         ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ModelDataItemOverride.java:17: error: cannot find symbol
+import net.minecraft.util.Direction;
+                         ^
+  symbol:   class Direction
+  location: package net.minecraft.util
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ModelDataItemOverride.java:18: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.Dist;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ModelDataItemOverride.java:19: error: package net.minecraftforge.api.distmarker does not exist
+import net.minecraftforge.api.distmarker.OnlyIn;
+                                        ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ModelDataItemOverride.java:20: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.EmptyModelData;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\model\ModelDataItemOverride.java:21: error: package net.minecraftforge.client.model.data does not exist
+import net.minecraftforge.client.model.data.IModelData;
+                                           ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:38: warning: [removal] bus() in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = Lib.ID, bus = EventBusSubscriber.Bus.MOD)
+                                    ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\Content.java:38: warning: [removal] Bus in EventBusSubscriber has been deprecated and marked for removal
+@EventBusSubscriber(modid = Lib.ID, bus = EventBusSubscriber.Bus.MOD)
+                                                            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:35: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+			if (!(shouldDrain(i) && resource.isFluidEqual(getFluidInTank(i)))) continue;
+			                                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:64: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (stack.isFluidEqual(resource)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\IMultiFluidHandler.java:129: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+				if (resource.isFluidEqual(IMultiFluidHandler.this.getFluidInTank(tank)))
+				            ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:131: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		return !fixed || fluid.isFluidEqual(stack);
+		                      ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:144: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (fluid.isFluidEqual(res)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\AdvancedTank.java:153: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		if (fluid.isEmpty() || !fluid.isFluidEqual(res))
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:56: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		} else if (fluid.isFluidEqual(res)) {
+		                ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\capability\LinkedTank.java:69: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+		if (fluid.isEmpty() || !fluid.isFluidEqual(res)) return FluidStack.EMPTY;
+		                             ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\container\slot\SlotFluidHandler.java:94: warning: [removal] isFluidEqual(FluidStack) in FluidStack has been deprecated and marked for removal
+					: f.isEmpty() || f.isFluidEqual(stack);
+					                  ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\render\FluidRenderer.java:18: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class FluidRenderer {
+       ^
+F:\Git\RedstoneControl2Rebooted\CD4017BE_lib\src\main\java\cd4017be\lib\util\MovedBlock.java:17: warning: [dep-ann] deprecated item is not annotated with @Deprecated
+public class MovedBlock {
+       ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+100 errors
+13 warnings
+
+
+> Task :compileJava FAILED
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':compileJava'.
+> Compilation failed; see the compiler error output for details.
+
+* Try:
+> Run with --info option to get more log output.
+> Run with --scan to get full insights.
+
+BUILD FAILED in 7s
+2 actionable tasks: 1 executed, 1 up-to-date
