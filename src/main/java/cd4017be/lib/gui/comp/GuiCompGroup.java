@@ -15,8 +15,9 @@ import com.mojang.blaze3d.vertex.BufferBuilder;
 
 import com.mojang.blaze3d.vertex.PoseStack;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.vertex.ByteBufferBuilder;
 import com.mojang.blaze3d.vertex.BufferUploader;
+import com.mojang.blaze3d.vertex.MeshData;
+import com.mojang.blaze3d.vertex.Tesselator;
 import com.mojang.blaze3d.vertex.VertexFormat.Mode;
 import com.mojang.blaze3d.vertex.DefaultVertexFormat;
 import net.minecraft.resources.ResourceLocation;
@@ -39,6 +40,7 @@ public class GuiCompGroup extends IndexedSet<IGuiComp> implements IGuiComp {
 	public float zLevel;
 	public Font fontRenderer;
 	public BufferBuilder tessellator;
+	private final Tesselator builderSource = new Tesselator(256 * 5 * 32);
 	public ResourceLocation mainTex;
 	protected boolean bound, drawing;
 
@@ -255,9 +257,12 @@ public class GuiCompGroup extends IndexedSet<IGuiComp> implements IGuiComp {
 			tessellator = parent.tessellator;
 			return b;
 		}
-		if (tessellator == null) tessellator = new BufferBuilder(
-			new ByteBufferBuilder(256 * 5 * 32), Mode.QUADS, DefaultVertexFormat.POSITION_TEX);
-		drawing = true;
+		// In 1.21 a BufferBuilder can only accept vertices between begin() and build().
+		// Tesselator.begin() creates a fresh builder over its reusable backing buffer.
+		if (!drawing) {
+			tessellator = builderSource.begin(Mode.QUADS, DefaultVertexFormat.POSITION_TEX);
+			drawing = true;
+		}
 		return tessellator;
 	}
 
@@ -271,7 +276,9 @@ public class GuiCompGroup extends IndexedSet<IGuiComp> implements IGuiComp {
 			RenderSystem.setShaderColor(1F, 1F, 1F, 1F);
 			RenderSystem.enableBlend();
 			bindTexture(mainTex);
-			BufferUploader.drawWithShader(tessellator.buildOrThrow());
+			MeshData mesh = tessellator.build();
+			if (mesh != null) BufferUploader.drawWithShader(mesh);
+			builderSource.clear();
 			drawing = false;
 		}
 	}

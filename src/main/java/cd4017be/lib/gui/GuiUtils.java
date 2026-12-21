@@ -32,10 +32,9 @@ public final class GuiUtils {
 	/**Draws a tinted fluid sprite quad (used by modular GUI fluid slots).*/
 	public static void drawFluidQuad(PoseStack pose, net.minecraft.client.renderer.texture.TextureAtlasSprite sprite,
 		float x, float y, float w, float h, int color) {
-		com.mojang.blaze3d.vertex.BufferBuilder builder = new com.mojang.blaze3d.vertex.BufferBuilder(
-			new com.mojang.blaze3d.vertex.ByteBufferBuilder(256),
-			com.mojang.blaze3d.vertex.VertexFormat.Mode.QUADS,
-			com.mojang.blaze3d.vertex.DefaultVertexFormat.POSITION_TEX_COLOR);
+		com.mojang.blaze3d.vertex.BufferBuilder builder = new com.mojang.blaze3d.vertex.Tesselator(256)
+			.begin(com.mojang.blaze3d.vertex.VertexFormat.Mode.QUADS,
+				com.mojang.blaze3d.vertex.DefaultVertexFormat.POSITION_TEX_COLOR);
 		org.joml.Matrix4f mat = pose.last().pose();
 		int r = color >> 16 & 0xff, g = color >> 8 & 0xff, b = color & 0xff, a = color >>> 24 & 0xff;
 		builder.addVertex(mat, x, y + h, 0).setUv(sprite.getU0(), sprite.getV1()).setColor(r, g, b, a);
@@ -48,10 +47,9 @@ public final class GuiUtils {
 
 	/**Legacy textured-rect helper: the caller is responsible for binding the texture and shader. */
 	public static void drawTexturedModalRect(PoseStack pose, int x, int y, int u, int v, int width, int height, float z) {
-		com.mojang.blaze3d.vertex.BufferBuilder builder = new com.mojang.blaze3d.vertex.BufferBuilder(
-			new com.mojang.blaze3d.vertex.ByteBufferBuilder(256 * 5 * 32),
-			com.mojang.blaze3d.vertex.VertexFormat.Mode.QUADS,
-			com.mojang.blaze3d.vertex.DefaultVertexFormat.POSITION_TEX);
+		com.mojang.blaze3d.vertex.BufferBuilder builder = new com.mojang.blaze3d.vertex.Tesselator(256 * 5 * 32)
+			.begin(com.mojang.blaze3d.vertex.VertexFormat.Mode.QUADS,
+				com.mojang.blaze3d.vertex.DefaultVertexFormat.POSITION_TEX);
 		org.joml.Matrix4f mat = pose.last().pose();
 		float u0 = u / 256F, v0 = v / 256F, u1 = (u + width) / 256F, v1 = (v + height) / 256F;
 		builder.addVertex(mat, x, y + height, z).setUv(u0, v1);
@@ -67,10 +65,9 @@ public final class GuiUtils {
 
 	/**Legacy gradient rectangle helper (immediate-mode replacement).*/
 	public static void drawGradientRect(org.joml.Matrix4f mat, int zLevel, int left, int top, int right, int bottom, int startColor, int endColor) {
-		com.mojang.blaze3d.vertex.BufferBuilder builder = new com.mojang.blaze3d.vertex.BufferBuilder(
-			new com.mojang.blaze3d.vertex.ByteBufferBuilder(128),
-			com.mojang.blaze3d.vertex.VertexFormat.Mode.QUADS,
-			com.mojang.blaze3d.vertex.DefaultVertexFormat.POSITION_COLOR);
+		com.mojang.blaze3d.vertex.BufferBuilder builder = new com.mojang.blaze3d.vertex.Tesselator(128)
+			.begin(com.mojang.blaze3d.vertex.VertexFormat.Mode.QUADS,
+				com.mojang.blaze3d.vertex.DefaultVertexFormat.POSITION_COLOR);
 		float z = zLevel;
 		int r0 = startColor >>> 16 & 0xff, g0 = startColor >>> 8 & 0xff, b0 = startColor & 0xff, a0 = startColor >>> 24 & 0xff;
 		int r1 = endColor >>> 16 & 0xff, g1 = endColor >>> 8 & 0xff, b1 = endColor & 0xff, a1 = endColor >>> 24 & 0xff;
