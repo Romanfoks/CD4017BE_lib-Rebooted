@@ -42,7 +42,6 @@ import net.minecraft.world.level.Level;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.api.distmarker.OnlyIn;
 import net.neoforged.neoforge.client.model.data.ModelData;
-import net.neoforged.neoforge.client.model.data.ModelData;
 import net.minecraft.nbt.Tag;
 
 /**@author CD4017BE */
@@ -411,12 +410,6 @@ ITEBlockUpdate, ITEPickItem, IGate {
 		if (dynamicParts != null && dynamicParts.length == n)
 			for (IDynamicPart m : dynamicParts)
 				m.readSync(pkt);
-	}
-
-	@Override
-	public BlockEntityType<?> getType() {
-		return level != null && level.isClientSide && dynamicParts != null
-			? Content.GRID_TER : super.getType();
 	}
 
 	@Override
