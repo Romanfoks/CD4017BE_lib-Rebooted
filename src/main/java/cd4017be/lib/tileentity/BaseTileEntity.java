@@ -113,8 +113,11 @@ public class BaseTileEntity extends BlockEntity implements INBTSynchronized {
 		requestModelDataUpdate();
 		// The block state does not change when microblocks are added, so
 		// setBlocksDirty(pos, state, state) would be ignored by the renderer.
+		// LevelRenderer expects section coordinates, not block coordinates.
 		clientLevel.setSectionDirtyWithNeighbors(
-			worldPosition.getX(), worldPosition.getY(), worldPosition.getZ()
+			net.minecraft.core.SectionPos.blockToSectionCoord(worldPosition.getX()),
+			net.minecraft.core.SectionPos.blockToSectionCoord(worldPosition.getY()),
+			net.minecraft.core.SectionPos.blockToSectionCoord(worldPosition.getZ())
 		);
 	}
 
