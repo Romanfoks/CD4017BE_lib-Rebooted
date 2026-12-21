@@ -20,6 +20,7 @@ import cd4017be.lib.render.model.JitBakedModel;
 import cd4017be.lib.render.model.TileEntityModel;
 import cd4017be.lib.tick.IGate;
 import cd4017be.lib.util.HashOutputStream;
+import cd4017be.lib.util.SableCollisionCompat;
 import cd4017be.lib.util.Utils;
 import cd4017be.lib.util.VoxelShape4x4x4;
 import net.minecraft.world.level.block.Block;
@@ -62,7 +63,10 @@ ITEBlockUpdate, ITEPickItem, IGate {
 
 	@Override
 	public VoxelShape getShape(CollisionContext context) {
-		return new VoxelShape4x4x4(bounds()).shape();
+		VoxelShape shape = new VoxelShape4x4x4(bounds()).shape();
+		// Add Sable sub-level collision obstacles
+		shape = SableCollisionCompat.addSubLevelCollisionObstacles(level, worldPosition, shape);
+		return shape;
 	}
 
 	@Override
