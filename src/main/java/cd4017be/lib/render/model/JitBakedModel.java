@@ -5,7 +5,9 @@ import java.util.List;
 
 import com.mojang.blaze3d.vertex.PoseStack.Pose;
 import com.mojang.blaze3d.vertex.BufferBuilder;
+import com.mojang.blaze3d.vertex.VertexConsumer;
 
+import net.minecraft.client.renderer.MultiBufferSource;
 import net.minecraft.client.renderer.RenderType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.client.renderer.block.model.ItemOverrides;
@@ -111,6 +113,14 @@ public class JitBakedModel implements IDynamicBakedModel {
 		for (ArrayList<BakedQuad> quads : this.quads)
 			for (BakedQuad quad : quads)
 				vb.putBulkData(mat, quad, 1, 1, 1, 1, light, overlayColor, true);
+	}
+
+	/**renders into the solid layer of a {@link MultiBufferSource}. */
+	public void render(MultiBufferSource rtb, Pose mat, int light, int overlayColor) {
+		VertexConsumer vb = rtb.getBuffer(RenderType.solid());
+		for (ArrayList<BakedQuad> quads : this.quads)
+			for (BakedQuad quad : quads)
+				vb.putBulkData(mat, quad, 1, 1, 1, 1, light, overlayColor);
 	}
 
 }

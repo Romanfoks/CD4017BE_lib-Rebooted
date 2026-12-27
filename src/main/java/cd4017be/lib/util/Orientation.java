@@ -62,7 +62,8 @@ public enum Orientation implements StringRepresentable {
 		};
 		for (int i = 0; i < 12; i+=4)
 			m[i+3] = (m[i] + m[i+1] + m[i+2] + m[i+3]) * -0.5F;
-		this.mat4 = new Matrix4f().set(m);
+		// The array is row-major (Mojang Matrix4f layout); JOML expects column-major.
+		this.mat4 = new Matrix4f().set(m).transpose();
 		this.mat3 = new Matrix3f(mat4);
 	}
 

@@ -15,6 +15,7 @@ import cd4017be.lib.tileentity.*;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceLocation;
+import cd4017be.lib.render.GridModels;
 import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
@@ -165,6 +166,13 @@ public class Content {
 		TooltipEditor.init();
 		BlockEntityRenderers.register(GRID.tileType, GridTER::new);
 		BlockEntityRenderers.register(GRID_TER, GridTER::new);
+	}
+
+	@SubscribeEvent
+	@OnlyIn(Dist.CLIENT)
+	public static void registerModels(net.neoforged.neoforge.client.event.ModelEvent.RegisterAdditional ev) {
+		for (ResourceLocation loc : GridModels.PORTS)
+			ev.register(net.minecraft.client.resources.model.ModelResourceLocation.standalone(loc));
 	}
 
 }

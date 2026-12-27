@@ -10,6 +10,7 @@ import java.util.*;
 
 import com.mojang.blaze3d.vertex.PoseStack.Pose;
 import com.mojang.blaze3d.vertex.BufferBuilder;
+import com.mojang.blaze3d.vertex.VertexConsumer;
 
 import cd4017be.api.grid.GridPart;
 import cd4017be.api.grid.IGridHost;
@@ -65,13 +66,14 @@ public class GridModels {
 		origin(o, dadd(3, vec, .375F), 0.5F, 0.5F, 0.5F);
 		addOriented(
 			outer ? model.quads[orient(o, 3)] : model.inner(),
-			MODELS.getModel(ModelResourceLocation.inventory(PORTS[port >> 11 & 14 | (master ? 1:0)])),
+			MODELS.getModel(ModelResourceLocation.standalone(PORTS[port >> 11 & 14 | (master ? 1:0)])),
 			null, o, vec
 		);
 	}
 
-	public static void putCube(ModelResourceLocation key, JitBakedModel model, long b, long opaque, int ofs, int orient) {
-		BakedModel faces = MODELS.getModel(key);
+	public static void putCube(ResourceLocation key, JitBakedModel model, long b, long opaque, int ofs, int orient) {
+		BakedModel faces = MODELS.getModel(ModelResourceLocation.standalone(key));
+		if (faces == MODELS.getMissingModel()) faces = MODELS.getModel(ModelResourceLocation.inventory(key));
 		float[] v = originOf(orient, ofs);
 		if ((b & ~opaque) != 0)
 			addOriented(model.inner(), faces, null, orient, v);
@@ -103,12 +105,17 @@ public class GridModels {
 	private static final float _255 = 1F/255F;
 
 	public static void draw(ResourceLocation key, Pose mat, BufferBuilder vb, int color, int light, int overlay) {
+		draw(key, mat, (VertexConsumer)vb, color, light, overlay);
+	}
+
+	public static void draw(ResourceLocation key, Pose mat, VertexConsumer vb, int color, int light, int overlay) {
 		float r = (color >> 16 & 0xff) * _255,
 		      g = (color >> 8  & 0xff) * _255,
 		      b = (color       & 0xff) * _255,
 		      a = (color >>> 24      ) * _255;
-		for (BakedQuad quad : MODELS.getModel(ModelResourceLocation.inventory(key)).getQuads(null, null, RAND, ModelData.EMPTY, null))
+		for (BakedQuad quad : MODELS.getModel(ModelResourceLocation.standalone(key)).getQuads(null, null, RAND, ModelData.EMPTY, null)) {
 			vb.putBulkData(mat, quad, r, g, b, a, light, overlay);
+		}
 	}
 
 }

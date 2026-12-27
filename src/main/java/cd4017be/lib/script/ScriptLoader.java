@@ -28,13 +28,18 @@ public abstract class ScriptLoader implements IOperand {
 	}
 
 	@Override
-	public IOperand get(String member) {
-		return Nil.of(scripts.computeIfAbsent(member, this::load));
+	public synchronized IOperand get(String member) {
+		IOperand s = scripts.get(member);
+		if (s == null) {
+			s = load(member);
+			scripts.put(member, s);
+		}
+		return Nil.of(s);
 	}
 
 	protected abstract IOperand load(String name);
 
-	public Script compile(String name, Reader src) throws ScriptException, IOException {
+	public synchronized Script compile(String name, Reader src) throws ScriptException, IOException {
 		Script s = new Compiler(name, parser.parse(src, name)).compile();
 		s.set("LOAD", this);
 		return s;

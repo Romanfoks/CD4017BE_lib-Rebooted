@@ -3,6 +3,7 @@ package cd4017be.api.grid;
 import static net.minecraft.core.registries.BuiltInRegistries.ITEM;
 
 import cd4017be.lib.network.INBTSynchronized;
+import cd4017be.lib.network.Sync;
 import cd4017be.lib.render.model.JitBakedModel;
 import cd4017be.lib.util.ItemFluidUtil;
 import cd4017be.math.Orient;
@@ -28,9 +29,20 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 
 	public IGridHost host;
 	/** filled & 1 << (x + 4*y + 16*z) */
+	@Sync(to = Sync.ALL)
 	public long bounds;
 	/** x & 0x000f | y & 0x00f0 | z & 0x0f00 | type & 0xf000 */
 	public short[] ports;
+
+	@Sync(to = Sync.ALL, tag = "ports")
+	public byte[] portsSync() {
+		return cd4017be.lib.util.Utils.putShortArray(ports);
+	}
+
+	public void portsSync(byte[] data) {
+		if (data != null && data.length > 0)
+			ports = cd4017be.lib.util.Utils.getShortArray(data);
+	}
 
 	public GridPart(int ports) {
 		this.ports = ports == 0 ? ShortArrays.EMPTY_ARRAY : new short[ports];
@@ -153,6 +165,223 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 		bounds = b1;
 	}
 
+	/**@param b voxel mask
+	 * @param steps rotation steps along north -> east -> south -> west
+	 * @return bounds rotated around the center of their own bounding box */
+	public static long rotateBounds(long b, int steps) {
+		int x0 = 4, x1 = -1, z0 = 4, z1 = -1;
+		for (int p = 0; p < 64; p++) if ((b & 1L << p) != 0) {
+			int x = p & 3, z = p >> 4 & 3;
+			if (x < x0) x0 = x;
+			if (x > x1) x1 = x;
+			if (z < z0) z0 = z;
+			if (z > z1) z1 = z;
+		}
+		if (x1 < 0) return b;
+		long b1 = 0;
+		switch(steps & 3) {
+		case 1:
+			for (int p = 0; p < 64; p++) if ((b & 1L << p) != 0)
+				b1 |= 1L << (x0 + z1 - (p >> 4 & 3) | p & 12 | (z0 + (p & 3) - x0) << 4);
+			return b1;
+		case 2:
+			for (int p = 0; p < 64; p++) if ((b & 1L << p) != 0)
+				b1 |= 1L << (x0 + x1 - (p & 3) | p & 12 | (z0 + z1 - (p >> 4 & 3)) << 4);
+			return b1;
+		case 3:
+			for (int p = 0; p < 64; p++) if ((b & 1L << p) != 0)
+				b1 |= 1L << (x0 + (p >> 4 & 3) - z0 | p & 12 | (z0 + x1 - (p & 3)) << 4);
+			return b1;
+		default: return b;
+		}
+	}
+
+	/**@return {x0, x1, y0, y1, z0, z1} extents of the voxel mask, or null when empty */
+	private static int[] boundsExtents(long b) {
+		int x0 = 4, x1 = -1, y0 = 4, y1 = -1, z0 = 4, z1 = -1;
+		for (int p = 0; p < 64; p++) if ((b & 1L << p) != 0) {
+			int x = p & 3, y = p >> 2 & 3, z = p >> 4 & 3;
+			if (x < x0) x0 = x; if (x > x1) x1 = x;
+			if (y < y0) y0 = y; if (y > y1) y1 = y;
+			if (z < z0) z0 = z; if (z > z1) z1 = z;
+		}
+		return x1 < 0 ? null : new int[] {x0, x1, y0, y1, z0, z1};
+	}
+
+	/**Shift a voxel mask by an integer offset inside the same grid block (no wrapping). */
+	private static long translateBounds(long b, int dx, int dy, int dz) {
+		if (dx > 0) b <<= dx; else b >>>= -dx;
+		if (dy > 0) b <<= dy << 2; else b >>>= -dy << 2;
+		if (dz > 0) b <<= dz << 4; else b >>>= -dz << 4;
+		return b;
+	}
+
+	/**Shift port coordinates by an integer offset inside the same grid block (no wrapping). */
+	public static void translatePorts(short[] ports, int dx, int dy, int dz) {
+		if ((dx | dy | dz) == 0) return;
+		int ox = dx << 1, oy = dy << 1, oz = dz << 1;
+		for (int i = 0; i < ports.length; i++) {
+			int p = ports[i];
+			ports[i] = (short)((p & 0xf000)
+				| ((p & 15) + ox & 15)
+				| (((p >> 4 & 15) + oy & 15) << 4)
+				| (((p >> 8 & 15) + oz & 15) << 8));
+		}
+	}
+
+	/**Rotate a voxel mask around the center of the 4x4x4 grid block by a re-orientation.
+	 * This is an exact bijection of the 64 voxel indices (no rounding or wrapping). */
+	private static long rotateGrid(long b, int o) {
+		int shX = o << 1 & 12, shY = o >> 3 & 12, shZ = o >> 7 & 12;
+		int mir = o & 0x111;
+		long b1 = 0;
+		for (int p = 0; p < 64; p++) if ((b & 1L << p) != 0) {
+			int x = p & 3, y = p >> 2 & 3, z = p >> 4 & 3;
+			if ((mir & 1) != 0) x = 3 - x;
+			if ((mir & 0x10) != 0) y = 3 - y;
+			if ((mir & 0x100) != 0) z = 3 - z;
+			b1 |= 1L << (x << (shX >> 1) | y << (shY >> 1) | z << (shZ >> 1));
+		}
+		return b1;
+	}
+
+	/**@return the re-orientation matching a rotation around the given face normal */
+	private static int rotOrientation(int steps, Direction axis) {
+		int st = steps & 3, aid = axis.getAxis().ordinal();
+		if (axis.getAxisDirection() == Direction.AxisDirection.NEGATIVE) st = 4 - st;
+		return Orient.rot(aid, st);
+	}
+
+	/**@param b voxel mask
+	 * @param steps rotation steps around the given face normal
+	 * @param axis the clicked face normal
+	 * @return bounds rotated around their own center, kept inside the 4x4x4 grid */
+	public static long rotateBounds(long b, int steps, Direction axis) {
+		if ((steps & 3) == 0) return b;
+		int[] e = boundsExtents(b);
+		if (e == null) return b;
+		int o = rotOrientation(steps, axis);
+		long grid = rotateGrid(b, o);
+		int[] d = rotateOffset(b, grid, o);
+		return translateBounds(grid, d[0], d[1], d[2]);
+	}
+
+	/**@return the offset restoring the rotated grid around the part's own center.
+	 * Rotation is performed in doubled voxel coordinates around a uniform-parity
+	 * center closest to the bounding box center, which makes consecutive 90°
+	 * rotations exact and reversible. */
+	private static int[] rotateOffset(long old, long grid, int o) {
+		int[] e = boundsExtents(old), n = boundsExtents(grid);
+		int[] raw = {e[0] + e[1], e[2] + e[3], e[4] + e[5]};
+		int[][] centers = new int[2][3];
+		int[] costs = new int[2];
+		for (int parity = 0; parity <= 1; parity++) {
+			for (int i = 0; i < 3; i++) {
+				int v = parity + 2 * Math.round((raw[i] - parity) / 2F);
+				v = Math.max(parity, Math.min(parity + 6, v));
+				centers[parity][i] = v;
+				costs[parity] += Math.abs(v - raw[i]);
+			}
+		}
+		int[] sh = {o << 1 & 12, o >> 3 & 12, o >> 7 & 12};
+		int mir = o & 0x111;
+		for (int k = 0; k < 2; k++) {
+			int[] c = centers[costs[1] < costs[0] ? 1 - k : k];
+			int[] t = new int[3];
+			boolean ok = true;
+			for (int i = 0; i < 3; i++) {
+				int v = ((mir >> (i << 2) & 1) != 0 ? c[i] - 3 : 3 - c[i]) + c[sh[i] >> 2] - 3;
+				if ((v & 1) != 0) { ok = false; break; }
+				t[sh[i] >> 2] = v >> 1;
+			}
+			if (ok && t[0] >= -n[0] && t[0] <= 3 - n[1]
+				&& t[1] >= -n[2] && t[1] <= 3 - n[3]
+				&& t[2] >= -n[4] && t[2] <= 3 - n[5]) return t;
+		}
+		return new int[] {
+			Math.max(-n[0], Math.min(3 - n[1], e[0] - n[0])),
+			Math.max(-n[2], Math.min(3 - n[3], e[2] - n[2])),
+			Math.max(-n[4], Math.min(3 - n[5], e[4] - n[4]))
+		};
+	}
+
+	/**Rotate this part around the normal axis of a clicked grid face,
+	 * keeping the part inside its own voxel bounds center as closely as possible.
+	 * Bounds, ports and part state all use the same re-orientation and translation.
+	 * @param steps rotation steps (clockwise as seen along the normal)
+	 * @param axis axis of the normal: X, Y or Z */
+	public void rotateInPlace(int steps, Direction axis) {
+		if ((steps & 3) == 0) return;
+		long old = bounds;
+		int[] e = boundsExtents(old);
+		if (e == null) return;
+		int o = rotOrientation(steps, axis);
+		long grid = rotateGrid(old, o);
+		if (grid == 0) return;
+		int[] d = rotateOffset(old, grid, o);
+		bounds = translateBounds(grid, d[0], d[1], d[2]);
+		if (ports.length > 0) {
+			rotate(ports, o);
+			translatePorts(ports, d[0], d[1], d[2]);
+		}
+		onAxisRotate(o, steps, axis, d[0], d[1], d[2]);
+	}
+
+	/**Hook for part-specific state rotation around the grid block center.
+	 * @param dx,dy,dz the subsequent offset applied to bounds and ports */
+	protected void onAxisRotate(int o, int steps, Direction axis, int dx, int dy, int dz) {
+		onAxisRotate(o, steps, axis);
+	}
+
+	protected void onAxisRotate(int o, int steps, Direction axis) {}
+
+	/**Rotate ports and position fields using a re-orientation. */
+	public static void rotate(short[] ports, int o) {
+		int sign = (o & 0x111) * 15;
+		for (int i = 0; i < ports.length; i++) {
+			int p = ports[i];
+			p = (p ^ sign) - (sign & 0x777);
+			ports[i] = (short)(p & 0xf000
+				| (p & 15) << (o << 1 & 12)
+				| (p >> 4 & 15) << (o >> 3 & 12)
+				| (p >> 8 & 15) << (o >> 7 & 12)
+			);
+		}
+	}
+
+	/**Rotate this part around the center of its own bounds instead of the grid block center.
+	 * @param steps rotation steps along north -> east -> south -> west */
+	public void rotateInPlace(int steps) {
+		if ((steps & 3) == 0) return;
+		int x0 = 4, x1 = -1, z0 = 4, z1 = -1;
+		for (int p = 0; p < 64; p++) if ((bounds & 1L << p) != 0) {
+			int x = p & 3, z = p >> 4 & 3;
+			if (x < x0) x0 = x;
+			if (x > x1) x1 = x;
+			if (z < z0) z0 = z;
+			if (z > z1) z1 = z;
+		}
+		if (x1 < 0) return;
+		rotate(steps);
+		int dx, dz;
+		switch(steps & 3) {
+		case 1: dx = x0 + z1 - 3; dz = z0 - x0; break;
+		case 2: dx = x0 + x1 - 3; dz = z0 + z1 - 3; break;
+		default: dx = x0 - z0; dz = z0 + x1 - 3; break;
+		}
+		translate(dx, 0, dz);
+	}
+
+	/**Translate the part within the same grid block (no wrapping).
+	 * @param dx x offset in voxels
+	 * @param dy y offset in voxels
+	 * @param dz z offset in voxels */
+	public void translate(int dx, int dy, int dz) {
+		if ((dx | dy | dz) == 0) return;
+		bounds = translateBounds(bounds, dx, dy, dz);
+		translatePorts(ports, dx, dy, dz);
+	}
+
 	/**@param d direction
 	 * @param n grid steps 1...3
 	 * @return whether this part can be moved */
@@ -251,19 +480,6 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 
 	public static float[] vec(int pos) {
 		return new float[] {pos & 3, pos >> 2 & 3, pos >> 4 & 3};
-	}
-
-	public static void rotate(short[] ports, int steps) {
-		int o = Orient.rot(1, steps), sign = (o & 0x111) * 15;
-		for (int i = 0; i < ports.length; i++) {
-			int p = ports[i];
-			p = (p ^ sign) - (sign & 0x777);
-			ports[i] = (short)(p & 0xf000
-				| (p      & 15) << (o << 1 & 12)
-				| (p >> 4 & 15) << (o >> 3 & 12)
-				| (p >> 8 & 15) << (o >> 7 & 12)
-			);
-		}
 	}
 
 	public static void move(short[] ports, Direction d, int n, boolean newBlock) {

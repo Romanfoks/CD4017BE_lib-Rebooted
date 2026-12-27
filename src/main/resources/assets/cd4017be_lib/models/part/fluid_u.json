@@ -1,4 +1,4 @@
 {
 	"parent": "cd4017be_lib:part/port",
-	"textures": {"particle": "cd4017be_lib:part/fluid_u"}
+	"textures": {"particle": "cd4017be_lib:block/part/fluid_u"}
 }

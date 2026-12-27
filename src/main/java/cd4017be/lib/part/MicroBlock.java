@@ -150,6 +150,12 @@ public class MicroBlock extends GridPart {
 	}
 
 	@Override
+	protected void onAxisRotate(int o, int steps, net.minecraft.core.Direction axis) {
+		if (axis.getAxis() == net.minecraft.core.Direction.Axis.Y)
+			block = block.rotate(net.minecraft.world.level.block.Rotation.values()[steps & 3]);
+	}
+
+	@Override
 	@SuppressWarnings("deprecation")
 	public void rotate(int steps) {
 		block = block.rotate(Rotation.values()[steps]);

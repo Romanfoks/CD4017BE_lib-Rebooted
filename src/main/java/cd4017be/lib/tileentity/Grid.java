@@ -364,6 +364,42 @@ ITEBlockUpdate, ITEPickItem, IGate {
 		return true;
 	}
 
+	/**Rotate a single part in this loaded grid, keeping port connections and
+	 * client state in sync. Used by tools that target one microblock/part.
+	 * @param part part contained in this grid
+	 * @param steps rotation steps north -> east -> south -> west
+	 * @return whether the rotation succeeded */
+	public boolean rotatePart(GridPart part, int steps) {
+		return rotatePart(part, steps, Direction.UP);
+	}
+
+	public boolean rotatePart(GridPart part, int steps, Direction axis) {
+		if (!parts.contains(part) || !part.canRotate() || (steps & 3) == 0) return false;
+		long oldBounds = part.bounds;
+		long b1 = GridPart.rotateBounds(oldBounds, steps, axis);
+		byte l = part.getLayer();
+		long occupied = (l >= 0 ? opaque : 0) | (l <= 0 ? inner : 0);
+		boolean blocked = ((occupied & ~oldBounds) & b1) != 0;
+		if (b1 == 0 || blocked) return false;
+		//disconnect old port connections before changing the part's ports
+		for (int j = 0; j < part.ports.length; j++) {
+			short con = part.ports[j];
+			if (extPorts.remove(con)) continue;
+			if (part.isMaster(j)) part.setHandler(j, null);
+			else {
+				Port port = findPort(part, con);
+				if (port != null) port.setHandler(null);
+			}
+		}
+		part.rotateInPlace(steps, axis);
+		updateBounds();
+		connectPart(part);
+		updateRedstone(part);
+		onPartChange();
+		updateDisplay();
+		return true;
+	}
+
 	public boolean shift(Direction d, int n, Grid other) {
 		if (other == null && (bounds() & GridPart.mask(d.ordinal(), n)) != 0)
 			return false;

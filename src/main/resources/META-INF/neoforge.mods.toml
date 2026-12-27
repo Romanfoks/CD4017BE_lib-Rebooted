@@ -1,14 +1,18 @@
 modLoader="javafml"
-loaderVersion="[1,)"
+loaderVersion="[2,)"
 license="MIT License"
 issueTrackerURL="https://github.com/CD4017BE/CD4017BE_lib/issues"
-
+# A list of mods - how many allowed here is determined by the individual mod loader
 [[mods]]
 modId="cd4017be_lib"
 version="${file.jarVersion}"
 displayName="CD4017BE Lib"
+# A URL to query for updates for this mod. See the JSON update specification <here>
+# updateJSONURL="http://myurl.me/" #optional
+# A URL for the "homepage" for this mod, displayed in the mod UI
+# displayURL="http://example.com/" #optional
 logoFile="cd4017be_lib.png"
-credits=""
+credits="" #optional
 authors="CD4017BE"
 description='''
 The core library mod required for all my other mods. Also includes some basic features:
@@ -18,13 +22,13 @@ The core library mod required for all my other mods. Also includes some basic fe
 
 [[dependencies.cd4017be_lib]]
     modId="neoforge"
-    mandatory=true
+    type="required"
     versionRange="[21.1,)"
     ordering="NONE"
     side="BOTH"
 [[dependencies.cd4017be_lib]]
     modId="minecraft"
-    mandatory=true
+    type="required"
     versionRange="[1.21.1,1.22)"
     ordering="NONE"
     side="BOTH"

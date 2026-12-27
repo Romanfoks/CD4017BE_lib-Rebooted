@@ -97,7 +97,7 @@ public class ScriptModel implements IUnbakedGeometry<ScriptModel> {
 		private ScriptModelBuilder builder = new ScriptModelBuilder();
 
 		@Override
-		public void onResourceManagerReload(ResourceManager resourceManager) {
+		public synchronized void onResourceManagerReload(ResourceManager resourceManager) {
 			manager = resourceManager;
 			scripts.clear();
 		}
@@ -112,7 +112,7 @@ public class ScriptModel implements IUnbakedGeometry<ScriptModel> {
 			return compileModel(r, "code");
 		}
 
-		public ScriptModel compileModel(Reader r, String name) {
+		public synchronized ScriptModel compileModel(Reader r, String name) {
 			try {
 				return new ScriptModel(builder.run(compile(name, r)));
 			} catch(ScriptException | IOException e) {

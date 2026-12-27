@@ -253,8 +253,10 @@ public class ScriptModelBuilder implements IOperand {
 				data[j  ] = floatToRawIntBits(posi.x() + .5F);
 				data[j+1] = floatToRawIntBits(posi.y() + .5F);
 				data[j+2] = floatToRawIntBits(posi.z() + .5F);
-				data[j+4] = floatToRawIntBits(sprite.getU(vert[k++]));
-				data[j+5] = floatToRawIntBits(sprite.getV(vert[k++]));
+				// MC 1.21.1 TextureAtlasSprite.getU/getV expect normalized [0..1] sprite coordinates,
+				// while script model UVs are in [0..16] texel coordinates.
+				data[j+4] = floatToRawIntBits(sprite.getU(vert[k++] / 16F));
+				data[j+5] = floatToRawIntBits(sprite.getV(vert[k++] / 16F));
 				data[j+3] = (int)clamp(vert[k++] * 255D, 0, 255)
 				| (int)clamp(vert[k++] * 255F, 0, 255) << 8
 				| (int)clamp(vert[k++] * 255F, 0, 255) << 16

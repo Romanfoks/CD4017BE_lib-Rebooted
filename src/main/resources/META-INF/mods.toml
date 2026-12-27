@@ -1,5 +1,5 @@
 modLoader="javafml"
-loaderVersion="[37,)"
+loaderVersion="[2,)"
 license="MIT License"
 issueTrackerURL="https://github.com/CD4017BE/CD4017BE_lib/issues"
 # A list of mods - how many allowed here is determined by the individual mod loader
@@ -21,14 +21,14 @@ The core library mod required for all my other mods. Also includes some basic fe
 '''
 
 [[dependencies.cd4017be_lib]]
-    modId="forge"
-    mandatory=true
-    versionRange="[37,)" #mandatory
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1,)"
     ordering="NONE"
     side="BOTH"
 [[dependencies.cd4017be_lib]]
     modId="minecraft"
-    mandatory=true
-    versionRange="[1.17.1]"
+    type="required"
+    versionRange="[1.21.1,1.22)"
     ordering="NONE"
     side="BOTH"

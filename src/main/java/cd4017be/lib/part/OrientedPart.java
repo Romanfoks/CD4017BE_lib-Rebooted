@@ -67,8 +67,8 @@ public abstract class OrientedPart extends GridPart {
 	}
 
 	@OnlyIn(Dist.CLIENT)
-	protected ModelResourceLocation model() {
-		return new ModelResourceLocation(item().builtInRegistryHolder().key().location(), "inventory");
+	protected ResourceLocation model() {
+		return item().builtInRegistryHolder().key().location();
 	}
 
 	@Override
@@ -99,6 +99,45 @@ public abstract class OrientedPart extends GridPart {
 		default: return;
 		}
 		set(pos, o.apply(orient));
+	}
+
+	@Override
+	protected void onAxisRotate(int o, int steps, Direction axis, int dx, int dy, int dz) {
+		orient = orientationOf(o).apply(orient);
+		translatePos(dx, dy, dz);
+	}
+
+	private static Orientation orientationOf(int o) {
+		for (Orientation orient : Orientation.values())
+			if (orient.o == o) return orient;
+		return Orientation.S12;
+	}
+
+	@Override
+	public void translate(int dx, int dy, int dz) {
+		super.translate(dx, dy, dz);
+		translatePos(dx, dy, dz);
+	}
+
+	/**Adjust local origin coordinates for a world-space translation. */
+	private void translatePos(int dx, int dy, int dz) {
+		int x = pos & 3, y = pos >> 2 & 3, z = pos >> 4 & 3;
+		if (dx != 0) {
+			Direction d = orient.inv().apply(dx > 0 ? Direction.EAST : Direction.WEST);
+			int n = Math.abs(dx);
+			x += d.getStepX() * n; y += d.getStepY() * n; z += d.getStepZ() * n;
+		}
+		if (dy != 0) {
+			Direction d = orient.inv().apply(dy > 0 ? Direction.UP : Direction.DOWN);
+			int n = Math.abs(dy);
+			x += d.getStepX() * n; y += d.getStepY() * n; z += d.getStepZ() * n;
+		}
+		if (dz != 0) {
+			Direction d = orient.inv().apply(dz > 0 ? Direction.SOUTH : Direction.NORTH);
+			int n = Math.abs(dz);
+			x += d.getStepX() * n; y += d.getStepY() * n; z += d.getStepZ() * n;
+		}
+		pos = (byte)(x & 3 | (y & 3) << 2 | (z & 3) << 4 | pos & 0xc0);
 	}
 
 	@Override

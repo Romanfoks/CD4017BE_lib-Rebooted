@@ -107,7 +107,8 @@ public class ScriptModelBuilder implements IOperand {
 				  | state.orient >> a << 4 & 0xf00;
 				o |= a << ((i+2) % 3 << 3);
 			}
-			state.matrix.mul(new Matrix4f().set(mat));
+			// 'mat' is row-major (Mojang Matrix4f layout); JOML expects column-major.
+			state.matrix.mul(new Matrix4f().set(mat).transpose());
 			state.orient = o;
 		}, (s, b, t) -> { //pop
 			IOperand.check(t-b, 0, 0);
@@ -258,8 +259,10 @@ public class ScriptModelBuilder implements IOperand {
 				data[j  ] = floatToRawIntBits(posi.x() + .5F);
 				data[j+1] = floatToRawIntBits(posi.y() + .5F);
 				data[j+2] = floatToRawIntBits(posi.z() + .5F);
-				data[j+4] = floatToRawIntBits(sprite.getU(vert[k++]));
-				data[j+5] = floatToRawIntBits(sprite.getV(vert[k++]));
+				// MC 1.21.1 TextureAtlasSprite.getU/getV expect normalized [0..1] sprite coordinates,
+				// while script model UVs are in [0..16] texel coordinates.
+				data[j+4] = floatToRawIntBits(sprite.getU(vert[k++] / 16F));
+				data[j+5] = floatToRawIntBits(sprite.getV(vert[k++] / 16F));
 				data[j+3] = (int)clamp(vert[k++] * 255D, 0, 255)
 				| (int)clamp(vert[k++] * 255F, 0, 255) << 8
 				| (int)clamp(vert[k++] * 255F, 0, 255) << 16
@@ -277,7 +280,12 @@ public class ScriptModelBuilder implements IOperand {
 			Direction d = Direction.getNearest(v.x(), v.y(), v.z());
 			BakedQuad bq = new BakedQuad(data, -1, d, sprite, shade);
 			if (cullFace == 0) b.addUnculledFace(bq);
-			else b.addCulledFace(transf.rotateTransform(Direction.from3DDataValue(cullFace - 1)), bq);
+			else {
+				b.addCulledFace(transf.rotateTransform(Direction.from3DDataValue(cullFace - 1)), bq);
+				// NeoForge 1.21.1 no longer adds culled quads to the unculled list, but
+				// getQuads(null, null) (used by GridModels / item rendering) expects all quads.
+				b.addUnculledFace(bq);
+			}
 		}
 	}
 

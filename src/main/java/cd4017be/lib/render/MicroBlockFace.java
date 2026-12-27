@@ -21,6 +21,7 @@ import net.minecraft.client.renderer.block.model.BakedQuad;
 import net.minecraft.client.resources.model.BakedModel;
 import net.minecraft.core.Direction;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.client.resources.model.ModelResourceLocation;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.api.distmarker.OnlyIn;
 import net.neoforged.neoforge.client.model.data.ModelData;
@@ -130,8 +131,7 @@ public class MicroBlockFace {
 		RandomSource rand = RandomSource.create();
 		BlockState block = key instanceof BlockState ? (BlockState)key : null;
 		BakedModel model = block != null ? MODELS.getBlockModel(block)
-			: MODELS.getModelManager().getModel(new net.minecraft.client.resources.model.ModelResourceLocation(
-				(ResourceLocation)key, "inventory"));
+			: MODELS.getModelManager().getModel(ModelResourceLocation.standalone((ResourceLocation)key));
 		MicroBlockFace[] faces = new MicroBlockFace[6];
 		for (Direction d : Direction.values()) {
 			rand.setSeed(42L);

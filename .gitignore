@@ -1,25 +1,8 @@
-# eclipse
-/bin/
-.project
-.settings
-.metadata
-.project
-
-# idea
-out
-*.ipr
-*.iws
+.gradle/
+build/
+run/
+.idea/
 *.iml
-.idea
-
-# gradle
-/build/
-/.gradle/
-/run/
-
-# other
-eclipse
-run
-
-# Files from Forge MDK
-forge*changelog.txt
+*.log
+build_log.txt
+compile.log
