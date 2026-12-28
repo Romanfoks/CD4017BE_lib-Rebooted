@@ -51,7 +51,8 @@ repositories {
 }
 
 dependencies {
-    compileOnly "dev.ryanhcode.sable-companion:sable-companion-common-1.21.1:${sable_companion_version}"
+    // Sable Companion is only needed at runtime by RC2 (ModList.isLoaded("sable") guard),
+    // not for lib compilation — kept out of lib build to avoid pulling it into lib jar.
 }
 
 jar {
