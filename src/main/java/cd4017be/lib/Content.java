@@ -59,10 +59,6 @@ public class Content {
 	/** alternate BlockEntityType for Grid to enable dynamic rendering */
 	public static BlockEntityType<Grid> GRID_TER;
 
-	static {
-		cd4017be.lib.network.BendKeyHandler.register();
-	}
-
 	public static MenuType<ContainerEnergySupply> eNERGY_SUPP;
 	public static MenuType<ContainerItemSupply> iTEM_SUPP;
 	public static MenuType<ContainerFluidSupply> fLUID_SUPP;
