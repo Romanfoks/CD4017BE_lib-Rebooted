@@ -8,13 +8,14 @@ import net.minecraft.client.Minecraft;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
+import net.neoforged.fml.common.EventBusSubscriber.Bus;
 import net.neoforged.neoforge.client.event.ClientTickEvent;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.settings.KeyConflictContext;
 import net.neoforged.neoforge.client.settings.KeyModifier;
 
 /**Client-side key binding for the wire bend mode. Sent to the server on state change. */
-@EventBusSubscriber(modid = Lib.ID, value = Dist.CLIENT)
+@EventBusSubscriber(modid = Lib.ID, bus = Bus.GAME, value = Dist.CLIENT)
 public class ClientKeyBinds {
 
 	public static KeyMapping bendKey;
