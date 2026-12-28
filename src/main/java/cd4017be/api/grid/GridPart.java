@@ -257,68 +257,101 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 	 * @param axis the clicked face normal
 	 * @return bounds rotated around their own center, kept inside the 4x4x4 grid */
 	public static long rotateBounds(long b, int steps, Direction axis) {
-		if ((steps & 3) == 0) return b;
-		int[] e = boundsExtents(b);
-		if (e == null) return b;
+		if ((steps & 3) == 0 || b == 0) return b;
 		int o = rotOrientation(steps, axis);
-		long grid = rotateGrid(b, o);
-		int[] d = rotateOffset(b, grid, o);
-		return translateBounds(grid, d[0], d[1], d[2]);
+		int[] d = chooseRotationOffset(b, o, null);
+		return translateBounds(rotateGrid(b, o), d[0], d[1], d[2]);
 	}
 
-	/**@return the offset restoring the rotated grid around the part's own center.
-	 * Rotation is performed in doubled voxel coordinates around a uniform-parity
-	 * center closest to the bounding box center, which makes consecutive 90°
-	 * rotations exact and reversible. */
-	private static int[] rotateOffset(long old, long grid, int o) {
-		int[] e = boundsExtents(old), n = boundsExtents(grid);
-		int[] raw = {e[0] + e[1], e[2] + e[3], e[4] + e[5]};
-		int[][] centers = new int[2][3];
-		int[] costs = new int[2];
-		for (int parity = 0; parity <= 1; parity++) {
-			for (int i = 0; i < 3; i++) {
-				int v = parity + 2 * Math.round((raw[i] - parity) / 2F);
-				v = Math.max(parity, Math.min(parity + 6, v));
-				centers[parity][i] = v;
-				costs[parity] += Math.abs(v - raw[i]);
-			}
+	/**@return sum of doubled voxel center coordinates (2x+1, 2y+1, 2z+1) */
+	private static int[] boundsSum(long b) {
+		int[] s = new int[3];
+		for (int p = 0; p < 64; p++) if ((b & 1L << p) != 0) {
+			s[0] += (p & 3) * 2 + 1;
+			s[1] += (p >> 2 & 3) * 2 + 1;
+			s[2] += (p >> 4 & 3) * 2 + 1;
 		}
-		int[] sh = {o << 1 & 12, o >> 3 & 12, o >> 7 & 12};
-		int mir = o & 0x111;
-		for (int k = 0; k < 2; k++) {
-			int[] c = centers[costs[1] < costs[0] ? 1 - k : k];
+		return s;
+	}
+
+	/**@return whether repeatedly applying the same rotation and offset forms an
+	 * exact 4-step cycle with every intermediate shape inside the 4x4x4 grid */
+	private static boolean validOrbit(long old, int o, int[] t) {
+		long b = old;
+		for (int k = 0; k < 4; k++) {
+			b = translateBounds(rotateGrid(b, o), t[0], t[1], t[2]);
+			if (b == 0) return false;
+		}
+		return b == old;
+	}
+
+	/**Chosen rotation offset for consecutive 90° steps around the same face normal.
+	 * Cached on the part so four clicks form a closed cycle around one fixed pivot
+	 * near the part's own center instead of drifting on each click. */
+	private transient int cachedRotO = -1;
+	private transient int[] cachedRotT;
+
+	private int[] rotationOffset(long old, int o) {
+		int[] t = cachedRotO == o && cachedRotT != null && validOrbit(old, o, cachedRotT)
+			? cachedRotT : chooseRotationOffset(old, o, null);
+		cachedRotO = o;
+		cachedRotT = t;
+		return t;
+	}
+
+	/**@param cached offset to reuse when it still forms an exact closed orbit */
+	private static int[] chooseRotationOffset(long old, int o, int[] cached) {
+		if (cached != null && validOrbit(old, o, cached)) return cached;
+		int sh0 = o << 1 & 12, sh1 = o >> 3 & 12;
+		int axis = sh0 >> 2 == 0 ? 0 : (sh1 >> 2 == 1 ? 1 : 2);
+		int a1 = (axis + 1) % 3, a2 = (axis + 2) % 3;
+		int[] s0 = boundsSum(old);
+		int[] best = null;
+		long bestSwing = Long.MAX_VALUE;
+		int bestL1 = 99;
+		for (int u = -4; u <= 4; u++) for (int v = -4; v <= 4; v++) {
+			int l1 = Math.abs(u) + Math.abs(v);
+			if (l1 > 4) continue;
 			int[] t = new int[3];
-			boolean ok = true;
-			for (int i = 0; i < 3; i++) {
-				int v = ((mir >> (i << 2) & 1) != 0 ? c[i] - 3 : 3 - c[i]) + c[sh[i] >> 2] - 3;
-				if ((v & 1) != 0) { ok = false; break; }
-				t[sh[i] >> 2] = v >> 1;
+			t[a1] = u; t[a2] = v;
+			if (!validOrbit(old, o, t)) continue;
+			int[] s1 = boundsSum(translateBounds(rotateGrid(old, o), t[0], t[1], t[2]));
+			long swing = (long)(s1[0] - s0[0]) * (s1[0] - s0[0])
+				+ (long)(s1[1] - s0[1]) * (s1[1] - s0[1])
+				+ (long)(s1[2] - s0[2]) * (s1[2] - s0[2]);
+			if (best == null || swing < bestSwing || (swing == bestSwing && l1 < bestL1)) {
+				bestSwing = swing; bestL1 = l1; best = t;
 			}
-			if (ok && t[0] >= -n[0] && t[0] <= 3 - n[1]
-				&& t[1] >= -n[2] && t[1] <= 3 - n[3]
-				&& t[2] >= -n[4] && t[2] <= 3 - n[5]) return t;
 		}
-		return new int[] {
-			Math.max(-n[0], Math.min(3 - n[1], e[0] - n[0])),
-			Math.max(-n[2], Math.min(3 - n[3], e[2] - n[2])),
-			Math.max(-n[4], Math.min(3 - n[5], e[4] - n[4]))
-		};
+		if (best == null) {
+			int[] n = boundsExtents(rotateGrid(old, o));
+			best = new int[] {
+				Math.max(-n[0], Math.min(3 - n[1], 0)),
+				Math.max(-n[2], Math.min(3 - n[3], 0)),
+				Math.max(-n[4], Math.min(3 - n[5], 0))
+			};
+		}
+		return best;
+	}
+
+	/**@return the bounds this part would occupy after rotating around a clicked face normal */
+	public long rotateBounds(int steps, Direction axis) {
+		if ((steps & 3) == 0 || bounds == 0) return bounds;
+		int o = rotOrientation(steps, axis);
+		int[] t = rotationOffset(bounds, o);
+		return translateBounds(rotateGrid(bounds, o), t[0], t[1], t[2]);
 	}
 
 	/**Rotate this part around the normal axis of a clicked grid face,
-	 * keeping the part inside its own voxel bounds center as closely as possible.
+	 * keeping the part near its own center and inside the 4x4x4 grid.
 	 * Bounds, ports and part state all use the same re-orientation and translation.
 	 * @param steps rotation steps (clockwise as seen along the normal)
 	 * @param axis axis of the normal: X, Y or Z */
 	public void rotateInPlace(int steps, Direction axis) {
-		if ((steps & 3) == 0) return;
-		long old = bounds;
-		int[] e = boundsExtents(old);
-		if (e == null) return;
+		if ((steps & 3) == 0 || bounds == 0) return;
 		int o = rotOrientation(steps, axis);
-		long grid = rotateGrid(old, o);
-		if (grid == 0) return;
-		int[] d = rotateOffset(old, grid, o);
+		int[] d = rotationOffset(bounds, o);
+		long grid = rotateGrid(bounds, o);
 		bounds = translateBounds(grid, d[0], d[1], d[2]);
 		if (ports.length > 0) {
 			rotate(ports, o);

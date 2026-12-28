@@ -376,7 +376,7 @@ ITEBlockUpdate, ITEPickItem, IGate {
 	public boolean rotatePart(GridPart part, int steps, Direction axis) {
 		if (!parts.contains(part) || !part.canRotate() || (steps & 3) == 0) return false;
 		long oldBounds = part.bounds;
-		long b1 = GridPart.rotateBounds(oldBounds, steps, axis);
+		long b1 = part.rotateBounds(steps, axis);
 		byte l = part.getLayer();
 		long occupied = (l >= 0 ? opaque : 0) | (l <= 0 ? inner : 0);
 		boolean blocked = ((occupied & ~oldBounds) & b1) != 0;

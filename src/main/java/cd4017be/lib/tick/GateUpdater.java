@@ -36,7 +36,7 @@ public final class GateUpdater implements Consumer<ServerTickEvent.Post> {
 	private IGate[] updateQueue;
 	private ISlowTickable[] slowTicks;
 	private int start, end, mask, slowCount;
-	private boolean evaluating;
+	private boolean evaluating, active = true;
 
 	public GateUpdater(MinecraftServer server) {
 		this.server = server;
@@ -48,6 +48,7 @@ public final class GateUpdater implements Consumer<ServerTickEvent.Post> {
 
 	/**@param update to run in two stages during the next end of a server tick */
 	public void add(IGate update) {
+		if (!active) return;
 		if (evaluating) throw new IllegalStateException(
 			"Scheduling gate updates is not allowed during evaluation!");
 		updateQueue[end] = update;
@@ -56,6 +57,7 @@ public final class GateUpdater implements Consumer<ServerTickEvent.Post> {
 
 	/**@param update to run continuously every 8 ticks at the end of a server tick */
 	public void add(ISlowTickable update) {
+		if (!active) return;
 		if (slowCount >= slowTicks.length)
 			slowTicks = Arrays.copyOf(slowTicks, slowCount << 1);
 		slowTicks[slowCount++] = update;
@@ -124,7 +126,7 @@ public final class GateUpdater implements Consumer<ServerTickEvent.Post> {
 
 	@SubscribeEvent
 	public static void onServerStart(ServerAboutToStartEvent event) {
-		if (GATE_UPDATER != null) return;
+		if (GATE_UPDATER != null && GATE_UPDATER.active) return;
 		EVENT_BUS.addListener(GATE_UPDATER = new GateUpdater(event.getServer()));
 		TICK = 0;
 		LOG.info("GATE_UPDATER started");
@@ -138,13 +140,13 @@ public final class GateUpdater implements Consumer<ServerTickEvent.Post> {
 
 	@SubscribeEvent
 	public static void onServerStop(ServerStoppingEvent event) {
-		if (GATE_UPDATER != null) {
+		if (GATE_UPDATER != null && GATE_UPDATER.active) {
 			ServerLevel level = GATE_UPDATER.server.getLevel(net.minecraft.world.level.Level.OVERWORLD);
 			if (level != null) Link.saveTo(level);
 			EVENT_BUS.unregister(GATE_UPDATER);
 			LOG.info("GATE_UPDATER shut down: had {} active gate updates and {} slow ticks",
 				GATE_UPDATER.count(), GATE_UPDATER.slowCount);
-			GATE_UPDATER = null;
+			GATE_UPDATER.active = false;
 		}
 	}
 
