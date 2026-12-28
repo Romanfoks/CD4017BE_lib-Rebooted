@@ -400,6 +400,30 @@ ITEBlockUpdate, ITEPickItem, IGate {
 		return true;
 	}
 
+	/**Rotate a single part in place around its own center (horizontal only),
+	 * without moving its voxels. Only port directions change, so connected
+	 * neighbours are not affected. Used for the "bend" mode (sprinting). */
+	public boolean rotatePartInPlace(GridPart part, int steps) {
+		if (!parts.contains(part) || !part.canRotate() || (steps & 3) == 0) return false;
+		//disconnect old port connections before changing the part's ports
+		for (int j = 0; j < part.ports.length; j++) {
+			short con = part.ports[j];
+			if (extPorts.remove(con)) continue;
+			if (part.isMaster(j)) part.setHandler(j, null);
+			else {
+				Port port = findPort(part, con);
+				if (port != null) port.setHandler(null);
+			}
+		}
+		part.rotateInPlace(steps);
+		updateBounds();
+		connectPart(part);
+		updateRedstone(part);
+		onPartChange();
+		updateDisplay();
+		return true;
+	}
+
 	public boolean shift(Direction d, int n, Grid other) {
 		if (other == null && (bounds() & GridPart.mask(d.ordinal(), n)) != 0)
 			return false;
