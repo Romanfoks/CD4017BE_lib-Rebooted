@@ -251,7 +251,7 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 	}
 
 	/**@return the re-orientation matching a rotation around the given face normal */
-	private static int rotOrientation(int steps, Direction axis) {
+	protected static int rotOrientation(int steps, Direction axis) {
 		int st = steps & 3, aid = axis.getAxis().ordinal();
 		if (axis.getAxisDirection() == Direction.AxisDirection.NEGATIVE) st = 4 - st;
 		return Orient.rot(aid, st);
@@ -397,6 +397,14 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 		default: dx = x0 - z0; dz = z0 + x1 - 3; break;
 		}
 		translate(dx, 0, dz);
+	}
+
+	/**Rotate only port directions, keeping voxel positions unchanged.
+	 * Used for the "bend" mode: the part stays where it is, only its
+	 * connection directions change. Default implementation rotates in place;
+	 * parts like Cable override this to move only ports. */
+	public void bend(int steps) {
+		rotateInPlace(steps);
 	}
 
 	/**Translate the part within the same grid block (no wrapping).

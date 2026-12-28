@@ -415,7 +415,7 @@ ITEBlockUpdate, ITEPickItem, IGate {
 				if (port != null) port.setHandler(null);
 			}
 		}
-		part.rotateInPlace(steps);
+		part.bend(steps);
 		updateBounds();
 		connectPart(part);
 		updateRedstone(part);
