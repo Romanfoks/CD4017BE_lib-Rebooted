@@ -33,7 +33,7 @@ public class ClientKeyBinds {
 	}
 
 	@SubscribeEvent
-	public static void onClientTick(ClientTickEvent event) {
+	public static void onClientTick(ClientTickEvent.Post event) {
 		if (bendKey == null) return;
 		Minecraft mc = Minecraft.getInstance();
 		if (mc.player == null) return;
