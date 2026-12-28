@@ -208,12 +208,17 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 		return x1 < 0 ? null : new int[] {x0, x1, y0, y1, z0, z1};
 	}
 
-	/**Shift a voxel mask by an integer offset inside the same grid block (no wrapping). */
+	/**Shift a voxel mask by an integer offset inside the same grid block (no wrapping).
+	 * @return shifted mask, or 0 if any voxel would leave the 4x4x4 grid */
 	private static long translateBounds(long b, int dx, int dy, int dz) {
-		if (dx > 0) b <<= dx; else b >>>= -dx;
-		if (dy > 0) b <<= dy << 2; else b >>>= -dy << 2;
-		if (dz > 0) b <<= dz << 4; else b >>>= -dz << 4;
-		return b;
+		if ((dx | dy | dz) == 0) return b;
+		long out = 0;
+		for (int p = 0; p < 64; p++) if ((b & 1L << p) != 0) {
+			int x = (p & 3) + dx, y = (p >> 2 & 3) + dy, z = (p >> 4 & 3) + dz;
+			if (x < 0 || y < 0 || z < 0 || x > 3 || y > 3 || z > 3) return 0;
+			out |= 1L << (x | y << 2 | z << 4);
+		}
+		return out;
 	}
 
 	/**Shift port coordinates by an integer offset inside the same grid block (no wrapping). */
@@ -259,7 +264,7 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 	public static long rotateBounds(long b, int steps, Direction axis) {
 		if ((steps & 3) == 0 || b == 0) return b;
 		int o = rotOrientation(steps, axis);
-		int[] d = chooseRotationOffset(b, o, null);
+		int[] d = chooseRotationOffset(b, o, axis.getAxis().ordinal());
 		return translateBounds(rotateGrid(b, o), d[0], d[1], d[2]);
 	}
 
@@ -291,20 +296,17 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 	private transient int cachedRotO = -1;
 	private transient int[] cachedRotT;
 
-	private int[] rotationOffset(long old, int o) {
+	private int[] rotationOffset(long old, int o, int aid) {
 		int[] t = cachedRotO == o && cachedRotT != null && validOrbit(old, o, cachedRotT)
-			? cachedRotT : chooseRotationOffset(old, o, null);
+			? cachedRotT : chooseRotationOffset(old, o, aid);
 		cachedRotO = o;
 		cachedRotT = t;
 		return t;
 	}
 
-	/**@param cached offset to reuse when it still forms an exact closed orbit */
-	private static int[] chooseRotationOffset(long old, int o, int[] cached) {
-		if (cached != null && validOrbit(old, o, cached)) return cached;
-		int sh0 = o << 1 & 12, sh1 = o >> 3 & 12;
-		int axis = sh0 >> 2 == 0 ? 0 : (sh1 >> 2 == 1 ? 1 : 2);
-		int a1 = (axis + 1) % 3, a2 = (axis + 2) % 3;
+	/**@param aid rotation axis index: X = 0, Y = 1, Z = 2 */
+	private static int[] chooseRotationOffset(long old, int o, int aid) {
+		int a1 = (aid + 1) % 3, a2 = (aid + 2) % 3;
 		int[] s0 = boundsSum(old);
 		int[] best = null;
 		long bestSwing = Long.MAX_VALUE;
@@ -323,22 +325,14 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 				bestSwing = swing; bestL1 = l1; best = t;
 			}
 		}
-		if (best == null) {
-			int[] n = boundsExtents(rotateGrid(old, o));
-			best = new int[] {
-				Math.max(-n[0], Math.min(3 - n[1], 0)),
-				Math.max(-n[2], Math.min(3 - n[3], 0)),
-				Math.max(-n[4], Math.min(3 - n[5], 0))
-			};
-		}
-		return best;
+		return best == null ? new int[] {0, 0, 0} : best;
 	}
 
 	/**@return the bounds this part would occupy after rotating around a clicked face normal */
 	public long rotateBounds(int steps, Direction axis) {
 		if ((steps & 3) == 0 || bounds == 0) return bounds;
 		int o = rotOrientation(steps, axis);
-		int[] t = rotationOffset(bounds, o);
+		int[] t = rotationOffset(bounds, o, axis.getAxis().ordinal());
 		return translateBounds(rotateGrid(bounds, o), t[0], t[1], t[2]);
 	}
 
@@ -350,7 +344,7 @@ public abstract class GridPart implements IPortHolder, INBTSynchronized {
 	public void rotateInPlace(int steps, Direction axis) {
 		if ((steps & 3) == 0 || bounds == 0) return;
 		int o = rotOrientation(steps, axis);
-		int[] d = rotationOffset(bounds, o);
+		int[] d = rotationOffset(bounds, o, axis.getAxis().ordinal());
 		long grid = rotateGrid(bounds, o);
 		bounds = translateBounds(grid, d[0], d[1], d[2]);
 		if (ports.length > 0) {
