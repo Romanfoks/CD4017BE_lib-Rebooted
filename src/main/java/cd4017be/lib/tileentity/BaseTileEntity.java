@@ -108,7 +108,7 @@ public class BaseTileEntity extends BlockEntity implements INBTSynchronized {
 	 * {@link #requestModelDataUpdate()} alone only updates the cache; without a
 	 * section redraw the new quads stay invisible until the chunk is rebuilt. */
 	@OnlyIn(Dist.CLIENT)
-	protected void refreshRender() {
+	public void refreshRender() {
 		if (!(level instanceof ClientLevel clientLevel)) return;
 		requestModelDataUpdate();
 		// The block state does not change when microblocks are added, so

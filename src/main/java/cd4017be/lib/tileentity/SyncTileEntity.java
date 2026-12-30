@@ -27,7 +27,8 @@ implements IServerPacketReceiver, IPlayerPacketReceiver {
 
 	private final ArrayList<ServerPlayer> watching = new ArrayList<>();
 	protected boolean update;
-
+	private int syncCounter = 0;
+	
 	public SyncTileEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
 		super(type, pos, state);
 	}
@@ -52,9 +53,7 @@ implements IServerPacketReceiver, IPlayerPacketReceiver {
 		if (!update) {
 			@SuppressWarnings("resource")
 			Player player = Minecraft.getInstance().player;
-			if (net.minecraft.world.phys.Vec3.atLowerCornerOf(worldPosition).distanceToSqr(
-				player.getX(), player.getY(), player.getZ()
-			) < CLIENT_RANGE) {
+			if (worldPosition.distSqr(player.blockPosition()) < CLIENT_RANGE) {
 				update = true;
 				SyncNetworkHandler.instance.sendToServer(
 					SyncNetworkHandler.preparePacket(this)
@@ -88,18 +87,18 @@ implements IServerPacketReceiver, IPlayerPacketReceiver {
 
 	private boolean sendSync() {
 		update = false;
+		// Periodic full sync every 20 ticks (1 second) to ensure clients stay in sync
+		boolean fullSync = (++syncCounter % 20) == 0;
 		for (int i = watching.size() - 1; i >= 0; i--) {
 			ServerPlayer player = watching.get(i);
-			if (player.isAlive() && net.minecraft.world.phys.Vec3.atLowerCornerOf(worldPosition).distanceToSqr(
-				player.getX(), player.getY(), player.getZ()
-			) < SERVER_RANGE) continue;
+			if (player.isAlive() && worldPosition.distSqr(player.blockPosition()) < SERVER_RANGE) continue;
 			watching.remove(i);
 			FriendlyByteBuf pkt = SyncNetworkHandler.preparePacket(this);
 			pkt.writeByte(0);
 			SyncNetworkHandler.instance.sendToPlayer(pkt, player);
 		}
 		if (!watching.isEmpty())
-			SyncNetworkHandler.instance.sendToPlayers(makeSyncPacket(false), watching);
+			SyncNetworkHandler.instance.sendToPlayers(makeSyncPacket(fullSync), watching);
 		return false;
 	}
 

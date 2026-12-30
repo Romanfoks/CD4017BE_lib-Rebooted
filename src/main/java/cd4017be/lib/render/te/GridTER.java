@@ -20,9 +20,9 @@ public class GridTER implements BlockEntityRenderer<Grid> {
 	public void render(
 		Grid te, float t, PoseStack ms, MultiBufferSource rtb, int light, int overlay
 	) {
+		te.onVisible();
 		IDynamicPart[] parts = te.dynamicParts;
 		if (parts == null) return;
-		te.onVisible();
 		long o = te.opaque;
 		for (IDynamicPart part : parts) part.render(ms, rtb, light, overlay, light, o);
 	}

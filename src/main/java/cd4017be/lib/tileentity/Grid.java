@@ -213,16 +213,17 @@ ITEBlockUpdate, ITEPickItem, IGate {
 			if (!unloaded) onLoad();
 			else tLoad = TICK;
 		}
-		if ((mode & CLIENT) != 0)
-			updateTerParts();
-		else if (mod && (mode & SYNC) != 0)
-			updateTerParts();
+		// Always set host for parts on both sides so client parts can access host.pos() etc.
+		parts.replaceAll(part -> part.setHost(this));
+		// always index dynamic parts so GridTER.render() can call onVisible() and keep clients in sync
+		updateTerParts();
 	}
 
 	@Override
 	public void onLoad() {
+		// set host for parts on both sides so client parts can access host.pos() etc.
+		parts.replaceAll(part -> part.setHost(this));
 		if (!level.isClientSide) {
-			parts.replaceAll(part -> part.setHost(this));
 			parts.forEach(this::connectPart);
 			extPorts.onLoad();
 			clientDirty(true);
