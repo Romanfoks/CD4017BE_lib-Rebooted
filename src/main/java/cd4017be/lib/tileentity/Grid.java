@@ -224,6 +224,9 @@ ITEBlockUpdate, ITEPickItem, IGate {
 			parts.forEach(this::connectPart);
 			extPorts.onLoad();
 			clientDirty(true);
+		} else {
+			// on client, parts are loaded from chunk NBT; index dynamic parts for sync reads
+			updateTerParts();
 		}
 		super.onLoad();
 		refreshRender();
@@ -471,6 +474,7 @@ ITEBlockUpdate, ITEPickItem, IGate {
 
 	@Override
 	protected void readSync(FriendlyByteBuf pkt, byte n) {
+		if (dynamicParts == null) updateTerParts();
 		if (dynamicParts != null && dynamicParts.length == n)
 			for (IDynamicPart m : dynamicParts)
 				m.readSync(pkt);
