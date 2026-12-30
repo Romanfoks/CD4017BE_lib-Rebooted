@@ -27,7 +27,6 @@ implements IServerPacketReceiver, IPlayerPacketReceiver {
 
 	private final ArrayList<ServerPlayer> watching = new ArrayList<>();
 	protected boolean update;
-	private int syncCounter = 0;
 	
 	public SyncTileEntity(BlockEntityType<?> type, BlockPos pos, BlockState state) {
 		super(type, pos, state);
@@ -53,12 +52,9 @@ implements IServerPacketReceiver, IPlayerPacketReceiver {
 		if (!update) {
 			@SuppressWarnings("resource")
 			Player player = Minecraft.getInstance().player;
-			if (worldPosition.distSqr(player.blockPosition()) < CLIENT_RANGE) {
-				update = true;
-				SyncNetworkHandler.instance.sendToServer(
-					SyncNetworkHandler.preparePacket(this)
-				);
-			}
+			SyncNetworkHandler.instance.sendToServer(
+				SyncNetworkHandler.preparePacket(this)
+			);
 		}
 	}
 
@@ -87,8 +83,6 @@ implements IServerPacketReceiver, IPlayerPacketReceiver {
 
 	private boolean sendSync() {
 		update = false;
-		// Periodic full sync every 20 ticks (1 second) to ensure clients stay in sync
-		boolean fullSync = (++syncCounter % 20) == 0;
 		for (int i = watching.size() - 1; i >= 0; i--) {
 			ServerPlayer player = watching.get(i);
 			if (player.isAlive() && worldPosition.distSqr(player.blockPosition()) < SERVER_RANGE) continue;
@@ -98,7 +92,7 @@ implements IServerPacketReceiver, IPlayerPacketReceiver {
 			SyncNetworkHandler.instance.sendToPlayer(pkt, player);
 		}
 		if (!watching.isEmpty())
-			SyncNetworkHandler.instance.sendToPlayers(makeSyncPacket(fullSync), watching);
+			SyncNetworkHandler.instance.sendToPlayers(makeSyncPacket(false), watching);
 		return false;
 	}
 
