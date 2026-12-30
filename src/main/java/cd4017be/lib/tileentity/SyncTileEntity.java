@@ -76,9 +76,6 @@ implements IServerPacketReceiver, IPlayerPacketReceiver {
 		byte n = pkt.readByte();
 		if (n == 0) update = false;
 		else {
-			// Packet arrives on the network thread; apply state and re-render on the main thread
-			// so the chunk section is marked dirty and dynamic parts (buttons, lamps…) re-render
-			// immediately instead of only on the next chunk update.
 			final SyncTileEntity te = this;
 			final byte nn = n;
 			final FriendlyByteBuf pp = pkt;

@@ -213,7 +213,9 @@ ITEBlockUpdate, ITEPickItem, IGate {
 			if (!unloaded) onLoad();
 			else tLoad = TICK;
 		}
-		if (mod && (mode & (SYNC|CLIENT)) != 0)
+		if ((mode & CLIENT) != 0)
+			updateTerParts();
+		else if (mod && (mode & SYNC) != 0)
 			updateTerParts();
 	}
 
@@ -478,6 +480,9 @@ ITEBlockUpdate, ITEPickItem, IGate {
 		if (dynamicParts != null && dynamicParts.length == n)
 			for (IDynamicPart m : dynamicParts)
 				m.readSync(pkt);
+		else if (dynamicParts != null)
+			for (int i = 0; i < Math.min(dynamicParts.length, n); i++)
+				dynamicParts[i].readSync(pkt);
 	}
 
 	@Override
