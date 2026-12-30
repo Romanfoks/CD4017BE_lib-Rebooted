@@ -75,7 +75,10 @@ implements IServerPacketReceiver, IPlayerPacketReceiver {
 	public void handleServerPacket(FriendlyByteBuf pkt) throws Exception {
 		byte n = pkt.readByte();
 		if (n == 0) update = false;
-		else readSync(pkt, n);
+		else {
+			readSync(pkt, n);
+			refreshRender();
+		}
 	}
 
 	private boolean sendSync() {
