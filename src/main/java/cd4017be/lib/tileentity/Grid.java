@@ -41,6 +41,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.VoxelShape;
+import net.minecraft.world.phys.shapes.Shapes;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.level.Level;
 import net.neoforged.api.distmarker.Dist;
@@ -68,6 +69,7 @@ ITEBlockUpdate, ITEPickItem, IGate {
 
 	@Override
 	public VoxelShape getShape(CollisionContext context) {
+		if (level == null || worldPosition == null) return Shapes.empty();
 		return new VoxelShape4x4x4(bounds()).shape();
 	}
 
@@ -80,6 +82,7 @@ ITEBlockUpdate, ITEPickItem, IGate {
 
 	@Override
 	public void onClicked(Player player) {
+		if (level == null || worldPosition == null) return;
 		Vec3 from = player.getEyePosition(0);
 		Vec3 to = from.add(player.getViewVector(0).scale(5));
 		BlockHitResult hit = getShape(null).clip(from, to, worldPosition);
@@ -315,6 +318,7 @@ ITEBlockUpdate, ITEPickItem, IGate {
 
 	@Override
 	public void onNeighborBlockChange(BlockPos from, Block block, boolean moving) {
+		if (level == null || worldPosition == null) return;
 		Direction dir = Utils.getSide(from, worldPosition);
 		if (dir == null) return;
 		long b = GridPart.FACES[dir.ordinal()];
@@ -326,6 +330,7 @@ ITEBlockUpdate, ITEPickItem, IGate {
 	@Override
 	public void updateNeighbor(Direction d) {
 		if (unloaded || TICK == tLoad) return;
+		if (level == null || worldPosition == null) return;
 		BlockPos pos1 = worldPosition.relative(d);
 		getBlockState(pos1, true).handleNeighborChanged(
 			level, pos1, getBlockState().getBlock(), worldPosition, false
