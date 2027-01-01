@@ -21,8 +21,11 @@ public class BlockGrid extends BlockTE<Grid> {
 	public VoxelShape getOcclusionShape(BlockState state, BlockGetter world, BlockPos pos) {
 		if (state.canOcclude()) return Shapes.block();
 		BlockEntity te = world.getBlockEntity(pos);
-		if (te instanceof Grid)
-			return new VoxelShape4x4x4(((Grid)te).opaque).shape();
+		if (te instanceof Grid) {
+			Grid grid = (Grid)te;
+			if (grid.opaque != 0)
+				return new VoxelShape4x4x4(grid.opaque).shape();
+		}
 		return Shapes.empty();
 	}
 

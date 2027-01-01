@@ -257,6 +257,10 @@ ITEBlockUpdate, ITEPickItem, IGate {
 
 	@Override
 	public void onLoad() {
+		if (level == null || worldPosition == null) {
+			LOG.warn("[Grid] onLoad: level or worldPosition is null, skipping");
+			return;
+		}
 		long start = System.nanoTime();
 		LOG.info("[Grid:{}] onLoad START side={} parts={}", this.getBlockPos(), level.isClientSide ? "client" : "server", parts.size());
 		// set host for parts on both sides so client parts can access host.pos() etc.
@@ -278,6 +282,7 @@ ITEBlockUpdate, ITEPickItem, IGate {
 	@Override
 	protected void onUnload() {
 		super.onUnload();
+		if (level == null || worldPosition == null) return;
 		if (level.isClientSide) return;
 		for (GridPart part : parts) part.setHost(null);
 		extPorts.onUnload();
@@ -286,12 +291,14 @@ ITEBlockUpdate, ITEPickItem, IGate {
 	@Override
 	public void setRemoved() {
 		super.setRemoved();
+		if (level == null || worldPosition == null) return;
 		extPorts.onRemove();
 	}
 
 	@Override
 	@OnlyIn(Dist.CLIENT)
 	public ModelData getModelData() {
+		if (level == null || worldPosition == null) return ModelData.EMPTY;
 		JitBakedModel model = JitBakedModel.make(TileEntityModel.MODEL_DATA_BUILDER.build());
 		long o = opaque;
 		boolean open = (WALLS & ~o) != 0;
