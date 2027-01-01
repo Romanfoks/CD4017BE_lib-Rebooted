@@ -26,15 +26,15 @@ public final class SableRedstoneCompat {
 	/**
 	 * Gets redstone signal strength from Sable sub-levels at the given position.
 	 * @param level the main level
-	 * @param pos the position in main level coordinates
+	 * @param pos the position in main level coordinates (may be null)
 	 * @param side the direction to check
 	 * @return signal strength from sub-levels, or 0 if Sable not loaded
 	 */
 	public static int getSubLevelRedstoneSignal(Level level, BlockPos pos, Direction side) {
 		long start = System.nanoTime();
-		if (!isSableLoaded() || level == null || side == null) {
-			Lib.LOG.debug("[SableRedstoneCompat] getSubLevelRedstoneSignal: early exit loaded={} level={} side={} time={}ms", 
-				isSableLoaded(), level != null, side, (System.nanoTime() - start) / 1_000_000);
+		if (!isSableLoaded() || level == null || pos == null || side == null) {
+			Lib.LOG.debug("[SableRedstoneCompat] getSubLevelRedstoneSignal: early exit loaded={} level={} pos={} side={} time={}ms", 
+				isSableLoaded(), level != null, pos != null, side, (System.nanoTime() - start) / 1_000_000);
 			return 0;
 		}
 		Lib.LOG.info("[SableRedstoneCompat] getSubLevelRedstoneSignal START pos={} side={}", pos, side);
