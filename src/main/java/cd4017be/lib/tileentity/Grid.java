@@ -1,5 +1,8 @@
 package cd4017be.lib.tileentity;
 
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
+
 import net.minecraft.world.level.block.state.BlockState;
 import static cd4017be.lib.Content.GRID;
 import static cd4017be.lib.Content.GRID1;
@@ -20,6 +23,7 @@ import cd4017be.lib.render.model.JitBakedModel;
 import cd4017be.lib.render.model.TileEntityModel;
 import cd4017be.lib.tick.IGate;
 import cd4017be.lib.util.HashOutputStream;
+
 import cd4017be.lib.util.SableCollisionCompat;
 import cd4017be.lib.util.SableRedstoneCompat;
 import cd4017be.lib.util.Utils;
@@ -50,6 +54,8 @@ import net.minecraft.nbt.Tag;
 public class Grid extends SyncTileEntity
 implements IGridHost, ITEInteract, ITEShape, ITERedstone,
 ITEBlockUpdate, ITEPickItem, IGate {
+
+	private static final Logger LOG = LogManager.getLogger("cd4017be_lib.Grid");
 
 	private final ExtGridPorts extPorts = new ExtGridPorts(this);
 	private final ArrayList<GridPart> parts = new ArrayList<>();
@@ -175,41 +181,70 @@ ITEBlockUpdate, ITEPickItem, IGate {
 
 	@Override
 	public void storeState(CompoundTag nbt, int mode) {
+		long start = System.nanoTime();
+		LOG.info("[Grid:{}] storeState START mode={} parts={} pos={}", this.getBlockPos(), mode, parts.size(), this.worldPosition);
 		super.storeState(nbt, mode);
 		ListTag list = new ListTag();
+		int partCount = 0;
 		for (GridPart part : parts) {
 			CompoundTag tag = new CompoundTag();
+			long pStart = System.nanoTime();
 			part.storeState(tag, mode);
+			long pTime = System.nanoTime() - pStart;
+			if (pTime > 5_000_000) LOG.warn("[Grid:{}] Part {} storeState took {}ms", this.worldPosition, part.getClass().getSimpleName(), pTime / 1_000_000);
 			list.add(tag);
+			partCount++;
 		}
 		nbt.put("parts", list);
 		if ((mode & SAVE) != 0) {
-			try (HashOutputStream hos = new HashOutputStream()) {
-				list.write(new DataOutputStream(hos));
-				nbt.putInt("hash", hos.hashCode());
-			} catch(IOException e) {/* never happens */}
+			long extStart = System.nanoTime();
 			nbt.put("extIO", extPorts.serializeNBT(net.minecraft.core.RegistryAccess.EMPTY));
+			long extTime = System.nanoTime() - extStart;
+			if (extTime > 5_000_000) LOG.warn("[Grid:{}] extIO serialize took {}ms", this.worldPosition, extTime / 1_000_000);
 		}
+		long total = System.nanoTime() - start;
+		LOG.info("[Grid:{}] storeState END totalTime={}ms parts={} mode={}", this.worldPosition, total / 1_000_000, partCount, mode);
 	}
 
 	@Override
 	public void loadState(CompoundTag nbt, int mode) {
+		long start = System.nanoTime();
+		LOG.info("[Grid:{}] loadState START mode={} pos={}", this.getBlockPos(), mode, this.worldPosition);
 		super.loadState(nbt, mode);
 		ListTag list = nbt.getList("parts", Tag.TAG_COMPOUND);
+		LOG.info("[Grid:{}] loadState: NBT parts={} currentParts={}", this.worldPosition, list.size(), parts.size());
 		boolean empty = (mode & SAVE) != 0 || list.size() != parts.size();
-		if (empty) parts.clear();
+		if (empty) {
+			LOG.info("[Grid:{}] loadState: clearing {} parts (empty={})", this.worldPosition, parts.size(), empty);
+			parts.clear();
+		}
 		boolean mod = empty;
+		int loaded = 0, skipped = 0;
 		for (int i = 0; i < list.size(); i++) {
 			GridPart part = empty ? null : parts.get(i);
-			part = GridPart.load(part, list.getCompound(i), mode);
-			if (part == null) continue;
+			CompoundTag tag = list.getCompound(i);
+			String partClass = tag.getString("class");
+			long pStart = System.nanoTime();
+			part = GridPart.load(part, tag, mode);
+			long pTime = System.nanoTime() - pStart;
+			if (part == null) {
+				skipped++;
+				LOG.warn("[Grid:{}] loadState: part {} index {} returned null (took {}ms)", this.worldPosition, partClass, i, pTime / 1_000_000);
+				continue;
+			}
+			loaded++;
+			if (pTime > 5_000_000) LOG.warn("[Grid:{}] Part {} load took {}ms", this.worldPosition, part.getClass().getSimpleName(), pTime / 1_000_000);
 			if (empty) parts.add(part);
 			else mod |= parts.set(i, part) != part;
 		}
 		updateBounds();
 		if ((mode & SAVE) != 0) {
-			if (nbt.contains("extIO", Tag.TAG_LONG_ARRAY))
+			if (nbt.contains("extIO", Tag.TAG_LONG_ARRAY)) {
+				long extStart = System.nanoTime();
 				extPorts.deserializeNBT(net.minecraft.core.RegistryAccess.EMPTY, (LongArrayTag)nbt.get("extIO"));
+				long extTime = System.nanoTime() - extStart;
+				if (extTime > 5_000_000) LOG.warn("[Grid:{}] extIO deserialize took {}ms", this.worldPosition, extTime / 1_000_000);
+			}
 			//state loaded from item after placement:
 			if (!unloaded) onLoad();
 			else tLoad = TICK;
@@ -218,10 +253,14 @@ ITEBlockUpdate, ITEPickItem, IGate {
 		parts.replaceAll(part -> part.setHost(this));
 		// always index dynamic parts so GridTER.render() can call onVisible() and keep clients in sync
 		updateTerParts();
+		long total = System.nanoTime() - start;
+		LOG.info("[Grid:{}] loadState END totalTime={}ms loaded={} skipped={} bounds={}", this.worldPosition, total / 1_000_000, loaded, skipped, bounds());
 	}
 
 	@Override
 	public void onLoad() {
+		long start = System.nanoTime();
+		LOG.info("[Grid:{}] onLoad START side={} parts={}", this.getBlockPos(), level.isClientSide ? "client" : "server", parts.size());
 		// set host for parts on both sides so client parts can access host.pos() etc.
 		parts.replaceAll(part -> part.setHost(this));
 		if (!level.isClientSide) {
@@ -234,6 +273,8 @@ ITEBlockUpdate, ITEPickItem, IGate {
 		}
 		super.onLoad();
 		refreshRender();
+		long total = System.nanoTime() - start;
+		LOG.info("[Grid:{}] onLoad END totalTime={}ms", this.worldPosition, total / 1_000_000);
 	}
 
 	@Override
