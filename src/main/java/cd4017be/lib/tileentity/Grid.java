@@ -24,7 +24,6 @@ import cd4017be.lib.render.model.TileEntityModel;
 import cd4017be.lib.tick.IGate;
 import cd4017be.lib.util.HashOutputStream;
 
-import cd4017be.lib.util.SableCollisionCompat;
 import cd4017be.lib.util.SableRedstoneCompat;
 import cd4017be.lib.util.Utils;
 import cd4017be.lib.util.VoxelShape4x4x4;
@@ -70,10 +69,7 @@ ITEBlockUpdate, ITEPickItem, IGate {
 
 	@Override
 	public VoxelShape getShape(CollisionContext context) {
-		VoxelShape shape = new VoxelShape4x4x4(bounds()).shape();
-		// Add Sable sub-level collision obstacles
-		shape = SableCollisionCompat.addSubLevelCollisionObstacles(level, worldPosition, shape);
-		return shape;
+		return new VoxelShape4x4x4(bounds()).shape();
 	}
 
 	@Override
