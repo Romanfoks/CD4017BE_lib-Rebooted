@@ -24,7 +24,6 @@ import cd4017be.lib.render.model.TileEntityModel;
 import cd4017be.lib.tick.IGate;
 import cd4017be.lib.util.HashOutputStream;
 
-import cd4017be.lib.util.SableRedstoneCompat;
 import cd4017be.lib.util.Utils;
 import cd4017be.lib.util.VoxelShape4x4x4;
 import net.minecraft.world.level.block.Block;
@@ -311,9 +310,6 @@ ITEBlockUpdate, ITEPickItem, IGate {
 		for (GridPart part : parts)
 			if ((part.bounds & b) != 0)
 				i = max(i, part.analogOutput(side));
-		
-		// Check for redstone signals across sub-level boundaries
-		i = max(i, SableRedstoneCompat.getSubLevelRedstoneSignal(level, worldPosition, side));
 		return i;
 	}
 
