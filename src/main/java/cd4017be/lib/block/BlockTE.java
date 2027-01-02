@@ -82,7 +82,9 @@ public class BlockTE<T extends BlockEntity> extends BaseEntityBlock {
 
 	@Override
 	public <T1 extends BlockEntity> GameEventListener getListener(ServerLevel world, T1 te) {
-		te.onLoad();
+		// Some code paths relied on this hook to ensure onLoad() runs.
+		// Keep it as a guarded fallback to avoid double initialization.
+		if (te instanceof BaseTileEntity bte && bte.unloaded) te.onLoad();
 		return te instanceof GameEventListener ? (GameEventListener)te : null;
 	}
 
@@ -106,8 +108,12 @@ public class BlockTE<T extends BlockEntity> extends BaseEntityBlock {
 	) {
 		BlockTE<T> block = blocks[0];
 		com.mojang.datafixers.types.Type<?> dataType = Util.fetchChoiceType(References.BLOCK_ENTITY, name);
-		BlockEntityType<T> type = Builder.of((pos, state) -> factory.apply(block.tileType, pos, state), blocks)
+		// The factory needs the fully built BlockEntityType (blocks[0].tileType is still null here).
+		@SuppressWarnings("unchecked")
+		BlockEntityType<T>[] holder = new BlockEntityType[1];
+		BlockEntityType<T> type = Builder.of((pos, state) -> factory.apply(holder[0], pos, state), blocks)
 			.build(dataType);
+		holder[0] = type;
 		for (BlockTE<T> b : blocks) b.tileType = type;
 		return type;
 	}
